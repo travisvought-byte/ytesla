@@ -33,7 +33,7 @@ INV_FILE = f"{BASE}/inv/FLAT_INV.zip"
 MAKE = "TESLA"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ytesla-data/1.0; +https://github.com/travisvought-byte/ytesla)"}
 MODEL_ORDER = ["MODEL Y", "MODEL 3", "CYBERTRUCK", "MODEL S", "MODEL X", "ROADSTER", "SEMI"]
-CAMP_RE = re.compile(r"^(\d{2}[VEITC]\d{3})(\d{3})?$")
+CAMP_RE = re.compile(r"^(\d{2}[A-Z][0-9A-Z]{3})(\d{3})?$")
 
 
 def camp_id(raw):
@@ -118,6 +118,7 @@ def load_previous():
 def read_recalls(errors):
     recalls = {}
     shown = False
+    bad = 0
     for url in RCL_FILES:
         try:
             path = download(url)
@@ -132,9 +133,10 @@ def read_recalls(errors):
                     continue
                 camp = camp_id(f[1])
                 if not camp:
-                    log(f"recall row does not match the expected layout, first fields: {f[:6]}")
-                    errors.append("recalls: unexpected layout")
-                    return None
+                    bad += 1
+                    if bad <= 3:
+                        log(f"skipped a recall row with campaign {f[1]!r}")
+                    continue
                 if not shown:
                     log("first Tesla recall row: " + " | ".join(x[:40] for x in f[:29]))
                     shown = True
@@ -147,8 +149,8 @@ def read_recalls(errors):
                     "remedy": f[21].strip(),
                     "affected": int(f[11]) if f[11].strip().isdigit() else 0,
                     "ota": is_ota(f[21], f[22] if len(f) > 22 else ""),
-                    "park_it": len(f) > 27 and f[27].strip().upper() == "Y",
-                    "park_outside": len(f) > 28 and f[28].strip().upper() == "Y",
+                    "park_it": len(f) > 27 and f[27].strip().upper().startswith("Y"),
+                    "park_outside": len(f) > 28 and f[28].strip().upper().startswith("Y"),
                     "vehicles": {},
                     "_comps": set(),
                 })
@@ -160,6 +162,8 @@ def read_recalls(errors):
                     rec["_comps"].add(comp)
         finally:
             os.remove(path)
+    if bad:
+        log(f"skipped {bad} recall rows with an unreadable campaign number")
     for r in recalls.values():
         r["vehicles"] = {m: sorted(y) for m, y in sorted(r["vehicles"].items(), key=lambda kv: model_key(kv[0]))}
         r["component"] = "; ".join(sorted(r.pop("_comps")))
