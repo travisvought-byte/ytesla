@@ -1,0 +1,4872 @@
+{
+ "source": "NHTSA Office of Defects Investigation flat files (recalls, complaints, investigations)",
+ "retrieved": "2026-12-07",
+ "models": {
+  "MODEL Y": {
+   "name": "Model Y",
+   "years": {
+    "2019": {
+     "recalls": [
+      "21V-388",
+      "21V-389",
+      "24V-051"
+     ],
+     "complaints": 0,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {}
+    },
+    "2020": {
+     "recalls": [
+      "20V-609",
+      "20V-709",
+      "21V-387",
+      "21V-388",
+      "21V-389",
+      "21V-835",
+      "21V-846",
+      "21V-912",
+      "22V-037",
+      "22V-045",
+      "22V-050",
+      "22V-063",
+      "22V-235",
+      "22V-702",
+      "22V-844",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376",
+      "24V-554",
+      "24V-935",
+      "26V-283",
+      "26V-507"
+     ],
+     "complaints": 288,
+     "crash": 48,
+     "fire": 0,
+     "injuries": 26,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 110,
+      "Unknown Or Other": 57,
+      "Service Brakes": 37,
+      "Vehicle Speed Control": 37,
+      "Lane Departure": 33,
+      "Suspension": 32,
+      "Electrical System": 28,
+      "Steering": 27
+     }
+    },
+    "2021": {
+     "recalls": [
+      "21V-387",
+      "21V-388",
+      "21V-389",
+      "21V-835",
+      "21V-846",
+      "21V-912",
+      "22V-037",
+      "22V-045",
+      "22V-050",
+      "22V-063",
+      "22V-235",
+      "22V-317",
+      "22V-702",
+      "22V-844",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376",
+      "24V-554",
+      "24V-935",
+      "26V-283",
+      "26V-507"
+     ],
+     "complaints": 1112,
+     "crash": 92,
+     "fire": 6,
+     "injuries": 28,
+     "deaths": 4,
+     "components": {
+      "Forward Collision Avoidance": 586,
+      "Service Brakes": 178,
+      "Vehicle Speed Control": 164,
+      "Electrical System": 156,
+      "Unknown Or Other": 144,
+      "Steering": 98,
+      "Suspension": 85,
+      "Lane Departure": 84
+     }
+    },
+    "2022": {
+     "recalls": [
+      "21V-912",
+      "22V-037",
+      "22V-045",
+      "22V-050",
+      "22V-063",
+      "22V-235",
+      "22V-296",
+      "22V-702",
+      "22V-844",
+      "23V-085",
+      "23V-130",
+      "23V-385",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376",
+      "24V-554",
+      "24V-935",
+      "26V-283",
+      "26V-507"
+     ],
+     "complaints": 896,
+     "crash": 95,
+     "fire": 8,
+     "injuries": 156,
+     "deaths": 103,
+     "components": {
+      "Forward Collision Avoidance": 497,
+      "Vehicle Speed Control": 141,
+      "Service Brakes": 134,
+      "Unknown Or Other": 125,
+      "Electrical System": 122,
+      "Lane Departure": 74,
+      "Steering": 69,
+      "Suspension": 48
+     }
+    },
+    "2023": {
+     "recalls": [
+      "22V-844",
+      "22V-895",
+      "23V-085",
+      "23V-130",
+      "23V-385",
+      "23V-434",
+      "23V-489",
+      "23V-838",
+      "24V-035",
+      "24V-051",
+      "24V-376",
+      "24V-554",
+      "24V-935",
+      "25V-002",
+      "25V-092",
+      "26V-283",
+      "26V-507"
+     ],
+     "complaints": 1219,
+     "crash": 159,
+     "fire": 4,
+     "injuries": 88,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 487,
+      "Steering": 225,
+      "Vehicle Speed Control": 169,
+      "Unknown Or Other": 159,
+      "Service Brakes": 154,
+      "Suspension": 143,
+      "Electrical System": 131,
+      "Lane Departure": 87
+     }
+    },
+    "2024": {
+     "recalls": [
+      "24V-051",
+      "24V-554",
+      "24V-886",
+      "24V-935",
+      "25V-002"
+     ],
+     "complaints": 346,
+     "crash": 75,
+     "fire": 4,
+     "injuries": 61,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 128,
+      "Electrical System": 65,
+      "Back Over Prevention": 62,
+      "Unknown Or Other": 59,
+      "Lane Departure": 51,
+      "Vehicle Speed Control": 37,
+      "Service Brakes": 26,
+      "Steering": 25
+     }
+    },
+    "2025": {
+     "recalls": [
+      "24V-935",
+      "25V-002",
+      "26V-315"
+     ],
+     "complaints": 123,
+     "crash": 40,
+     "fire": 3,
+     "injuries": 20,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 54,
+      "Unknown Or Other": 31,
+      "Lane Departure": 25,
+      "Electrical System": 22,
+      "Back Over Prevention": 17,
+      "Service Brakes": 16,
+      "Steering": 12,
+      "Vehicle Speed Control": 11
+     }
+    },
+    "2026": {
+     "recalls": [
+      "25V-359",
+      "25V-410",
+      "25V-490",
+      "25V-658",
+      "25V-690",
+      "26V-315",
+      "26V-445",
+      "26V-558"
+     ],
+     "complaints": 490,
+     "crash": 111,
+     "fire": 1,
+     "injuries": 47,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 156,
+      "Forward Collision Avoidance": 145,
+      "Electrical System": 72,
+      "Lane Departure": 63,
+      "Steering": 58,
+      "Vehicle Speed Control": 40,
+      "Structure": 37,
+      "Back Over Prevention": 35
+     }
+    },
+    "2027": {
+     "recalls": [],
+     "complaints": 10,
+     "crash": 1,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 5,
+      "Forward Collision Avoidance": 2,
+      "Lane Departure": 2,
+      "Wheels": 2,
+      "Back Over Prevention": 1,
+      "Seats": 1,
+      "Steering": 1,
+      "Vehicle Speed Control": 1
+     }
+    }
+   }
+  },
+  "MODEL 3": {
+   "name": "Model 3",
+   "years": {
+    "2017": {
+     "recalls": [
+      "21V-00D",
+      "21V-846",
+      "22V-037",
+      "22V-045",
+      "22V-063",
+      "22V-169",
+      "22V-235",
+      "22V-702",
+      "22V-798",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-376",
+      "24V-935",
+      "26V-283",
+      "26V-507"
+     ],
+     "complaints": 27,
+     "crash": 1,
+     "fire": 0,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 8,
+      "Air Bags": 7,
+      "Seat Belts": 6,
+      "Seats": 6,
+      "Unknown Or Other": 5,
+      "Lane Departure": 4,
+      "Vehicle Speed Control": 4,
+      "Service Brakes": 3
+     }
+    },
+    "2018": {
+     "recalls": [
+      "21V-00D",
+      "21V-389",
+      "21V-846",
+      "22V-037",
+      "22V-045",
+      "22V-063",
+      "22V-169",
+      "22V-235",
+      "22V-263",
+      "22V-702",
+      "22V-798",
+      "23V-085",
+      "23V-235",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376",
+      "24V-935",
+      "26V-507"
+     ],
+     "complaints": 1049,
+     "crash": 103,
+     "fire": 4,
+     "injuries": 44,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 205,
+      "Suspension": 198,
+      "Unknown Or Other": 177,
+      "Electrical System": 168,
+      "Air Bags": 147,
+      "Seat Belts": 106,
+      "Vehicle Speed Control": 92,
+      "Service Brakes": 89
+     }
+    },
+    "2019": {
+     "recalls": [
+      "19V-719",
+      "21V-00D",
+      "21V-387",
+      "21V-389",
+      "21V-835",
+      "21V-846",
+      "22V-037",
+      "22V-045",
+      "22V-063",
+      "22V-169",
+      "22V-235",
+      "22V-263",
+      "22V-702",
+      "22V-798",
+      "23V-085",
+      "23V-235",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376",
+      "24V-935",
+      "26V-507"
+     ],
+     "complaints": 630,
+     "crash": 62,
+     "fire": 5,
+     "injuries": 32,
+     "deaths": 4,
+     "components": {
+      "Forward Collision Avoidance": 172,
+      "Electrical System": 94,
+      "Air Bags": 90,
+      "Suspension": 85,
+      "Unknown Or Other": 79,
+      "Vehicle Speed Control": 72,
+      "Lane Departure": 71,
+      "Service Brakes": 63
+     }
+    },
+    "2020": {
+     "recalls": [
+      "21V-00D",
+      "21V-387",
+      "21V-389",
+      "21V-834",
+      "21V-835",
+      "21V-846",
+      "22V-037",
+      "22V-045",
+      "22V-063",
+      "22V-169",
+      "22V-235",
+      "22V-263",
+      "22V-702",
+      "22V-798",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376",
+      "24V-935",
+      "26V-507"
+     ],
+     "complaints": 456,
+     "crash": 54,
+     "fire": 2,
+     "injuries": 33,
+     "deaths": 2,
+     "components": {
+      "Forward Collision Avoidance": 157,
+      "Unknown Or Other": 82,
+      "Vehicle Speed Control": 70,
+      "Steering": 48,
+      "Service Brakes": 47,
+      "Suspension": 47,
+      "Electrical System": 42,
+      "Lane Departure": 36
+     }
+    },
+    "2021": {
+     "recalls": [
+      "21V-387",
+      "21V-834",
+      "21V-835",
+      "21V-846",
+      "22V-037",
+      "22V-045",
+      "22V-050",
+      "22V-063",
+      "22V-235",
+      "22V-263",
+      "22V-317",
+      "22V-702",
+      "22V-798",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376",
+      "24V-554",
+      "24V-935",
+      "26V-283",
+      "26V-507"
+     ],
+     "complaints": 681,
+     "crash": 46,
+     "fire": 5,
+     "injuries": 19,
+     "deaths": 8,
+     "components": {
+      "Forward Collision Avoidance": 411,
+      "Service Brakes": 126,
+      "Vehicle Speed Control": 123,
+      "Unknown Or Other": 97,
+      "Electrical System": 82,
+      "Lane Departure": 34,
+      "Visibility/Wiper": 34,
+      "Steering": 28
+     }
+    },
+    "2022": {
+     "recalls": [
+      "22V-037",
+      "22V-045",
+      "22V-050",
+      "22V-063",
+      "22V-235",
+      "22V-263",
+      "22V-296",
+      "22V-702",
+      "22V-798",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376",
+      "24V-554",
+      "24V-935",
+      "26V-283",
+      "26V-507"
+     ],
+     "complaints": 780,
+     "crash": 58,
+     "fire": 4,
+     "injuries": 49,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 539,
+      "Vehicle Speed Control": 171,
+      "Service Brakes": 169,
+      "Unknown Or Other": 95,
+      "Electrical System": 63,
+      "Lane Departure": 47,
+      "Steering": 40,
+      "Visibility/Wiper": 17
+     }
+    },
+    "2023": {
+     "recalls": [
+      "21V-834",
+      "22V-844",
+      "23V-085",
+      "23V-434",
+      "23V-838",
+      "24V-051",
+      "24V-376",
+      "24V-554",
+      "24V-935",
+      "25V-092",
+      "26V-283",
+      "26V-507"
+     ],
+     "complaints": 438,
+     "crash": 75,
+     "fire": 1,
+     "injuries": 52,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 184,
+      "Steering": 93,
+      "Vehicle Speed Control": 71,
+      "Unknown Or Other": 61,
+      "Service Brakes": 55,
+      "Electrical System": 52,
+      "Lane Departure": 28,
+      "Structure": 22
+     }
+    },
+    "2024": {
+     "recalls": [
+      "24V-284",
+      "24V-554",
+      "24V-935",
+      "25V-002",
+      "26V-445"
+     ],
+     "complaints": 227,
+     "crash": 29,
+     "fire": 1,
+     "injuries": 20,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 73,
+      "Forward Collision Avoidance": 50,
+      "Electrical System": 47,
+      "Steering": 40,
+      "Exterior Lighting": 27,
+      "Vehicle Speed Control": 21,
+      "Lane Departure": 18,
+      "Air Bags": 8
+     }
+    },
+    "2025": {
+     "recalls": [
+      "24V-935",
+      "25V-002",
+      "25V-690"
+     ],
+     "complaints": 129,
+     "crash": 29,
+     "fire": 0,
+     "injuries": 10,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 37,
+      "Forward Collision Avoidance": 31,
+      "Steering": 27,
+      "Electrical System": 26,
+      "Lane Departure": 18,
+      "Vehicle Speed Control": 15,
+      "Service Brakes": 13,
+      "Exterior Lighting": 7
+     }
+    },
+    "2026": {
+     "recalls": [
+      "25V-410"
+     ],
+     "complaints": 33,
+     "crash": 10,
+     "fire": 1,
+     "injuries": 3,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 10,
+      "Forward Collision Avoidance": 9,
+      "Steering": 7,
+      "Back Over Prevention": 5,
+      "Electrical System": 4,
+      "Lane Departure": 4,
+      "Air Bags": 2,
+      "Structure": 2
+     }
+    },
+    "2027": {
+     "recalls": [],
+     "complaints": 3,
+     "crash": 1,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Lane Departure": 2,
+      "Back Over Prevention": 1,
+      "Forward Collision Avoidance": 1,
+      "Steering": 1
+     }
+    }
+   }
+  },
+  "CYBERTRUCK": {
+   "name": "Cybertruck",
+   "years": {
+    "2024": {
+     "recalls": [
+      "24V-051",
+      "24V-276",
+      "24V-456",
+      "24V-457",
+      "24V-718",
+      "24V-832",
+      "24V-935",
+      "25V-170",
+      "25V-699",
+      "25V-735",
+      "26V-255"
+     ],
+     "complaints": 180,
+     "crash": 23,
+     "fire": 2,
+     "injuries": 19,
+     "deaths": 6,
+     "components": {
+      "Electrical System": 56,
+      "Structure": 38,
+      "Unknown Or Other": 32,
+      "Forward Collision Avoidance": 22,
+      "Visibility/Wiper": 17,
+      "Power Train": 16,
+      "Steering": 16,
+      "Exterior Lighting": 12
+     }
+    },
+    "2025": {
+     "recalls": [
+      "25V-170",
+      "25V-699",
+      "26V-255"
+     ],
+     "complaints": 28,
+     "crash": 2,
+     "fire": 0,
+     "injuries": 2,
+     "deaths": 0,
+     "components": {
+      "Electrical System": 7,
+      "Forward Collision Avoidance": 6,
+      "Lane Departure": 6,
+      "Steering": 4,
+      "Structure": 4,
+      "Seats": 3,
+      "Suspension": 3,
+      "Seat Belts": 2
+     }
+    },
+    "2026": {
+     "recalls": [
+      "25V-699",
+      "26V-255"
+     ],
+     "complaints": 16,
+     "crash": 3,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Electrical System": 4,
+      "Steering": 4,
+      "Forward Collision Avoidance": 3,
+      "Lane Departure": 3,
+      "Power Train": 2,
+      "Service Brakes": 2,
+      "Unknown Or Other": 2,
+      "Wheels": 2
+     }
+    }
+   }
+  },
+  "MODEL S": {
+   "name": "Model S",
+   "years": {
+    "2012": {
+     "recalls": [
+      "15V-780",
+      "17V-023",
+      "17V-260",
+      "18V-204",
+      "21V-035",
+      "23V-838",
+      "24V-051",
+      "24V-376"
+     ],
+     "complaints": 62,
+     "crash": 4,
+     "fire": 1,
+     "injuries": 6,
+     "deaths": 1,
+     "components": {
+      "Electrical System": 37,
+      "Unknown Or Other": 13,
+      "Suspension": 9,
+      "Exterior Lighting": 6,
+      "Power Train": 5,
+      "Visibility/Wiper": 5,
+      "Equipment": 3,
+      "Back Over Prevention": 2
+     }
+    },
+    "2013": {
+     "recalls": [
+      "13V-249",
+      "14V-006",
+      "15V-780",
+      "17V-260",
+      "18V-031",
+      "18V-204",
+      "21V-035",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376"
+     ],
+     "complaints": 461,
+     "crash": 41,
+     "fire": 19,
+     "injuries": 24,
+     "deaths": 5,
+     "components": {
+      "Electrical System": 195,
+      "Unknown Or Other": 122,
+      "Suspension": 92,
+      "Power Train": 35,
+      "Steering": 29,
+      "Vehicle Speed Control": 25,
+      "Fuel/Propulsion System": 24,
+      "Service Brakes": 22
+     }
+    },
+    "2014": {
+     "recalls": [
+      "15V-780",
+      "17V-260",
+      "18V-204",
+      "19V-002",
+      "21V-00B",
+      "21V-035",
+      "23V-838",
+      "24V-051",
+      "24V-376"
+     ],
+     "complaints": 369,
+     "crash": 52,
+     "fire": 9,
+     "injuries": 19,
+     "deaths": 13,
+     "components": {
+      "Electrical System": 134,
+      "Suspension": 90,
+      "Unknown Or Other": 84,
+      "Exterior Lighting": 27,
+      "Power Train": 27,
+      "Steering": 27,
+      "Structure": 27,
+      "Fuel/Propulsion System": 23
+     }
+    },
+    "2015": {
+     "recalls": [
+      "15V-780",
+      "17V-260",
+      "18V-204",
+      "19V-002",
+      "21V-00B",
+      "21V-035",
+      "23V-838",
+      "24V-051",
+      "24V-376"
+     ],
+     "complaints": 674,
+     "crash": 70,
+     "fire": 12,
+     "injuries": 29,
+     "deaths": 4,
+     "components": {
+      "Electrical System": 270,
+      "Unknown Or Other": 189,
+      "Suspension": 150,
+      "Steering": 51,
+      "Exterior Lighting": 47,
+      "Vehicle Speed Control": 40,
+      "Forward Collision Avoidance": 32,
+      "Fuel/Propulsion System": 32
+     }
+    },
+    "2016": {
+     "recalls": [
+      "17V-260",
+      "18V-204",
+      "19V-002",
+      "21V-00B",
+      "21V-035",
+      "22V-037",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-376"
+     ],
+     "complaints": 654,
+     "crash": 93,
+     "fire": 12,
+     "injuries": 64,
+     "deaths": 8,
+     "components": {
+      "Suspension": 211,
+      "Electrical System": 151,
+      "Unknown Or Other": 150,
+      "Steering": 87,
+      "Vehicle Speed Control": 82,
+      "Service Brakes": 53,
+      "Exterior Lighting": 49,
+      "Forward Collision Avoidance": 39
+     }
+    },
+    "2017": {
+     "recalls": [
+      "21V-00B",
+      "21V-035",
+      "21V-846",
+      "22V-037",
+      "22V-818",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-376"
+     ],
+     "complaints": 433,
+     "crash": 55,
+     "fire": 4,
+     "injuries": 23,
+     "deaths": 0,
+     "components": {
+      "Electrical System": 114,
+      "Suspension": 107,
+      "Unknown Or Other": 96,
+      "Forward Collision Avoidance": 69,
+      "Steering": 49,
+      "Vehicle Speed Control": 36,
+      "Exterior Lighting": 28,
+      "Service Brakes": 25
+     }
+    },
+    "2018": {
+     "recalls": [
+      "21V-00B",
+      "21V-035",
+      "21V-846",
+      "22V-037",
+      "22V-169",
+      "22V-818",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376"
+     ],
+     "complaints": 170,
+     "crash": 36,
+     "fire": 3,
+     "injuries": 21,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 50,
+      "Unknown Or Other": 36,
+      "Electrical System": 35,
+      "Vehicle Speed Control": 28,
+      "Service Brakes": 25,
+      "Suspension": 20,
+      "Steering": 15,
+      "Lane Departure": 13
+     }
+    },
+    "2019": {
+     "recalls": [
+      "21V-00B",
+      "21V-846",
+      "22V-037",
+      "22V-169",
+      "22V-818",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376"
+     ],
+     "complaints": 46,
+     "crash": 4,
+     "fire": 0,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 13,
+      "Suspension": 8,
+      "Service Brakes": 7,
+      "Electrical System": 6,
+      "Steering": 4,
+      "Unknown Or Other": 4,
+      "Vehicle Speed Control": 4,
+      "Power Train": 3
+     }
+    },
+    "2020": {
+     "recalls": [
+      "21V-00B",
+      "21V-846",
+      "22V-037",
+      "22V-063",
+      "22V-235",
+      "22V-818",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376"
+     ],
+     "complaints": 81,
+     "crash": 16,
+     "fire": 0,
+     "injuries": 8,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 23,
+      "Unknown Or Other": 15,
+      "Suspension": 14,
+      "Steering": 10,
+      "Vehicle Speed Control": 8,
+      "Electrical System": 7,
+      "Power Train": 6,
+      "Service Brakes": 6
+     }
+    },
+    "2021": {
+     "recalls": [
+      "21V-00B",
+      "21V-846",
+      "21V-868",
+      "22E-092",
+      "22V-037",
+      "22V-045",
+      "22V-050",
+      "22V-063",
+      "22V-104",
+      "22V-235",
+      "22V-296",
+      "22V-702",
+      "22V-818",
+      "23V-085",
+      "23V-488",
+      "23V-743",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376",
+      "24V-554",
+      "24V-967",
+      "25V-172",
+      "26V-283"
+     ],
+     "complaints": 180,
+     "crash": 13,
+     "fire": 2,
+     "injuries": 5,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 48,
+      "Unknown Or Other": 45,
+      "Steering": 29,
+      "Electrical System": 26,
+      "Service Brakes": 17,
+      "Suspension": 16,
+      "Vehicle Speed Control": 16,
+      "Lane Departure": 10
+     }
+    },
+    "2022": {
+     "recalls": [
+      "22V-037",
+      "22V-045",
+      "22V-050",
+      "22V-063",
+      "22V-104",
+      "22V-235",
+      "22V-296",
+      "22V-526",
+      "22V-702",
+      "23V-085",
+      "23V-488",
+      "23V-743",
+      "23V-838",
+      "23V-862",
+      "24V-051",
+      "24V-376",
+      "24V-554",
+      "24V-967",
+      "25V-172",
+      "26V-283"
+     ],
+     "complaints": 143,
+     "crash": 3,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 35,
+      "Unknown Or Other": 34,
+      "Steering": 22,
+      "Electrical System": 17,
+      "Service Brakes": 11,
+      "Suspension": 11,
+      "Vehicle Speed Control": 9,
+      "Wheels": 9
+     }
+    },
+    "2023": {
+     "recalls": [
+      "23V-085",
+      "23V-488",
+      "23V-489",
+      "23V-743",
+      "23V-838",
+      "23V-862",
+      "24V-035",
+      "24V-051",
+      "24V-376",
+      "24V-554",
+      "24V-967",
+      "25V-172",
+      "26V-283"
+     ],
+     "complaints": 115,
+     "crash": 8,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 58,
+      "Steering": 21,
+      "Forward Collision Avoidance": 18,
+      "Electrical System": 9,
+      "Vehicle Speed Control": 7,
+      "Service Brakes": 6,
+      "Visibility/Wiper": 6,
+      "Exterior Lighting": 5
+     }
+    },
+    "2024": {
+     "recalls": [
+      "23V-743",
+      "24V-376",
+      "24V-554",
+      "24V-967",
+      "25V-002",
+      "25V-172"
+     ],
+     "complaints": 38,
+     "crash": 2,
+     "fire": 0,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 23,
+      "Lane Departure": 19,
+      "Electrical System": 7,
+      "Steering": 4,
+      "Forward Collision Avoidance": 2,
+      "Latches/Locks/Linkages": 2,
+      "Suspension": 2,
+      "Visibility/Wiper": 2
+     }
+    },
+    "2025": {
+     "recalls": [
+      "24V-967",
+      "25V-002"
+     ],
+     "complaints": 7,
+     "crash": 1,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Power Train": 2,
+      "Suspension": 2,
+      "Wheels": 2,
+      "Back Over Prevention": 1,
+      "Steering": 1,
+      "Unknown Or Other": 1,
+      "Visibility/Wiper": 1
+     }
+    },
+    "2026": {
+     "recalls": [],
+     "complaints": 8,
+     "crash": 1,
+     "fire": 1,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 2,
+      "Unknown Or Other": 2,
+      "Vehicle Speed Control": 2,
+      "Lane Departure": 1,
+      "Power Train": 1,
+      "Service Brakes": 1,
+      "Suspension": 1,
+      "Visibility/Wiper": 1
+     }
+    }
+   }
+  },
+  "MODEL X": {
+   "name": "Model X",
+   "years": {
+    "2015": {
+     "recalls": [
+      "20V-062",
+      "24V-376"
+     ],
+     "complaints": 0,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {}
+    },
+    "2016": {
+     "recalls": [
+      "16V-192",
+      "17V-260",
+      "17V-639",
+      "20V-062",
+      "20V-710",
+      "21V-035",
+      "22V-037",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-376",
+      "24V-615"
+     ],
+     "complaints": 455,
+     "crash": 62,
+     "fire": 4,
+     "injuries": 36,
+     "deaths": 1,
+     "components": {
+      "Suspension": 151,
+      "Electrical System": 95,
+      "Unknown Or Other": 90,
+      "Steering": 60,
+      "Structure": 57,
+      "Vehicle Speed Control": 35,
+      "Forward Collision Avoidance": 25,
+      "Visibility/Wiper": 25
+     }
+    },
+    "2017": {
+     "recalls": [
+      "17V-260",
+      "17V-639",
+      "21V-035",
+      "21V-846",
+      "22V-037",
+      "22V-818",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-376"
+     ],
+     "complaints": 269,
+     "crash": 24,
+     "fire": 1,
+     "injuries": 58,
+     "deaths": 52,
+     "components": {
+      "Electrical System": 72,
+      "Suspension": 59,
+      "Steering": 51,
+      "Unknown Or Other": 50,
+      "Forward Collision Avoidance": 32,
+      "Service Brakes": 17,
+      "Vehicle Speed Control": 16,
+      "Lane Departure": 15
+     }
+    },
+    "2018": {
+     "recalls": [
+      "21V-035",
+      "21V-846",
+      "22V-037",
+      "22V-169",
+      "22V-818",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-376"
+     ],
+     "complaints": 195,
+     "crash": 36,
+     "fire": 2,
+     "injuries": 16,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 41,
+      "Electrical System": 37,
+      "Suspension": 37,
+      "Forward Collision Avoidance": 32,
+      "Structure": 22,
+      "Steering": 19,
+      "Vehicle Speed Control": 19,
+      "Service Brakes": 14
+     }
+    },
+    "2019": {
+     "recalls": [
+      "21V-846",
+      "22V-037",
+      "22V-169",
+      "22V-818",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-376"
+     ],
+     "complaints": 104,
+     "crash": 13,
+     "fire": 3,
+     "injuries": 6,
+     "deaths": 0,
+     "components": {
+      "Suspension": 27,
+      "Electrical System": 20,
+      "Unknown Or Other": 19,
+      "Forward Collision Avoidance": 18,
+      "Structure": 14,
+      "Steering": 11,
+      "Vehicle Speed Control": 11,
+      "Service Brakes": 9
+     }
+    },
+    "2020": {
+     "recalls": [
+      "21V-846",
+      "22V-037",
+      "22V-063",
+      "22V-235",
+      "22V-818",
+      "23V-085",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376"
+     ],
+     "complaints": 130,
+     "crash": 18,
+     "fire": 0,
+     "injuries": 6,
+     "deaths": 0,
+     "components": {
+      "Suspension": 37,
+      "Electrical System": 29,
+      "Forward Collision Avoidance": 26,
+      "Unknown Or Other": 23,
+      "Steering": 18,
+      "Vehicle Speed Control": 18,
+      "Structure": 12,
+      "Lane Departure": 11
+     }
+    },
+    "2021": {
+     "recalls": [
+      "21V-846",
+      "21V-868",
+      "22V-037",
+      "22V-045",
+      "22V-050",
+      "22V-063",
+      "22V-233",
+      "22V-235",
+      "22V-296",
+      "22V-702",
+      "22V-818",
+      "22V-843",
+      "23V-085",
+      "23V-488",
+      "23V-679",
+      "23V-743",
+      "23V-838",
+      "24V-051",
+      "24V-153",
+      "24V-376",
+      "24V-554",
+      "24V-967",
+      "25V-172",
+      "26V-283"
+     ],
+     "complaints": 41,
+     "crash": 3,
+     "fire": 0,
+     "injuries": 2,
+     "deaths": 0,
+     "components": {
+      "Steering": 13,
+      "Unknown Or Other": 9,
+      "Electrical System": 7,
+      "Forward Collision Avoidance": 6,
+      "Suspension": 6,
+      "Lane Departure": 5,
+      "Vehicle Speed Control": 4,
+      "Power Train": 3
+     }
+    },
+    "2022": {
+     "recalls": [
+      "22V-037",
+      "22V-045",
+      "22V-050",
+      "22V-063",
+      "22V-233",
+      "22V-235",
+      "22V-264",
+      "22V-296",
+      "22V-702",
+      "22V-843",
+      "23V-085",
+      "23V-488",
+      "23V-679",
+      "23V-743",
+      "23V-838",
+      "23V-862",
+      "24V-051",
+      "24V-376",
+      "24V-554",
+      "24V-967",
+      "25V-172",
+      "26V-283"
+     ],
+     "complaints": 131,
+     "crash": 12,
+     "fire": 2,
+     "injuries": 2,
+     "deaths": 0,
+     "components": {
+      "Steering": 45,
+      "Unknown Or Other": 27,
+      "Forward Collision Avoidance": 21,
+      "Electrical System": 17,
+      "Vehicle Speed Control": 13,
+      "Air Bags": 10,
+      "Service Brakes": 10,
+      "Suspension": 10
+     }
+    },
+    "2023": {
+     "recalls": [
+      "22V-843",
+      "23V-085",
+      "23V-244",
+      "23V-488",
+      "23V-489",
+      "23V-679",
+      "23V-743",
+      "23V-838",
+      "23V-862",
+      "24V-035",
+      "24V-051",
+      "24V-376",
+      "24V-554",
+      "24V-967",
+      "25V-002",
+      "25V-172",
+      "26V-283"
+     ],
+     "complaints": 201,
+     "crash": 22,
+     "fire": 2,
+     "injuries": 12,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 93,
+      "Steering": 46,
+      "Forward Collision Avoidance": 23,
+      "Electrical System": 22,
+      "Structure": 12,
+      "Service Brakes": 11,
+      "Air Bags": 9,
+      "Lane Departure": 9
+     }
+    },
+    "2024": {
+     "recalls": [
+      "23V-743",
+      "24V-051",
+      "24V-376",
+      "24V-554",
+      "24V-904",
+      "24V-967",
+      "25V-002",
+      "25V-172"
+     ],
+     "complaints": 28,
+     "crash": 2,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 9,
+      "Unknown Or Other": 9,
+      "Electrical System": 4,
+      "Suspension": 4,
+      "Steering": 3,
+      "Structure": 3,
+      "Air Bags": 2,
+      "Exterior Lighting": 2
+     }
+    },
+    "2025": {
+     "recalls": [
+      "24V-967",
+      "25V-002",
+      "25V-172"
+     ],
+     "complaints": 16,
+     "crash": 2,
+     "fire": 0,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 6,
+      "Forward Collision Avoidance": 4,
+      "Electrical System": 3,
+      "Seat Belts": 2,
+      "Service Brakes": 2,
+      "Steering": 2,
+      "Air Bags": 1,
+      "Exterior Lighting": 1
+     }
+    },
+    "2026": {
+     "recalls": [],
+     "complaints": 8,
+     "crash": 2,
+     "fire": 0,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 5,
+      "Unknown Or Other": 2,
+      "Air Bags": 1,
+      "Back Over Prevention": 1,
+      "Electrical System": 1,
+      "Seats": 1,
+      "Service Brakes": 1,
+      "Steering": 1
+     }
+    }
+   }
+  },
+  "ROADSTER": {
+   "name": "Roadster",
+   "years": {
+    "2008": {
+     "recalls": [
+      "09V-178"
+     ],
+     "complaints": 1,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Traction Control System": 1,
+      "Vehicle Speed Control": 1
+     }
+    },
+    "2011": {
+     "recalls": [],
+     "complaints": 1,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Suspension": 1
+     }
+    }
+   }
+  },
+  "SEMI": {
+   "name": "Semi",
+   "years": {
+    "2022": {
+     "recalls": [
+      "23V-205",
+      "23V-422"
+     ],
+     "complaints": 0,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {}
+    },
+    "2024": {
+     "recalls": [],
+     "complaints": 3,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Structure": 2,
+      "Electrical System": 1,
+      "Latches/Locks/Linkages": 1,
+      "Steering": 1,
+      "Vehicle Speed Control": 1
+     }
+    }
+   }
+  },
+  "ROADSTER2": {
+   "name": "Roadster2",
+   "years": {
+    "2010": {
+     "recalls": [
+      "10V-458"
+     ],
+     "complaints": 1,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Electrical System": 1,
+      "Power Train": 1
+     }
+    }
+   }
+  },
+  "ROBOTAXI (CYBERCAB)": {
+   "name": "Robotaxi (Cybercab)",
+   "years": {
+    "2026": {
+     "recalls": [],
+     "complaints": 3,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Electrical System": 2,
+      "Back Over Prevention": 1,
+      "Lane Departure": 1,
+      "Unknown Or Other": 1
+     }
+    }
+   }
+  },
+  "ROBOTAXI (MODEL Y)": {
+   "name": "Robotaxi (Model Y)",
+   "years": {
+    "2026": {
+     "recalls": [],
+     "complaints": 1,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Vehicle Speed Control": 1
+     }
+    }
+   }
+  }
+ },
+ "recalls": [
+  {
+   "id": "26V-558",
+   "date": "2026-08-31",
+   "component": "SUSPENSION",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2026 Model Y vehicles. One or more front suspension lateral link fasteners may not have been properly tightened, allowing the lateral link to loosen or separate from the sub-frame.",
+   "consequence": "A lateral link separation could shift the wheel alignment, causing a loss of vehicle control and increasing the risk of a crash.",
+   "remedy": "Tesla Service will tighten or replace the fasteners and check wheel the alignment, free of charge. In addition, Tesla Service will replace any related parts that may have been damaged as necessary. Owner notification letters are expected to be mailed October 30, 2026. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-26-31-004.",
+   "affected": 19,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2026
+    ]
+   }
+  },
+  {
+   "id": "26V-507",
+   "date": "2026-08-04",
+   "component": "EXTERIOR LIGHTING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2017-2023 Model 3 and 2020-2023 Model Y vehicles. The headlight low beams may be too bright and exceed the maximum light output. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+   "consequence": "Headlight low beams that are too bright can reduce visibility for oncoming drivers, increasing the risk of a crash.",
+   "remedy": "Tesla Service will replace the headlights, free of charge. Interim owner notification letters explaining the safety risk were be mailed October 3, 2026. Another notice will be sent once the repair becomes available. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-24-17-003.",
+   "affected": 20349,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ]
+   }
+  },
+  {
+   "id": "26V-445",
+   "date": "2026-07-07",
+   "component": "AIR BAGS; STRUCTURE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2026 Model Y and 2024 Model 3 vehicles. The vehicles were originally built for a foreign market and do not have knee air bags, may not be equipped with certain interior safety countermeasures, and may not have been tested for bumper impact resistance procedures. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers, 208, \"Occupant Crash Protection,\" 201, \"Occupant Protection in Interior Impact,\" and Part 581, \"Bumper Standards.\"",
+   "consequence": "A noncompliant vehicle may have reduced occupant protections, increasing the risk of injury during a crash.",
+   "remedy": "Tesla will repurchase noncompliant vehicles currently registered in the United States, free of charge. Owner notification letters were mailed September 4, 2026. Owners may contact Tesla customer service at 1-877-798-3752 or resolutions@tesla.com. Tesla's number for this recall is SB-26-00-004.",
+   "affected": 15,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2026
+    ],
+    "MODEL 3": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "26V-315",
+   "date": "2026-05-18",
+   "component": "EQUIPMENT",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2025-2026 Model Y vehicles. The certification label may not have been installed. As such, these vehicles fail to comply with the requirements of 49 C.F.R. Part 567, \"Certification.\"",
+   "consequence": "Missing weight information provided by the label may lead to unintentionally overloading the vehicle, increasing the risk of a crash.",
+   "remedy": "Tesla Service will inspect and install a certification label as necessary, free of charge. Owner notification letters were mailed July 17, 2026. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-26-19-002.",
+   "affected": 14575,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2025,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "26V-283",
+   "date": "2026-05-04",
+   "component": "BACK OVER PREVENTION",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2017, 2021-2023 Model 3, 2020-2023 Model Y, 2021-2023 Model S, and Model X vehicles operating software version 2026.8.6. The rearview camera image may be delayed when the vehicle is placed in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+   "consequence": "A delayed rearview image reduces the driver's view behind the vehicle, increasing the risk of a crash.",
+   "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge. Owner notification letters were mailed July 3, 2026. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-26-00-001.",
+   "affected": 218868,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2017,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL S": [
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2021,
+     2022,
+     2023
+    ]
+   }
+  },
+  {
+   "id": "26V-255",
+   "date": "2026-04-21",
+   "component": "SERVICE BRAKES, HYDRAULIC; WHEELS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024-2026 Cybertruck vehicles equipped with 18-inch steel wheels. The brake rotor stud holes may crack and allow the stud to separate from the wheel hub.",
+   "consequence": "Wheel stud separation can cause a loss of vehicle control, increasing the risk of a crash.",
+   "remedy": "Tesla Service will replace the front and rear brake rotors, hubs, and lug nuts, free of charge. Owner notification letters were mailed June 20, 2026. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-26-33-003.",
+   "affected": 173,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "CYBERTRUCK": [
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "25V-735",
+   "date": "2025-10-27",
+   "component": "EXTERIOR LIGHTING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024 Cybertruck vehicles equipped with a service-installed off-road light bar accessory. An incorrect surface primer may have been used to attach the lightbar to the windshield, causing the light bar to loosen and detach.",
+   "consequence": "A detached light bar may fall, creating a road hazard for other vehicles and increasing the risk of a crash.",
+   "remedy": "Tesla Service will inspect the light bar and install an additional mechanical attachment or replace the light bar using tape to adhere the light bar to the windshield as well as an additional mechanical attachment as necessary, free of charge. Owner notification letters were mailed April 9, 2026. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-25-90-001.",
+   "affected": 6197,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "CYBERTRUCK": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "25V-699",
+   "date": "2025-10-14",
+   "component": "ELECTRICAL SYSTEM; EXTERIOR LIGHTING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024-2026 Cybertruck vehicles operating software prior to 2025.38.3. The vehicle controller software may cause the front parking lights to be too bright and exceed the maximum light output, adversely affecting the vision of other drivers. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+   "consequence": "Parking lights that are too bright can reduce visibility of oncoming drivers, increasing the risk of a crash.",
+   "remedy": "Tesla released an over-the-air (OTA) software update, free of charge. Owner notification letters were mailed December 12, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-25-00-008.",
+   "affected": 63619,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "CYBERTRUCK": [
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  {
+   "id": "25V-690",
+   "date": "2025-10-10",
+   "component": "ELECTRICAL SYSTEM",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2025 Model 3 and 2026 Model Y vehicles. The battery pack contactors may fail, causing a loss of drive power.",
+   "consequence": "A loss of drive power can increase the risk of a crash.",
+   "remedy": "Tesla Service will replace the battery pack contactors, free of charge. Owner notification letters were mailed December 9, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-25-16-005.",
+   "affected": 12963,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2026
+    ],
+    "MODEL 3": [
+     2025
+    ]
+   }
+  },
+  {
+   "id": "25V-658",
+   "date": "2025-10-01",
+   "component": "ELECTRICAL SYSTEM; EXTERIOR LIGHTING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2026 Model Y vehicles. The reverse lights may fail to illuminate while the vehicle is in reverse, due to a defect in the wiring. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+   "consequence": "Reverse lights that fail to illuminate reduce visibility and may not alert pedestrians or other drivers that the vehicle is backing up, increasing the risk of a crash.",
+   "remedy": "Tesla Service will replace the reverse lights and reverse facia harness, free of charge. Owner notification letters were mailed November 26, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-25-17-011.",
+   "affected": 260,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2026
+    ]
+   }
+  },
+  {
+   "id": "25V-490",
+   "date": "2025-07-28",
+   "component": "ELECTRICAL SYSTEM",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2026 Model Y vehicles. The ring terminal of the horn ground wire may be improperly secured, allowing the circuit to open and preventing the horn from sounding.",
+   "consequence": "An inoperable horn may prevent the driver from alerting other drivers as needed, increasing the risk of a crash.",
+   "remedy": "Tesla service will replace the steering wheel, free of charge. Owner notification letters were be mailed September 23, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-25-17-009.",
+   "affected": 6,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2026
+    ]
+   }
+  },
+  {
+   "id": "25V-410",
+   "date": "2025-06-18",
+   "component": "SEATS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2026 Model 3 and Model Y vehicles. The fasteners attaching the seat back to the seat bottom may have been improperly tightened.",
+   "consequence": "The seat may not properly restrain the occupant, increasing the risk of injury during a crash.",
+   "remedy": "Tesla Service Centers will inspect and tighten or replace the seat assembly fasteners as necessary, free of charge. Owner notification letters were mailed August 16, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-25-13-003.",
+   "affected": 48,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2026
+    ],
+    "MODEL 3": [
+     2026
+    ]
+   }
+  },
+  {
+   "id": "25V-359",
+   "date": "2025-05-29",
+   "component": "VISIBILITY",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2026 Model Y vehicles. The hose connector may block the windshield washer nozzles, preventing washer fluid from reaching the windshield. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 104, \"Windshield Wiping and Washing Systems.\"",
+   "consequence": "The inability to clean the windshield reduces the driverâs visibility and increases the risk of a crash.",
+   "remedy": "Tesla service will inspect and replace the wiper arm elbow connector as necessary, free of charge. Owner notification letters were mailed July 25, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-25-20-001.",
+   "affected": 172,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2026
+    ]
+   }
+  },
+  {
+   "id": "25V-172",
+   "date": "2025-03-19",
+   "component": "AIR BAGS; ELECTRICAL SYSTEM",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2024 Model S and 2021-2025 Model X vehicles.  An air bag with the incorrect horn pad may have been installed, preventing the horn from sounding.",
+   "consequence": "An inoperative horn may prevent the driver from alerting other drivers, increasing the risk of a crash.",
+   "remedy": "Tesla service will inspect and install an air bag with the correct horn pad as necessary, free of charge.  Owner notification letters were mailed May 20, 2025.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-25-20-001.",
+   "affected": 91,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL X": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ]
+   }
+  },
+  {
+   "id": "25V-170",
+   "date": "2025-03-18",
+   "component": "STRUCTURE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024-2025 Cybertruck vehicles.  The light bar can delaminate and detach from the vehicle.",
+   "consequence": "A detached light bar can become a road hazard, increasing the risk of a crash.",
+   "remedy": "Tesla service will replace the cant rail assembly, free of charge.  Owner notification letters were mailed September 19, 2025.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-25-10-001.",
+   "affected": 46096,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "CYBERTRUCK": [
+     2024,
+     2025
+    ]
+   }
+  },
+  {
+   "id": "25V-092",
+   "date": "2025-02-14",
+   "component": "STEERING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Model 3 and Model Y vehicles operating software prior to 2023.38.4.  The printed circuit board for the electronic power steering assist may experience an overstress condition, causing a loss of power steering assist when the vehicle reaches a stop and then accelerates again.",
+   "consequence": "A loss of power steering assist can require greater steering effort, especially at low speeds, increasing the risk of a crash.",
+   "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed March 25, 2025.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-25-00-004.",
+   "affected": 376241,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2023
+    ],
+    "MODEL 3": [
+     2023
+    ]
+   }
+  },
+  {
+   "id": "25V-002",
+   "date": "2025-01-06",
+   "component": "BACK OVER PREVENTION; ELECTRICAL SYSTEM",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024-2025 Model 3, Model S, 2023-2025 Model X, and Model Y vehicles.  The computer circuit board may short, resulting in the loss of the rearview camera image.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
+   "consequence": "A rearview camera that does not display an image reduces the driver's rear view, increasing the risk of a crash.",
+   "remedy": "Tesla released an over-the-air (OTA) software update, free of charge. Tesla will also identify any vehicles that experienced a circuit board failure, or stress that may lead to a circuit board failure, and replace the affected computers, free of charge.  Owner notification letters were mailed March 7, 2025.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-25-00-001.",
+   "affected": 239382,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2023,
+     2024,
+     2025
+    ],
+    "MODEL 3": [
+     2024,
+     2025
+    ],
+    "MODEL S": [
+     2024,
+     2025
+    ],
+    "MODEL X": [
+     2023,
+     2024,
+     2025
+    ]
+   }
+  },
+  {
+   "id": "24V-967",
+   "date": "2024-12-23",
+   "component": "AIR BAGS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2025 Model S and Model X vehicles.  The driver's air bag could tear during deployment.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 208, \"Occupant Crash Protection\" and 212, \"Windshield Mounting.\"",
+   "consequence": "A torn air bag may not adequately protect an occupant in a crash, increasing the risk of injury.",
+   "remedy": "Tesla service will replace the air bag assembly, free of charge.  Owner notification letters were mailed February 21, 2025.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-20-001.",
+   "affected": 487,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "MODEL X": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ]
+   }
+  },
+  {
+   "id": "24V-935",
+   "date": "2024-12-17",
+   "component": "TIRES",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024 Cybertruck, 2017-2025 Model 3, and 2020-2025 Model Y vehicles.  The tire pressure monitoring system (TPMS) warning light may not remain illuminated between drive cycles, failing to warn the driver of low tire pressure.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 138, \"Tire Pressure Monitoring Systems.\"",
+   "consequence": "Driving with improperly inflated tires increases the risk of a crash.",
+   "remedy": "Tesla released an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed February 15, 2025.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-00-018.",
+   "affected": 696281,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "CYBERTRUCK": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-904",
+   "date": "2024-12-02",
+   "component": "EXTERIOR LIGHTING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024 Model X vehicles.  The parking lights and low beam headlights may flicker.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+   "consequence": "Flickering headlights or parking lights may not suffciently illuminate the roadway, increasing the risk of a crash.",
+   "remedy": "Tesla released an over-the-air (OTA) software update, free of charge.  All vehicles were updated by September 17, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-00-017.",
+   "affected": 25,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL X": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-886",
+   "date": "2024-11-22",
+   "component": "SEATS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024 Model Y vehicles.  The weld attaching the seat recliner mechanism to the front seat backs may fail.",
+   "consequence": "The seat back frame may not properly restrain the occupant during a crash, increasing the risk of injury.",
+   "remedy": "Tesla service will replace the seat assembly, free of charge.  Owner notification letters were mailed January 21, 2025.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-13-004.",
+   "affected": 27,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-832",
+   "date": "2024-11-05",
+   "component": "ELECTRICAL SYSTEM",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024 Cybertruck vehicles.  A fault in the drive inverter may cause a loss of drive power to the wheels.",
+   "consequence": "A loss of drive power can increase the risk of a crash.",
+   "remedy": "Tesla service will replace the drive inverter, free of charge.  Owner notification letters were mailed January 4, 2025.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-40-009.",
+   "affected": 2431,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "CYBERTRUCK": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-718",
+   "date": "2024-09-26",
+   "component": "BACK OVER PREVENTION",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024 Cybertruck vehicles.  The rearview camera image may be delayed after shifting into reverse.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
+   "consequence": "A delayed rearview image reduces the driver's view of what is behind the vehicle, increasing the risk of a crash.",
+   "remedy": "Tesla released an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed November 25, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-00-016.",
+   "affected": 27185,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "CYBERTRUCK": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-615",
+   "date": "2024-08-15",
+   "component": "STRUCTURE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2016 Model X vehicles.  The front and center roof cosmetic trim pieces may be adhered to the vehicle without primer.  As a result, one or both pieces of trim may separate from the vehicle.",
+   "consequence": "Trim that separates from the vehicle during use can create a road hazard and increase the risk of a crash.",
+   "remedy": "Tesla service will test the roof trim adhesion and reattach the trim pieces as necessary, free of charge.  Owner notification letters were mailed October 14, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-12-008.  Vehicles previously repaired under recall 20V-710 will need to have the new inspection and remedy completed.",
+   "affected": 9136,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL X": [
+     2016
+    ]
+   }
+  },
+  {
+   "id": "24V-554",
+   "date": "2024-07-24",
+   "component": "ELECTRICAL SYSTEM; LATCHES/LOCKS/LINKAGES",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2024 Model 3, Model S, Model X, and 2020-2024 Model Y vehicles.  The hood latch assembly may fail to detect an unlatched hood condition after the hood has been opened.",
+   "consequence": "An unlatched hood can fully open, obstructing the driver's view and increasing the risk of a crash.",
+   "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed September 24, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-00-012.",
+   "affected": 1849638,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL 3": [
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL S": [
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL X": [
+     2021,
+     2022,
+     2023,
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-457",
+   "date": "2024-06-19",
+   "component": "STRUCTURE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024 Cybertruck vehicles.  The trunk bed trim sail applique could have been improperly adhered and can loosen.",
+   "consequence": "A loose applique can detach from the vehicle, creating a road hazard for following motorists and increasing the risk of a crash.",
+   "remedy": "Tesla service will apply adhesion promoter and pressure sensitive tape or replace missing applique as necessary, free of charge.  Owner notification letters were mailed August 18, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-12-006.",
+   "affected": 12150,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "CYBERTRUCK": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-456",
+   "date": "2024-06-19",
+   "component": "VISIBILITY",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024 Cybertruck vehicles.  Excessive electrical current can cause the front windshield wiper motor controller to fail.",
+   "consequence": "Windshield wiper failure can reduce visibility, increasing the risk of a crash.",
+   "remedy": "Tesla service will replace the wiper motor, free of charge.  Owner notification letters were mailed October 1, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-17-006.",
+   "affected": 11688,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "CYBERTRUCK": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-376",
+   "date": "2024-05-28",
+   "component": "SEAT BELTS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2012-2024 Model S, 2015-2024 Model X, 2017-2023 Model 3, and 2020-2023 Model Y vehicles.  In the event of an unbelted driver, the seat belt warning light and audible chime may not activate as intended.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+   "consequence": "A seat belt warning system that fails to alert occupants of an unbelted seat belt can increase the risk of injury during a crash.",
+   "remedy": "Tesla will release an over-the-air (OTA) software update.  Owner notification letters were mailed July 26, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-00-008.",
+   "affected": 125233,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL X": [
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-284",
+   "date": "2024-04-19",
+   "component": "AIR BAGS",
+   "summary": "Tesla, Inc. (Tesla) is recalling one 2024 Model 3 vehicle.  The driver seat side air bag module was assembled without a deflector that directs gas flow during deployment.",
+   "consequence": "Without a deflector, the air bag may deploy improperly, increasing the risk of injury during a crash.",
+   "remedy": "Tesla service replaced the side air bag, free of charge.  The affected vehicle was repaired April 12, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-13-001.",
+   "affected": 1,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL 3": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-276",
+   "date": "2024-04-17",
+   "component": "VEHICLE SPEED CONTROL",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2024 Cybertruck vehicles.  The accelerator pedal pad may dislodge and cause the pedal to become trapped by the interior trim.",
+   "consequence": "A trapped accelerator pedal can cause the vehicle to accelerate unintentionally, increasing the risk of a crash.",
+   "remedy": "Tesla service will replace or repair the accelerator pedal assembly, free of charge.  Owner notification letters were mailed June 18, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-33-003.",
+   "affected": 3878,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "CYBERTRUCK": [
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-153",
+   "date": "2024-02-27",
+   "component": "ELECTRICAL SYSTEM; FORWARD COLLISION AVOIDANCE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2013, 2018-2021 Model S, 2020-2021 Model X, 2018-2022 Model 3, and 2020-2022 Model Y vehicles.  A factory reset muted the Pedestrian Warning System (PWS) sounds.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 141, \"Minimum Sound Requirements for Hybrid and Electric Vehicles.\"",
+   "consequence": "Pedestrians may be unaware of an approaching vehicle if the PWS sounds are muted, increasing the risk of a crash.",
+   "remedy": "Tesla released an over-the-air (OTA) software update, release 2023.44.30.14, free of charge.  Owner notification letters were mailed April 27, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-00-006.",
+   "affected": 6557,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2013,
+     2018,
+     2019,
+     2020,
+     2021
+    ],
+    "MODEL X": [
+     2020,
+     2021
+    ]
+   }
+  },
+  {
+   "id": "24V-051",
+   "date": "2024-01-30",
+   "component": "ELECTRICAL SYSTEM",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2012-2023 Model S, 2016-2024 Model X, 2017-2023 Model 3, 2019-2024 Model Y, and 2024 Cybertruck vehicles.  An incorrect font size is displayed on the instrument panel for the Brake, Park, and Antilock Brake System (ABS) warning lights.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 105, \"Hydraulic and Electric Brake Systems\" and 135, \"Light Vehicle Brake Systems.\"",
+   "consequence": "Warning lights with a smaller font size can make critical safety information on the instrument panel difficult to read, increasing the risk of a crash.",
+   "remedy": "Tesla began releasing an over-the-air (OTA) software update, free of charge.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-00-003.",
+   "affected": 2193869,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "CYBERTRUCK": [
+     2024
+    ],
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ]
+   }
+  },
+  {
+   "id": "24V-035",
+   "date": "2024-01-22",
+   "component": "BACK OVER PREVENTION",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Model S, X, and Y vehicles equipped with full self-driving computer 4.0 and running a software release version 2023.44.30 through 2023.44.30.6 or 2023.44.100.  Software instability may prevent the rearview camera image from displaying.",
+   "consequence": "A rearview image that does not display while in reverse decreases the driver's visibility and increases the risk of a crash.",
+   "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed March 22, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-24-00-002.",
+   "affected": 199575,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2023
+    ],
+    "MODEL S": [
+     2023
+    ],
+    "MODEL X": [
+     2023
+    ]
+   }
+  },
+  {
+   "id": "23V-862",
+   "date": "2023-12-19",
+   "component": "ELECTRICAL SYSTEM; LATCHES/LOCKS/LINKAGES",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2023 Model S and X vehicles.  The cabin doors can be unlocked during a crash.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 214, \"Side Impact Protection.\"",
+   "consequence": "An unlocked door may unlatch and open during a crash, increasing the risk of injury.",
+   "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed February 17, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-23-00-009.",
+   "affected": 120423,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2022,
+     2023
+    ]
+   }
+  },
+  {
+   "id": "23V-838",
+   "date": "2023-12-12",
+   "component": "ELECTRICAL SYSTEM",
+   "summary": "Tesla, Inc. (Tesla) is recalling 2012-2023 Model S, 2016-2023 Model X, 2017-2023 Model 3, and 2020-2023 Model Y vehicles equipped with all versions of Autosteer leading up to the version(s) that contains the recall remedy.  In certain circumstances when Autosteer is engaged, the prominence and scope of the feature's controls may not be sufficient to prevent driver misuse of the SAE Level 2 advanced driver-assistance feature.",
+   "consequence": "In certain circumstances when Autosteer is engaged, and the driver does not maintain responsibility for vehicle operation and is unprepared to intervene as necessary or fails to recognize when Autosteer is canceled or not engaged, there may be an increased risk of a crash.",
+   "remedy": "Tesla will release an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed February 10, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-23-00-008.",
+   "affected": 2031220,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ]
+   }
+  },
+  {
+   "id": "23V-743",
+   "date": "2023-11-03",
+   "component": "AIR BAGS; STEERING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2024 Model S and Model X vehicles.  An incorrect air bag may have been installed when the steering yoke or round steering wheel was replaced with a different style of yoke or steering wheel.",
+   "consequence": "An air bag that is not designed to function with the replacement steering yoke or wheel may deploy incorrectly, increasing the risk of injury during a crash.",
+   "remedy": "Tesla Service will inspect and replace the driver air bag as necessary, free of charge.  Owner notification letters were mailed January 2, 2024.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-23-20-005.",
+   "affected": 194,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL X": [
+     2021,
+     2022,
+     2023,
+     2024
+    ]
+   }
+  },
+  {
+   "id": "23V-679",
+   "date": "2023-10-11",
+   "component": "ELECTRICAL SYSTEM; SERVICE BRAKES, HYDRAULIC",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2023 Model X vehicles.  The vehicle controller may fail to detect low brake fluid and will not display a warning light.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 135, \"Light Vehicle Brake Systems.\"",
+   "consequence": "Without a warning light, the vehicle may be driven with low brake fluid, which can reduce braking performance and increase the risk of a crash.",
+   "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed December 12, 2023.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-23-00-005.",
+   "affected": 54676,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL X": [
+     2021,
+     2022,
+     2023
+    ]
+   }
+  },
+  {
+   "id": "23V-489",
+   "date": "2023-07-14",
+   "component": "FORWARD COLLISION AVOIDANCE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Model S, Model X, and Model Y vehicles.  The forward-facing camera may be misaligned, causing some of the active safety features such as emergency braking, forward collision warning, and lane assist to become unavailable without alerting the driver.",
+   "consequence": "Safety features that are unavailable without any warning to the driver may increase the risk of a crash.",
+   "remedy": "Tesla Service will inspect and adjust the pitch angle, as necessary, free of charge.  Owner notification letters were mailed September 12, 2023.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-23-17-006.",
+   "affected": 1337,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2023
+    ],
+    "MODEL S": [
+     2023
+    ],
+    "MODEL X": [
+     2023
+    ]
+   }
+  },
+  {
+   "id": "23V-488",
+   "date": "2023-07-14",
+   "component": "SEAT BELTS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2023 Model S and Model X vehicles.  The front-row seat belts may not be connected properly to the pretensioner anchors, which can cause the seat belts to detach.",
+   "consequence": "A detached seat belt may not properly restrain an occupant during a crash, increasing the risk of injury.",
+   "remedy": "Tesla Service will inspect the front-row seat belts and connect the seat belts to pretensioner anchors, or replace the seat belt assemblies, as necessary, free of charge.  Owner notification letters were mailed September 12, 2023.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-23-20-004.",
+   "affected": 15869,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2021,
+     2022,
+     2023
+    ]
+   }
+  },
+  {
+   "id": "23V-434",
+   "date": "2023-06-19",
+   "component": "ELECTRICAL SYSTEM",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Model 3 and Model Y vehicles.  The pyrotechnic battery disconnect may be defective.",
+   "consequence": "A defective battery disconnect may not isolate the vehicle's high voltage battery after a crash or fault detection, increasing the risk of electrical shock and injury.",
+   "remedy": "Tesla Service will replace the pyrotechnic battery disconnect, free of charge.  Owner notification letters were mailed August 18, 2023.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-23-16-005.",
+   "affected": 26,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2023
+    ],
+    "MODEL 3": [
+     2023
+    ]
+   }
+  },
+  {
+   "id": "23V-422",
+   "date": "2023-06-13",
+   "component": "STRUCTURE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Semi vehicles.  The door open warning indicator only displays when the vehicle's parking brake is not engaged and the side door is not fully latched.  In addition, the door closure warning system allows the operator to dismiss the notification that the side door is unlatched, which could result in driving with an unsecured door.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 206, \"Door Locks and Door Retention Components.\"",
+   "consequence": "An operator may be unaware of an unsecured door and begin driving, increasing the risk of injury to occupants.",
+   "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge.  All affected vehicles were repaired by June 2023.  Owners may contact Tesla customer service at 1-877-798-3752.",
+   "affected": 36,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "SEMI": [
+     2022
+    ]
+   }
+  },
+  {
+   "id": "23V-385",
+   "date": "2023-05-30",
+   "component": "STEERING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2022-2023 Model Y vehicles.  The steering wheel fastener may be loose.",
+   "consequence": "A loose fastener may allow the steering wheel to disconnect from the steering column, which can cause a loss of steering control and increase the risk of a crash.",
+   "remedy": "Tesla Service will inspect and replace the fastener as necessary, free of charge.  Owner notification letters were be mailed July 28, 2023.  Tesla's number for this recall is SB-23-32-001.",
+   "affected": 137,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2022,
+     2023
+    ]
+   }
+  },
+  {
+   "id": "23V-244",
+   "date": "2023-04-05",
+   "component": "BACK OVER PREVENTION",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Model X vehicles equipped with a full self-driving computer 4.0 and running software release version 2023.2.200.  Weak camera signal strength may prevent the rearview image from displaying.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+   "consequence": "A rearview image that does not display while in reverse decreases the driver's visibility, increasing the risk of injury or crash.",
+   "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge.  All affected vehicles have been remedied.  Owners may contact Tesla customer service at 1-877-798-3752.",
+   "affected": 38,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL X": [
+     2023
+    ]
+   }
+  },
+  {
+   "id": "23V-235",
+   "date": "2023-03-31",
+   "component": "SUSPENSION",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2018-2019 Model 3 vehicles.  The front suspension lateral link fasteners may loosen, allowing the lateral link to separate from the sub-frame.",
+   "consequence": "A lateral link separation could shift the wheel alignment, causing instability and increasing the risk of a crash.",
+   "remedy": "Tesla Service will tighten or replace the lateral link fasteners as necessary, free of charge.  Owner notification letters were mailed May 30, 2023.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-23-31-001.  This recall is an expansion of previous recall number 21V-835.",
+   "affected": 422,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL 3": [
+     2018,
+     2019
+    ]
+   }
+  },
+  {
+   "id": "23V-205",
+   "date": "2023-03-24",
+   "component": "PARKING BRAKE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Semi trucks.  The electronic parking brake valve module (PVM) may fail to move into the park position when the parking brake is activated.",
+   "consequence": "A parking brake that is not engaged as expected when the driver releases the brakes may allow the vehicle to rollaway, increasing the risk of crash.",
+   "remedy": "Tesla service will replace the PVM, free of charge.  All affected vehicles were repaired by April 10, 2023.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-23-33-001.",
+   "affected": 35,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "SEMI": [
+     2022
+    ]
+   }
+  },
+  {
+   "id": "23V-130",
+   "date": "2023-02-27",
+   "component": "SEAT BELTS; SEATS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2022-2023 Model Y vehicles.  The bolts securing the second-row seat back frames may not have been securely tightened.",
+   "consequence": "A loose seat frame bolt may reduce the seat belt system's performance, increasing the risk of injury during a crash.",
+   "remedy": "Tesla Service Centers will inspect and tighten the bolts as necessary, free of charge.  Owner notification letters are expected to be mailed April 25, 2023.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-23-13-001.",
+   "affected": 3470,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2022,
+     2023
+    ]
+   }
+  },
+  {
+   "id": "23V-085",
+   "date": "2023-02-15",
+   "component": "STEERING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2016-2023 Model S, Model X, 2017-2023 Model 3, and 2020-2023 Model Y vehicles equipped with Full Self-Driving Beta (FSD Beta) software or pending installation.Â  The FSD Beta system may allow the vehicle to act unsafe around intersections, such as traveling straight through an intersection while in a turn-only lane, entering a stop sign-controlled intersection without coming to a complete stop, or proceeding into an intersection during a steady yellow traffic signal without due caution. In addition, the system may respond insufficiently to changes in posted speed limits or not adequately account for the driver's adjustment of the vehicle's speed to exceed posted speed limits.",
+   "consequence": "FSD Beta software that allows a vehicle to exceed speed limits or travel through intersections in an unlawful or unpredictable manner increases the risk of a crash.",
+   "remedy": "Tesla will release an over-the-air (OTA) software update, free of charge.Â  Owner notification letters were mailed April 15, 2023.Â  Owners may contact Tesla customer service at 1-877-798-3752.Â  Tesla's number for this recall is SB-23-00-001.",
+   "affected": 362758,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ]
+   }
+  },
+  {
+   "id": "22V-895",
+   "date": "2022-12-05",
+   "component": "SUSPENSION",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Model Y vehicles.  The front suspension lateral link fasteners may not have been properly attached to the sub-frame.",
+   "consequence": "A loose fastener can allow the lateral link to separate from the sub-frame, causing instability and increasing the risk of a crash.",
+   "remedy": "Tesla Service will tighten or replace the fasteners as necessary, free of charge.  Owner notification letters were mailed February 7, 2023.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-31-002.",
+   "affected": 26,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2023
+    ]
+   }
+  },
+  {
+   "id": "22V-844",
+   "date": "2022-11-15",
+   "component": "EXTERIOR LIGHTING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2023 Model 3 and 2020-2023 Model Y vehicles.  One or both taillights may intermittently fail to illuminate.",
+   "consequence": "A taillight that fails to illuminate may reduce the visibility of the vehicle, increasing the risk of a crash.",
+   "remedy": "Tesla has released an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed January 14, 2023.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-00-016.",
+   "affected": 321628,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2023
+    ]
+   }
+  },
+  {
+   "id": "22V-843",
+   "date": "2022-11-15",
+   "component": "AIR BAGS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2023 Model X vehicles.  The restraint control module (RCM) calibration may cause the front passenger air bag to deploy incorrectly during certain low speed crashes.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+   "consequence": "A passenger air bag that does not deploy as intended increases the risk of injury during a crash.",
+   "remedy": "Tesla has released an over-the-air (OTA) software update to recalibrate the RCM, free of charge.  Owner notification letters were mailed January 14, 2023.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-00-015.",
+   "affected": 29348,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL X": [
+     2021,
+     2022,
+     2023
+    ]
+   }
+  },
+  {
+   "id": "22V-818",
+   "date": "2022-11-01",
+   "component": "STEERING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2017-2021 Model S and Model X vehicles.  The electronic power assist steering (EPAS) system may experience a loss of power steering assist when driving on rough roads or after hitting a pothole.",
+   "consequence": "A loss of power steering assist can require greater steering effort, especially at low speeds, increasing the risk of a crash.",
+   "remedy": "Tesla has released an over-the-air (OTA) software update to recalibrate the EPAS system, free of charge.  Owner notification letters were mailed December 31, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-00-014.",
+   "affected": 40168,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021
+    ],
+    "MODEL X": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021
+    ]
+   }
+  },
+  {
+   "id": "22E-092",
+   "date": "2022-11-01",
+   "component": "VISIBILITY",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021 Model S exterior side rearview mirrors, part numbers: 1622232-00-B and 1622233-00-B.  The driver side exterior rearview mirrors are convex (curved glass) and the passenger side mirrors do not include the \"Objects in Mirror Are Closer Than They Appear\" etched warning.  As such, these mirrors fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+   "consequence": "When using the incorrect mirrors, the driver may misjudge the distance of other vehicles, increasing the risk of a crash.",
+   "remedy": "Tesla Service will replace the mirrors, free of charge.  Owner notification letters were mailed December 31, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-12-002.",
+   "affected": 53,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2021
+    ]
+   }
+  },
+  {
+   "id": "22V-798",
+   "date": "2022-10-21",
+   "component": "SEAT BELTS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2017-2022 Model 3 vehicles.  The second-row left seat belt buckle and second-row center seat  belt anchor may have been incorrectly reassembled during vehicle service.",
+   "consequence": "An incorrectly reassembled seat belt anchor can impair the performance of the seat belt during a crash, increasing the risk of injury.",
+   "remedy": "Tesla Service will inspect and reassemble the seat belt anchors as necessary, free of charge.  Owner notification letters were mailed December 20, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-20-004.",
+   "affected": 24064,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-702",
+   "date": "2022-09-19",
+   "component": "VISIBILITY",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2017-2022 Model 3, 2020-2022 Model Y, and 2021-2022 Model S and Model X vehicles.  The window automatic reversal system may not react correctly after detecting an obstruction.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 118, \"Power-Operated Window Systems.\"",
+   "consequence": "A closing window may exert excessive force by pinching a driver or passenger before retracting, increasing the risk of injury.",
+   "remedy": "Tesla will perform an over-the-air (OTA) software update of the automatic window reversal system, free of charge.  Owner notification letters were mailed March 31, 2032.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-00-013.",
+   "affected": 1096762,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2021,
+     2022
+    ],
+    "MODEL X": [
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-526",
+   "date": "2022-07-21",
+   "component": "AIR BAGS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2022 Model S vehicles.  The front bumper carrier structure may alter the vehicle's crash detection, causing the front passenger air bag to deploy incorrectly during certain low speed crashes.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+   "consequence": "A passenger air bag that does not deploy as intended increases the risk of injury.",
+   "remedy": "Tesla Service will replace the front bumper carrier structure, free of charge.  Owner notification letters were mailed September 19, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-10-006.",
+   "affected": 5,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-317",
+   "date": "2022-05-09",
+   "component": "ELECTRICAL SYSTEM; FORWARD COLLISION AVOIDANCE; LANE DEPARTURE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2020-2021 Model 3 and 2021 Model Y vehicles.  The fisheye and narrow camera cable terminals were incorrectly installed in the cable harness connector, resulting in swapped camera views.",
+   "consequence": "Swapped camera views can prevent the vehicle's cameras from detecting crossing objects and high-curvature lane lines, impairing the Autosteer and Automatic Emergency Braking (AEB) performance, and increasing the risk of a crash.",
+   "remedy": "Tesla Service will correct the swapped terminals and recalibrate the cameras, free of charge.  Owner notification letters were mailed July 8, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-17-007.",
+   "affected": 7,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2021
+    ],
+    "MODEL 3": [
+     2021
+    ]
+   }
+  },
+  {
+   "id": "22V-296",
+   "date": "2022-05-03",
+   "component": "BACK OVER PREVENTION; EQUIPMENT",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2022 Model S, Model X, and 2022 Model 3 and Model Y vehicles operating certain firmware releases.  The infotainment central processing unit (CPU) may overheat during the preparation or process of fast-charging, causing the CPU to lag or restart.",
+   "consequence": "A lagging or restarting CPU may prevent the center screen from displaying the rearview camera image, gear selection, windshield visibility control settings, and warning lights, increasing the risk of a crash.",
+   "remedy": "Tesla will perform an over-the-air (OTA) software update that will improve CPU temperature management, free of charge.  Owner notification letters were mailed July 1, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-00-009.",
+   "affected": 129960,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2022
+    ],
+    "MODEL 3": [
+     2022
+    ],
+    "MODEL S": [
+     2021,
+     2022
+    ],
+    "MODEL X": [
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-264",
+   "date": "2022-04-18",
+   "component": "SEATS; STRUCTURE",
+   "summary": "Tesla, Inc. (Tesla) is recalling one 2022 Model X vehicle.  A body structure reinforcement bracket was not installed at the second-row seat.  As such, this vehicle fails to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 207, \"Seating Systems\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "The second-row seat may not properly restrain occupants during a crash, increasing the risk of injury.",
+   "remedy": "Tesla will replace the vehicle, free of charge.  The recall was completed April 28, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.",
+   "affected": 1,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL X": [
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-263",
+   "date": "2022-04-18",
+   "component": "ELECTRICAL SYSTEM",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2018-2022 Model 3 Performance vehicles.  The unit of speed (mph or km/h) may fail to display on the speedometer while in Track Mode.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 101, \"Control and Displays.\"",
+   "consequence": "The driver may not know how fast the vehicle is traveling without the mph or km/h unit display, increasing the risk of a crash.",
+   "remedy": "Tesla will perform an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed June 17, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-00-008.",
+   "affected": 48184,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL 3": [
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-235",
+   "date": "2022-04-12",
+   "component": "ELECTRICAL SYSTEM; FORWARD COLLISION AVOIDANCE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2020-2022 Model Y, Model X, Model S, and 2017-2022 Model 3 vehicles.  The Boombox function allows sounds to be played through an external speaker while the vehicle is in motion, which may obscure the Pedestrian Warning System (PWS) sounds.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 141, \"Minimum Sound Requirements for Hybrid and Electric Vehicles.\"",
+   "consequence": "Pedestrians may be unaware of an approaching vehicle if the PWS sounds are obscured, increasing the risk of a crash.",
+   "remedy": "Tesla will perform an over-the-air (OTA) software update that will disable the Boombox functionality when the vehicle is in Drive, Neutral and Reverse modes, including Summon and Smart Summon, free of charge.  Owner notification letters were mailed June 6, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-00-003.  Note: This recall supersedes recall 22V-063.  Vehicles configured with Summon or Smart Summon and already remedied under 22V-063 will need to have the new remedy software installed.",
+   "affected": 594894,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL X": [
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-233",
+   "date": "2022-04-08",
+   "component": "AIR BAGS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2022 Model X vehicles.  The left or right front-row side curtain air bags may not deploy as intended when the windows are lowered.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 226, \"Ejection Mitigation.\"",
+   "consequence": "Improper side curtain air bag deployment can increase the risk of injury during a crash.",
+   "remedy": "Tesla Service Centers will replace the left and right front-row side curtain air bags, free of charge.  Owner notification letters were mailed July 16, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-20-003.",
+   "affected": 7289,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL X": [
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-169",
+   "date": "2022-03-18",
+   "component": "BACK OVER PREVENTION",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2018-2019 Model S, Model X, and 2017-2020 Model 3 vehicles equipped with Autopilot Computer 2.5 and operating certain firmware releases.  The rearview image may not immediately display when the vehicle begins to reverse.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
+   "consequence": "A delayed rearview camera image reduces the driver's rear view, increasing the risk of a crash.",
+   "remedy": "Tesla will perform an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed May 17, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-00-004.",
+   "affected": 947,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020
+    ],
+    "MODEL S": [
+     2018,
+     2019
+    ],
+    "MODEL X": [
+     2018,
+     2019
+    ]
+   }
+  },
+  {
+   "id": "22V-104",
+   "date": "2022-02-23",
+   "component": "AIR BAGS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2022 Model S vehicles.  The right or left side curtain air bag inflators may have been assembled incorrectly.",
+   "consequence": "An incorrectly assembled inflator can cause a delayed or improper deployment of the side curtain air bag, increasing the risk of injury during a crash.",
+   "remedy": "Tesla Service Centers will replace the side curtain air bags, free of charge.  Owner notification letters were mailed April 28, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-20-001.",
+   "affected": 9,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-063",
+   "date": "2022-02-04",
+   "component": "ELECTRICAL SYSTEM; FORWARD COLLISION AVOIDANCE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2020-2022 Model S, Model X, Model Y, and 2017-2022 Model 3 vehicles.  The Boombox function allows sounds to be played through an external speaker while the vehicle is in motion, which may obscure the Pedestrian Warning System (PWS) sounds.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 141, \"Minimum Sound Requirements for Hybrid and Electric Vehicles.\"",
+   "consequence": "Pedestrians may be unaware of an approaching vehicle if the PWS sounds are obscured, increasing the risk of a crash.",
+   "remedy": "Tesla will perform an over-the-air (OTA) software update that will disable the Boombox functionality when the vehicle is in Drive, Neutral and Reverse modes, free of charge.  Owner notification letters are expected to be mailed April 5, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-00-003.  Note: This recall has been superseded by Recall 22V-235.  Tesla's number for the new recall is SB-22-00-003.",
+   "affected": 578607,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL X": [
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-050",
+   "date": "2022-02-02",
+   "component": "ELECTRICAL SYSTEM; VISIBILITY",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2022 Model 3, Model S, Model X, and 2020-2022 Model Y vehicles.  A software error may cause a valve in the heat pump to open unintentionally and trap the refrigerant inside the evaporator, resulting in decreased defrosting performance.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 103, \"Windshield Defrosting and Defogging Systems.\"",
+   "consequence": "Decreased defrosting performance may reduce the driver's visibility, increasing the risk of a crash.",
+   "remedy": "Tesla will perform an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed April 1, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-18-002.",
+   "affected": 26681,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2021,
+     2022
+    ],
+    "MODEL X": [
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-045",
+   "date": "2022-02-01",
+   "component": "ELECTRICAL SYSTEM; SEAT BELTS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021-2022 Model S and Model X, 2017-2022 Model 3, and 2020-2022 Model Y vehicles.  The audible chime may not activate when the vehicle starts and the driver has not buckled their seat belt.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
+   "consequence": "The driver may be unaware that their seat belt is not fastened, increasing the risk of injury during a crash.",
+   "remedy": "Tesla will perform an over-the-air (OTA) software update, free of charge.  Owner notification letters were mailed April 1, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-00-002.",
+   "affected": 817143,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2021,
+     2022
+    ],
+    "MODEL X": [
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "22V-037",
+   "date": "2022-01-27",
+   "component": "STEERING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2016-2022 Model S and Model X, 2017-2022 Model 3, and 2020-2022 Model Y vehicles.  The \"rolling stop\" functionality available as part of the Full Self-Driving (Beta) software may allow the vehicle to travel through an all-way stop intersection without first coming to a stop.",
+   "consequence": "Failing to stop at a stop sign can increase the risk of a crash.",
+   "remedy": "Tesla will perform an over-the-air (OTA) software update that disables the \"rolling stop\" functionality, free of charge.  Owner notification letters were mailed March 28, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-22-00-001.",
+   "affected": 53822,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "21V-00D",
+   "date": "2021-12-21",
+   "component": "BACK OVER PREVENTION; ELECTRICAL SYSTEM; VISIBILITY",
+   "summary": "Tesla, Inc. (Tesla) is recalling all 2017-2020 Model 3 vehicles.  The rearview camera cable harness may be damaged by the opening and closing of the trunk lid, preventing the rearview camera image from displaying.",
+   "consequence": "A rearview camera that does not function reduces the driver's rear view, increasing the risk of a crash.",
+   "remedy": "Tesla Service will inspect and install a guide protector and new cable harness as necessary, free of charge.  Owner notification letters were mailed April 24, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-21-17-008.",
+   "affected": 356309,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020
+    ]
+   }
+  },
+  {
+   "id": "21V-00B",
+   "date": "2021-12-21",
+   "component": "LATCHES/LOCKS/LINKAGES",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2014-2021 Model S vehicles.  The front trunk latch assembly may be misaligned, preventing the secondary hood latch from engaging.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 113, \"Hood Latch System.\"",
+   "consequence": "If the primary latch is inadvertently released and the secondary latch is not engaged, the hood could open unexpectedly, obstructing the driver's view and increasing the risk of a crash.",
+   "remedy": "Tesla Service will inspect and reposition the latch assembly as necessary, free of charge.  Owner notification letters were mailed February 18, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-21-11-003.",
+   "affected": 130441,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021
+    ]
+   }
+  },
+  {
+   "id": "21V-912",
+   "date": "2021-11-21",
+   "component": "SUSPENSION",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2020-2022 Model Y vehicles.  The front and rear suspension knuckles may fracture, causing the suspension links to separate.",
+   "consequence": "Suspension links that separate can reduce vehicle stability and control, increasing the risk of a crash.",
+   "remedy": "Tesla Service will inspect and replace the knuckles as necessary, free of charge.  Owner notification letters were mailed January 18, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-21-31-004.",
+   "affected": 826,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  {
+   "id": "21V-868",
+   "date": "2021-11-09",
+   "component": "AIR BAGS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2021 Model X and Model S vehicles.  The driver's air bag cushion may tear during deployment.",
+   "consequence": "A torn air bag may not adequately protect an occupant in a crash, increasing their risk of injury.",
+   "remedy": "Tesla Service will replace the driver's air bag, free of charge.  Owner notification letters were mailed January 7, 2022.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-21-20-007.",
+   "affected": 7600,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2021
+    ],
+    "MODEL X": [
+     2021
+    ]
+   }
+  },
+  {
+   "id": "21V-846",
+   "date": "2021-10-29",
+   "component": "FORWARD COLLISION AVOIDANCE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2017-2021 Model S, Model 3, Model X, and 2020-2021 Model Y vehicles operating software version 2021.36.5.2.  A communication error may cause false forward-collision warning (FCW) or unexpected activation of the automatic emergency brake (AEB) system.",
+   "consequence": "Unexpected activation of the AEB system may cause the car to stop suddenly, increasing the risk of a crash.",
+   "remedy": "Tesla Service has released an over-the-air (OTA) software update, free of charge.  The recall began October 25, 2021.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-21-00-004.",
+   "affected": 11728,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021
+    ],
+    "MODEL S": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021
+    ],
+    "MODEL X": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021
+    ]
+   }
+  },
+  {
+   "id": "21V-835",
+   "date": "2021-10-25",
+   "component": "SUSPENSION",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2020-2021 Model Y and 2019-2021 Model 3 vehicles.  The front suspension lateral link fasteners may loosen, allowing the lateral link to separate from the sub-frame.",
+   "consequence": "A lateral link separation could shift the wheel alignment, causing instability and increasing the risk of a crash.",
+   "remedy": "Tesla Service will tighten or replace the lateral link fasteners as necessary, free of charge.  Owner notification letters were mailed December 20, 2021.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-21-31-003.",
+   "affected": 2791,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021
+    ],
+    "MODEL 3": [
+     2019,
+     2020,
+     2021
+    ]
+   }
+  },
+  {
+   "id": "21V-834",
+   "date": "2021-10-25",
+   "component": "AIR BAGS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2020-2021, 2023 Model 3 vehicles.  The left and/or right side curtain air bag may have been improperly secured to the roof rail, which could result in a twisted air bag.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard numbers 214, \"Side Impact Protection\" and 226, \"Ejection Mitigation.\"",
+   "consequence": "A twisted side curtain air bag may improperly deploy, increasing the risk of injury or occupant ejection during a crash.",
+   "remedy": "Tesla Service will inspect and realign the left and right side curtain air bag as necessary, free of charge.  Owner notification letters were mailed December 23, 2021.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-21-20-006.",
+   "affected": 3,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL 3": [
+     2020,
+     2021,
+     2023
+    ]
+   }
+  },
+  {
+   "id": "21V-389",
+   "date": "2021-05-25",
+   "component": "SEAT BELTS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2018-2020 Model 3 and 2019-2021 Model Y vehicles.  One or both fasteners that secure the front seat shoulder belt to the b-pillar may not be properly attached.",
+   "consequence": "An improperly attached fastener may prevent the seat belt system from performing as designed, increasing the risk of injury.",
+   "remedy": "Tesla Service will inspect and repair both fasteners if necessary, free of charge.  Owner notification letters were mailed July 23, 2021.  Owners may contact Tesla customer service online by visiting www.tesla.com/support/contact or by calling 1-877-79-TESLA (or 1-877-798-3752).  Tesla's number for this recall is SB-21-20-001.",
+   "affected": 5530,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2019,
+     2020,
+     2021
+    ],
+    "MODEL 3": [
+     2018,
+     2019,
+     2020
+    ]
+   }
+  },
+  {
+   "id": "21V-388",
+   "date": "2021-05-25",
+   "component": "SEAT BELTS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2019-2021 Model Y vehicles.  One or both fasteners that secure the left and right second row seat belt retractors may not be properly attached.",
+   "consequence": "Improperly attached fasteners may prevent the seat belt retention system from performing as designed, increasing the risk of injury.",
+   "remedy": "Tesla Service will inspect and replace both fasteners if necessary, free of charge.  Owner notification letters were mailed July 23, 2021.  Owners may contact Tesla customer service online by visiting www.tesla.com/support/contact or by calling 1-877-79-TESLA (or 1-877-798-3752).  Tesla's number for this recall is SB-21-20-002.",
+   "affected": 2166,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2019,
+     2020,
+     2021
+    ]
+   }
+  },
+  {
+   "id": "21V-387",
+   "date": "2021-05-25",
+   "component": "SERVICE BRAKES, HYDRAULIC",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2019-2021 Model 3 and 2020-2021 Model Y vehicles.  The brake caliper bolts may be loose, allowing the brake caliper to separate and contact the wheel rim.",
+   "consequence": "Contact with the rim may cause a loss of tire pressure, increasing the risk of a crash.",
+   "remedy": "Tesla Service will inspect and tighten, or replace the caliper bolts as necessary, free of charge.  Owner notification letters were mailed July 23, 2021.  Owners may contact Tesla customer service online by visiting www.tesla.com/support/contact or by calling 1-877-79-TESLA (or 1-877-798-3752).  Tesla's number for this recall is SB-21-33-002.",
+   "affected": 5974,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020,
+     2021
+    ],
+    "MODEL 3": [
+     2019,
+     2020,
+     2021
+    ]
+   }
+  },
+  {
+   "id": "21V-035",
+   "date": "2021-01-29",
+   "component": "BACK OVER PREVENTION; EXTERIOR LIGHTING; VISIBILITY",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2012-2018 Tesla Model S and 2016-2018 Model X vehicles with a center display equipped with a NVIDIA Tegra 3 processor and an 8GB eMMC NAND flash memory device.  When the 8GB eMMC NAND flash memory device for the center display reaches lifetime wear, the eMMC controller will no longer be able to maintain the integrity of the filesystem, causing a failure in some of the center display functions.",
+   "consequence": "The eMMC controller wear-out condition can cause the loss of the rearview camera display, defrost/defog control settings, and exterior turn signal lighting, reducing visibility and increasing the risk of a crash.",
+   "remedy": "Owners should ensure their vehicles are operating firmware release 2020.48.48.12 or newer, which will alert owners if the eMMC is approaching lifetime wear.  Tesla will notify owners, and will replace the VCM daughterboard with one containing an enhanced eMMC controller, free of charge.  The recall began March 29, 2021.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-21-21-001.",
+   "affected": 134951,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018
+    ]
+   }
+  },
+  {
+   "id": "20V-710",
+   "date": "2020-11-17",
+   "component": "STRUCTURE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2016 Model X vehicles.  The front and spine cosmetic roof trim may have been adhered to the vehicle without first using primer.  As a result, one or both pieces of trim may separate from the vehicle while moving.",
+   "consequence": "Trim that separates from the vehicle during use can cause a road hazard and increase the risk of a crash.",
+   "remedy": "Tesla will notify owners, and dealers will test the roof trim adhesion, and, as necessary, apply primer, free of charge.  The recall began January 15, 2021.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-20-12-005.  This recall has been superseded by Recall 24V615 (SB-24-12-008).",
+   "affected": 9136,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL X": [
+     2016
+    ]
+   }
+  },
+  {
+   "id": "20V-709",
+   "date": "2020-11-17",
+   "component": "SUSPENSION",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2020 Model Y vehicles.  The bolts connecting the front upper control arm and steering knuckle may have not been properly tightened, allowing the upper control arm to detach from the steering knuckle.",
+   "consequence": "A detached upper control arm can cause the wheels to lean in or out, decreasing the driver's ability to steer and increasing the risk of a crash.",
+   "remedy": "Tesla will notify owners, and dealers will inspect, and as necessary, tighten the bolts, free of charge.  The recall began January 15, 2021.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-20-31-012.",
+   "affected": 401,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020
+    ]
+   }
+  },
+  {
+   "id": "20V-609",
+   "date": "2020-09-30",
+   "component": "EXTERIOR LIGHTING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2020 Model Y vehicles equipped with a global rear lamp and tow package configuration.  A software error prevents the illumination of trailer brake lights.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
+   "consequence": "Trailer brake lights that fail to illuminate during braking increase the risk of a crash.",
+   "remedy": "Tesla will notify owners, and has released the firmware update over-the-air (OTA) to vehicles as of September 23, 2020.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-20-00-002.",
+   "affected": 2567,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL Y": [
+     2020
+    ]
+   }
+  },
+  {
+   "id": "20V-062",
+   "date": "2020-02-05",
+   "component": "STEERING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2015-2016 Model X vehicles.  The aluminum bolts that attach the power steering gear assist motor to the gear housing may corrode and fracture causing a reduction or complete loss of power steering assist.",
+   "consequence": "Loss of power steering assist would require a higher steering effort, especially at lower speeds, which may increase the risk of a crash.",
+   "remedy": "Tesla will notify owners, and Tesla Service Centers will replace the steering gear mounting bolts with coated steel bolts, and add a  corrosion-preventative sealer to the steering gear motor housing and motor connection bolts. If the mounting bolts are found to be broken or break during removal and cannot be removed, a new steering gear will also be installed. All services will be performed free of charge. The recall began February 15, 2021. Owners may contact Tesla customer service at 1-877-798-3752.",
+   "affected": 14113,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL X": [
+     2015,
+     2016
+    ]
+   }
+  },
+  {
+   "id": "19V-719",
+   "date": "2019-10-10",
+   "component": "EQUIPMENT",
+   "summary": "Tesla Motors, Inc. (Tesla) is recalling certain 2019 Tesla Model 3 vehicles. The driver-side sun visor may not have the required air bag warning information.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 208, \"Occupant Crash Protection.\"",
+   "consequence": "Failure to provide the air bag warning information increases the risk of injury.",
+   "remedy": "Tesla will notify owners, and Tesla Service Centers will inspect the visor and replace it, as necessary, free of charge.  The recall began December 6, 2019.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-19-15-003.",
+   "affected": 89,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL 3": [
+     2019
+    ]
+   }
+  },
+  {
+   "id": "19V-002",
+   "date": "2019-01-07",
+   "component": "AIR BAGS",
+   "summary": "Tesla, Inc. (Tesla) is recalling all 2014-2016 Model S vehicles equipped with certain air bag inflators assembled as part of the passenger frontal air bag modules used as original equipment or replacement equipment.  In the event of a crash necessitating deployment of the passenger frontal air bag, these inflators may explode due to propellant degradation occurring after long-term exposure to absolute humidity and temperature cycling.",
+   "consequence": "An inflator explosion may result in sharp metal fragments striking the driver or other occupants resulting in serious injury or death.",
+   "remedy": "Tesla will notify owners, and Tesla Service Centers will replace the passenger frontal air bag modules, free of charge.  The recall began May 29, 2019.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-19-20-001.",
+   "affected": 68673,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2014,
+     2015,
+     2016
+    ]
+   }
+  },
+  {
+   "id": "18V-204",
+   "date": "2018-03-29",
+   "component": "STEERING",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2012-2016 Tesla Model S vehicles equipped with Bosch steering racks.  The aluminum bolts that attach the power steering gear assist motor to the gear housing may corrode and fracture causing a reduction or complete loss of power steering assist.",
+   "consequence": "Loss of power steering assist would require a higher steering effort, especially at lower speeds, which may increase the risk of a crash.",
+   "remedy": "Tesla will notify owners, and Tesla Service Centers will replace the steering gear mounting bolts and add a corrosion-preventative sealer, free of charge.  The recall began May 7, 2019.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-18-32-002.",
+   "affected": 70421,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016
+    ]
+   }
+  },
+  {
+   "id": "18V-031",
+   "date": "2018-01-09",
+   "component": "AIR BAGS",
+   "summary": "Tesla, Inc. (Tesla) is recalling all 2013 Model S vehicles equipped with certain air bag inflators assembled as part of the passenger frontal air bag modules used as original equipment or replacement equipment.  In the event of a crash necessitating deployment of the passenger frontal air bag, these inflators may explode due to propellant degradation occurring after long-term exposure to absolute humidity and temperature cycling.",
+   "consequence": "An inflator explosion may result in sharp metal fragments striking the driver or other occupants resulting in serious injury or death.",
+   "remedy": "Tesla will notify owners, and Tesla Service Centers will replace the passenger frontal air bag modules, free of charge.  The recall is expected to begin in March 2018.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-18-20-001.",
+   "affected": 17846,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2013
+    ]
+   }
+  },
+  {
+   "id": "17V-639",
+   "date": "2017-10-12",
+   "component": "SEATS",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2016-2017 Model X vehicles.  The left-side, second row, reclining seat backs may not fully latch due to having incorrectly adjusted recliner mechanism cables.  As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems,\" and 210, \"Seat Belt Assembly Anchorages.\"",
+   "consequence": "If the seat back moves forward in the event of a crash, it can increase the risk of injury.",
+   "remedy": "Tesla will notify owners, and Tesla service technicians will correct the cable adjustment for the left-side, fold-flat, second row, seat recliner mechanism, free of charge.  The recall began on November 10, 2017.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-17-13-004.",
+   "affected": 4582,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL X": [
+     2016,
+     2017
+    ]
+   }
+  },
+  {
+   "id": "17V-260",
+   "date": "2017-04-19",
+   "component": "PARKING BRAKE",
+   "summary": "Tesla, Inc. (Tesla) is recalling certain 2016 Model S and Model X vehicles.  The electric parking brake calipers have an internal gear that may be improperly manufactured, possibly resulting in the gear fracturing during parking brake application or release.",
+   "consequence": "If the gear breaks during parking brake release, the vehicle will not be able to be moved.  If the gear breaks during parking brake application, the parking brake may not adequately hold the vehicle, potentially resulting in the vehicle rolling, increasing the risk of a crash.",
+   "remedy": "Tesla will notify owners, and service centers will replace both the left and right electric parking brake calipers, free of charge.  The recall began March 6, 2018.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-17-33-002.",
+   "affected": 31709,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016
+    ],
+    "MODEL X": [
+     2016,
+     2017
+    ]
+   }
+  },
+  {
+   "id": "17V-023",
+   "date": "2017-01-10",
+   "component": "AIR BAGS",
+   "summary": "Tesla Motors, Inc. (Tesla) is recalling all 2012 Model S vehicles.  These vehicles are equipped with certain air bag inflators assembled as part of the passenger frontal air bag modules used as original equipment or replacement equipment.  In the event of a crash necessitating deployment of the frontal air bags, these inflators may rupture due to propellant degradation occurring after long-term exposure to absolute humidity and temperature cycling.",
+   "consequence": "An inflator rupture may result in metal fragments striking the vehicle occupants resulting in serious injury or death.",
+   "remedy": "Tesla will notify owners, and dealers will replace the front passenger air bag, free of charge.  The recall began September 12, 2017.  Owners may contact Tesla customer service at 1-877-798-3752.",
+   "affected": 2997,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2012
+    ]
+   }
+  },
+  {
+   "id": "16E-091",
+   "date": "2016-12-06",
+   "component": "ELECTRICAL SYSTEM; EQUIPMENT",
+   "summary": "Tesla Motors, Inc. (Tesla) is recalling certain Universal Mobile Connector Adapters, models NEMA 14-30 (part number 1018243-00-A or 1018243-00-B), NEMA 10-30 (part number 1016174-00-B), and NEMA 6-50 (part number 1016021-00-B or 1016021-00-A).  The affected adapters may have insufficient welds within the cable which can result in increased electrical resistance.",
+   "consequence": "Increased electrical resistance may cause overheating or arcing, increasing the risk of a fire.",
+   "remedy": "Tesla will notify owners and will provide them with a replacement adapter, free of charge.  The recall began on January 12, 2017.  Owners may contact Tesla customer service at 1-877-798-3752.",
+   "affected": 6729,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {}
+  },
+  {
+   "id": "16V-192",
+   "date": "2016-04-06",
+   "component": "SEATS",
+   "summary": "Tesla Motors, Inc. (Tesla) is recalling certain model year 2016 Model X vehicles manufactured September 29, 2015, to March 30, 2016.  In the affected vehicles, the third row seat back may move forward under load such as in a frontal collision.  As such, the vehicles do not conform to Federal Motor Vehicle Safety Standard (FMVSS) number 207, \"Seating Systems.\"",
+   "consequence": "If the third row seat does not remain in its adjusted position, there may be an increased risk of injury to an occupant in the event of a crash.",
+   "remedy": "Tesla will notify owners, and dealers will replace all affected third row seats, free of charge.  The recall began on April 20, 2016.  Owners may contact Tesla customer service at 1-844-248-3752 or by email at ServiceHelpNA@teslamotors.com.  Tesla's number for this recall is SB-16-13-003",
+   "affected": 2676,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL X": [
+     2016
+    ]
+   }
+  },
+  {
+   "id": "15V-780",
+   "date": "2015-11-23",
+   "component": "SEAT BELTS",
+   "summary": "Tesla Motors, Inc. (Tesla) is recalling certain model year 2012-2015 Model S vehicles manufactured May 31, 2012, to November 12, 2015.  The affected vehicles are equipped with driver or front passenger seat belts that may be improperly connected to the outboard lap pretensioner.",
+   "consequence": "If the seat belt is not correctly attached to the pretensioner, it may not properly restrain the seat occupant in the event of a crash, increasing their risk of injury.",
+   "remedy": "Tesla will notify owners, and service centers will inspect the driver and front passenger seat belts, correcting their connection, as necessary, free of charge.  The recall began on December 14, 2015.  Owners may contact Tesla customer service at 1-877-798-3752.  Tesla's number for this recall is SB-15-20-002.",
+   "affected": 59415,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015
+    ]
+   }
+  },
+  {
+   "id": "14V-006",
+   "date": "2014-01-13",
+   "component": "ELECTRICAL SYSTEM; EQUIPMENT",
+   "summary": "Tesla Motors, Inc. (Tesla) is recalling certain model year 2013 Model S vehicles equipped for, and delivered with, certain NEMA 14-50 (240 volt) Universal Mobile Connector (UMC) adapters.  During charging, the adapter, cord, or wall outlet could overheat.",
+   "consequence": "An overheated adapter, cord, or wall outlet increases the risk of burn injury and/or fire.",
+   "remedy": "Tesla will notify owners and provide an over-the-air (OTA) software update.  Some owners have already received this update.  This update allows the Model S on board charging system to detect any unexpected fluctuations in the input power or higher resistance connections to the vehicle.  If detected, the onboard charging system will automatically reduce the charging current by 25%.   Tesla owners can verify that they have received the updated software (version 5.8.4 or later) by viewing the vehicle's center information screen.  Additionally, Tesla will mail owners a replacement NEMA 14-50 adapter that is equipped with an internal thermal fuse.  The recall began on March 14, 2014.  Owners may contact Tesla Service Center at 1-877-79-TESLA (1-877-798-3752).",
+   "affected": 21081,
+   "ota": true,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2013
+    ]
+   }
+  },
+  {
+   "id": "13V-249",
+   "date": "2013-06-14",
+   "component": "SEATS",
+   "summary": "Tesla Motors, Inc. (Tesla) is recalling certain model year 2013 Model S electric vehicles manufactured May 10, 2013, through June 8, 2013.  An improper method for aligning the left hand seat back striker to the bracket may have weakened the weld between the bracket and the frame of the vehicle.",
+   "consequence": "In the event of a crash, the left hand seat back may not stay mounted, increasing the risk of injury to passengers.",
+   "remedy": "Tesla will notify owners, and Tesla Service Centers will inspect the left hand second row strikers.  Tesla will add additional mounting hardware to ensure a proper joint between the bracket and the frame, free of charge.  The recall began on June 24, 2013.  Owners may contact Tesla at 1-650-681-5000.",
+   "affected": 1228,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "MODEL S": [
+     2013
+    ]
+   }
+  },
+  {
+   "id": "10V-458",
+   "date": "2010-10-01",
+   "component": "ELECTRICAL SYSTEM",
+   "summary": "TESLA IS RECALLING CERTAIN MODEL YEAR 2010 ROADSTER 2.0 AND 2.5 VEHICLES EQUIPPED WITH A 12V AUXILIARY CABLE.  THE 12V AUXILIARY CABLE FOR THE LOW VOLTAGE BACK UP POWER SYSTEM MAY BE IMPROPERLY ROUTED. IF THE WIRE IS IMPROPERLY ROUTED, AND TRAPPED AGAINST THE WHEEL WELL COVER, THE WIRE MAY ABRADE AGAINST THE EDGE OF THE CARBON FIBER ARMATURE AND, OVER TIME, EXPOSE THE WIRE. CONTACT BETWEEN THE BARE WIRE AND CARBON FIBER MAY CAUSE A SHORT-CIRCUIT LEADING TO POSSIBLE ELECTRICAL ARCHING.",
+   "consequence": "SHORT CIRCUIT AND ELECTRICAL ARCING COULD LEAD TO A FIRE IN THE RIGHT FRONT HEADLAMP AREA.",
+   "remedy": "TESLA MOTORS WILL CHECK THE ROUTING OF THE 12V AUXILIARY CABLE AND INSTALL A PROTECTIVE SLEEVE OVER THE WIRE FREE OF CHARGE. THIS WILL PREVENT MISROUTING AND PINCHING BY THE WHEEL WELL COVER.  THE SAFETY RECALL BEGAN ON OCTOBER 31, 2010.  OWNERS MAY CONTACT TESLA CUSTOMER SERVICE AT 877-888-3752.",
+   "affected": 439,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "ROADSTER2": [
+     2010
+    ]
+   }
+  },
+  {
+   "id": "09V-178",
+   "date": "2009-05-26",
+   "component": "WHEELS",
+   "summary": "TESLA MOTORS, INC. IS RECALLING 345 MY 2008 TESLA ROADSTER VEHICLES MANUFACTURED BETWEEN MARCH 2008 AND APRIL 22, 2009.  THE REAR HUB FLANGE BOLTS ON SOME OF THESE VEHICLES MAY BE UNDER-TORQUED AND MAY BECOME LOOSE.  A LOOSE HUB COULD LEAD TO DEGRADATION IN VEHICLE HANDLING, AND A RUBBING NOISE FROM THE REAR OF THE VEHICLE.",
+   "consequence": "IF THE PROBLEM IS NOT ADDRESSED PROMPTLY, THE DRIVER COULD LOSE CONTROL OF THE VEHICLE, WHICH COULD LEAD TO A CRASH.",
+   "remedy": "TESLA WILL NOTIFY OWNERS AND REPAIR THE VEHICLES FREE OF CHARGE.  THE SAFETY RECALL BEGAN ON MAY 28, 2009.  OWNERS MAY CONTACT TESLA TOLL-FREE AT 1-877-888-3752.",
+   "affected": 345,
+   "ota": false,
+   "park_it": false,
+   "park_outside": false,
+   "vehicles": {
+    "ROADSTER": [
+     2008
+    ]
+   }
+  }
+ ],
+ "investigations": [
+  {
+   "id": "DP26010",
+   "type": "DP",
+   "models": {
+    "ROBOTAXI (CYBERCAB)": [
+     2026
+    ],
+    "ROBOTAXI (MODEL Y)": [
+     2026
+    ]
+   },
+   "component": "Electrical System:Adas:Autonomous/Self Driving:Software",
+   "opened": "2026-10-09",
+   "closed": "",
+   "campaign": "",
+   "subject": "Exceeds posted speed limits in active school zones",
+   "summary": "The Office of Defects Investigation (ODI) received a DP on September 23, 2026, requesting an investigation into model year (MY) 2026 Tesla Robotaxis (Model Y and Cybercab) with the Automated Driving System (ADS) engaged. The Petitioner alleges that the ADS exceeds posted speed limits in active school zones. Along with the request, the Petitioner provided 3 links to video footage as supporting evidence. A DP has been opened to evaluate the allegations and determine whether to grant or deny the petition. The petition itself can be reviewed at NHTSA.gov under ODI Number: 11766676."
+  },
+  {
+   "id": "AQ26002",
+   "type": "AQ",
+   "models": {
+    "ROBOTAXI (CYBERCAB)": [
+     2026
+    ]
+   },
+   "component": "",
+   "opened": "2026-09-03",
+   "closed": "",
+   "campaign": "",
+   "subject": "Tesla Cybercab FMVSS Certification",
+   "summary": "On September 3, 2026, Tesla began commercial deployment with a small number of its Cybercab vehicles in Austin, Texas. Tesla notified the Agency that it certified those Cybercab vehicles as compliant with all applicable Federal Motor Vehicle Safety Standards (FMVSS). Tesla also notified the Agency that it plans to gradually expand commercial deployment of the Cybercab to include additional vehicles and locations. The vehicles lack permanently attached, conventional manual controls, such as a brake pedal, gas pedal, steering wheel, and mirrors. NHTSA is opening this AQ to examine the process and technical data on which Tesla relied when certifying the Cybercab and related issues. Among other things, NHTSA will consider the extent to which Teslaâs certification depended on determinations that certain FMVSS are inapplicable to the Cybercab."
+  },
+  {
+   "id": "PE26006",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2018,
+     2019,
+     2020,
+     2023
+    ]
+   },
+   "component": "Suspension:Front:Control Arm:Lower Arm",
+   "opened": "2026-07-29",
+   "closed": "",
+   "campaign": "",
+   "subject": "Lower Lateral Link detachment",
+   "summary": "The Office of Defects Investigation (ODI) has received 156 complaints alleging a suspension failure in model year (MY) 2018-2020 Model 3 and MY 2021-2023 Model Y vehicles. The suspension failure involves the detachment of the front lower lateral link, which potentially causes a loss of vehicle directional control. In most cases, there was no advance warning or indication that the suspension failure would occur. Â Some cases cite noises occurring prior to failure, but note that the vehicle provides no visual warnings. Once the failure occurs, the vehicle may not be drivable, thus requiring a tow. Tesla has previously recalled vehicles for lateral link detachments through two recalls. Recall 21V-835 addressed 2,791 MY2019-2021 Tesla Model 3 vehicles due to a production issue. Recall 23V-235 addressed 422 2018-2019 Tesla Model 3 vehicles that had experienced similar failures to those recall"
+  },
+  {
+   "id": "EA26002",
+   "type": "EA",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "CYBERTRUCK": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   "component": "Electrical System:Adas",
+   "opened": "2026-03-18",
+   "closed": "",
+   "campaign": "",
+   "subject": "FSD Collisions in Reduced Roadway Visibility Conditions",
+   "summary": "The Office of Defects Investigation (ODI) is opening this Engineering Analysis to evaluate Teslaâs Full Self Driving Beta and Full Self Driving (Supervised) (collectively, FSD) degradation detection system. The focus of this investigation will be to assess the systemâs ability, when encountering reduced roadway visibility conditions, to detect degradation and alert the driver with sufficient time to respond. ODI will evaluate the performance of FSD in degraded roadway conditions and the updates or modifications by Tesla to the degradation detection system, including the timing, purpose, and capabilities of the updates, and Teslaâs assessment of their safety impact. Teslaâs FSD is an advanced driver assistance system (ADAS) that relies exclusively on vision-based cameras and the related FSD software to detect and respond to the roadway ahead, projecting a path forward based on tra"
+  },
+  {
+   "id": "DP25002",
+   "type": "DP",
+   "models": {
+    "MODEL 3": [
+     2022
+    ]
+   },
+   "component": "Structure:Body:Door:Handle:Interior",
+   "opened": "2025-12-23",
+   "closed": "2026-07-22",
+   "campaign": "",
+   "subject": "Emergency egress controls are not readily accessible and clearly identifiable.",
+   "summary": "The Office of Defects Investigation (ODI) has completed its review of a defect petition received on November 24, 2025, requesting an investigation into the emergency mechanical door release in 2022 Model Year (MY) Tesla Model 3.Â  The petition alleges that the controls for the emergency mechanical door release are not accessible and clearly identifiable and thus fail to comply with Federal Motor Vehicle Safety Standard (FMVSS) 206. A vehicle equipped with electric door handles without an accessible mechanical door release creates a risk to safety when the electric door handle becomes inoperative due to loss of power and occupants are unable to easily locate the mechanical door release to exit the vehicle in case of an emergency. A concealed or hard to locate emergency door release could prevent an operator or occupant from exiting the vehicle in the event of an emergency, such as a crash"
+  },
+  {
+   "id": "PE25012",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "CYBERTRUCK": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ]
+   },
+   "component": "Electrical System:Adas",
+   "opened": "2025-10-07",
+   "closed": "",
+   "campaign": "",
+   "subject": "Traffic safety violations while Full Self Driving (\"FSD\") is engaged",
+   "summary": "The Office of Defects Investigation (âODIâ) is opening this Preliminary Evaluation (PE) to assess the scope, frequency, and potential safety consequences of FSD executing driving maneuvers that constitute traï¬c safety violations. This investigation concerns versions of FSD that Tesla has labeled as \"FSD (Supervised)\" and \"FSD (Beta).\" Tesla characterizes FSD as an SAE Level 2 partial automation system requiring a fully attentive driver who is engaged in the driving task at all times. Level 2 partial automation systems are designed to support and assist the driver in performing certain aspects of the driving task, requiring a driver to supervise and intervene as necessary.Â  The driver remains fully responsible at all times for driving the vehicle, including complying with applicable traï¬c laws. ODIâs investigation will therefore focus, in particular, on whether certain driving "
+  },
+  {
+   "id": "PE25010",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2021
+    ]
+   },
+   "component": "Electrical System:12V/24V/48V Battery",
+   "opened": "2025-09-15",
+   "closed": "",
+   "campaign": "",
+   "subject": "Electronic door handles become inoperative",
+   "summary": "The Office of Defects Investigation (ODI) has received nine Vehicle Owners Questionnaires (VOQs) reporting an inability to open doors on Model Year (MY) 2021 Tesla Model Y vehicles. The most commonly reported scenarios involved parents exiting the vehicle after a drive cycle in order to remove a child from the back seat or placing a child in the back seat before starting a drive cycle. InÂ those events, the parents were unable to reopen a door to regain access to the vehicle. Four of these VOQs reported resorting to breaking a window to regain entry into the vehicle. Although Tesla vehicles have manual door releases inside of the cabin, in these situations, a child may not be able to access or operate the releases even if the vehicleâs driver is aware of them. As a result, in these instances, an occupant who remains inside a vehicle in this condition may be unable to be rapidly retriev"
+  },
+  {
+   "id": "AQ25002",
+   "type": "AQ",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ]
+   },
+   "component": "Electrical System:Adas",
+   "opened": "2025-08-20",
+   "closed": "",
+   "campaign": "",
+   "subject": "Compliance with Standing General Order 2021-01 Reporting Requirements",
+   "summary": "The Office of Defects Investigation (âODIâ) has identified numerous incident reports submitted by Tesla, Inc. (âTeslaâ) in response to Standing General Order 2021-01 (the âSGOâ), in which the reported crashes occurred several months or more before the dates of the reports. The majority of these reports involved crashes in which the Standing General Order in place at the time required a report to be submitted within one or five days of Tesla receiving notice of the crash. When the reports were submitted, Tesla submitted them in one of two ways. Many of the reports were submitted as part of a single batch, while others were submitted on a rolling basis. Preliminary engagement between ODI and Tesla on the issue indicates that the timing of the reports was due to an issue with Teslaâs data collection, which, according to Tesla, has now been fixed. NHTSA is opening this Audit Qu"
+  },
+  {
+   "id": "PE24033",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2023,
+     2024,
+     2025
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2019,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ]
+   },
+   "component": "Electrical System:Adas:Autonomous/Self Driving",
+   "opened": "2025-01-06",
+   "closed": "2026-04-03",
+   "campaign": "",
+   "subject": "Actually Smart Summon sessions resulting in low-speed impacts.",
+   "summary": "On January 6, 2025, the Office of Defects Investigations (ODI) opened Preliminary Evaluation 24003 (PE24033) to investigate Actually Smart Summon (Summon) sessions resulting in crashes during active sessions. According to Tesla, Summon is a short-distance SAE Level 2 system, controlled by the user from a cell phone within a certain distance and intended for use in parking lots and on private property. ODI analyzed complaint data provided by Tesla as well as complaints submitted to ODI from consumers to identify Summon incidents resulting in crashes. ODI's analysis indicates that almost all Summon reported crashes involved minor property damage claims with no reported incidents involving a vulnerable road user, injury, fatality, or major property damage as indicated by an air bag deployment or vehicle tow away. Out of millions of Summon sessions, a fraction of 1% resulted in an incident. "
+  },
+  {
+   "id": "PE24031",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "CYBERTRUCK": [
+     2023,
+     2024
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "component": "Electrical System:Adas",
+   "opened": "2024-10-17",
+   "closed": "2026-03-18",
+   "campaign": "",
+   "subject": "FSD Collisions in Reduced Roadway Visibility Conditions",
+   "summary": "On October 17, 2024, NHTSAâs Office of Defects Investigation (ODI) opened a Preliminary Evaluation (PE24031) of Teslaâs Full Self Driving Beta and Full Self Driving (Supervised) (collectively, FSD) to assess: the ability of the FSD system to detect and respond appropriately to reduced roadway visibility conditions; whether any other FSD crashes had occurred under degraded roadway visibility conditions that are similar in nature to the four SGO-reported crashes identified in the opening document, and if so, the contributing circumstances for each of those crashes; and any updates or modifications by Tesla to the FSD system that may affect the performance of FSD in degraded roadway visibility conditions, including the timing, purpose, and capabilities of any such updates, and Teslaâs assessment of their safety impact. Teslaâs FSD is an advanced driver assistance system (ADAS) that "
+  },
+  {
+   "id": "RQ24009",
+   "type": "RQ",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "CYBERTRUCK": [
+     2024
+    ],
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "component": "Electrical System:Adas:Driver Monitoring:Software",
+   "opened": "2024-04-25",
+   "closed": "",
+   "campaign": "",
+   "subject": "Recall 23V838 Remedy Effectiveness",
+   "summary": "The Office of Defects Investigation (ODI) is opening a Recall Query to assess the remedy adequacy of Recall 23V838. On December 12, 2023, Tesla filed a Defect Information Report (Recall 23V838) applicable to all Tesla models produced and equipped with any version of its Autopilot system, which Tesla described as an SAE Level 2 (L2) Advanced Driver Assistance System (ADAS). Autopilot is the simultaneous engagement of Teslaâs Traffic-Aware Cruise Control (TACC) and Autosteer. In describing the safety defect, Teslaâs Defect Information Report (DIR) explained that âthe prominence and scope of the systemâs controls may be insufficient to prevent driver misuse,â and Tesla committed to the deployment of a multipart remedy aimed at improving system and engagement controls and reducing mode confusion. EA22002 (upgraded from PE21020) was opened to investigate whether Teslaâs Autopilot "
+  },
+  {
+   "id": "EA24001",
+   "type": "EA",
+   "models": {
+    "MODEL Y": [
+     2023
+    ],
+    "MODEL 3": [
+     2023
+    ]
+   },
+   "component": "Steering",
+   "opened": "2024-02-01",
+   "closed": "2026-06-25",
+   "campaign": "25V-092",
+   "subject": "Loss of steering control",
+   "summary": "On July 28, 2023, the Office of Defects Investigation (ODI) opened a Preliminary Evaluation (PE23014) to investigate instances of loss of electronic power-assisted steering in MY 2023 Tesla Model 3 and MY 2023 Tesla Model Y vehicles manufactured by Tesla, Inc. The complaints allege a sudden and unexpected inability to turn the steering wheel or an increase in effort required to turn the steering wheel. These conditions were alleged to occur both during the drive cycle, at various speeds, and at vehicle start up. Consumers reported receiving the warning message âSteering assist reducedâ either before, during, or after the loss of steering control, and some consumers described their steering begin to feel ânotchyâ or âclickyâ either prior to or just after the incident. On February 1, 2024, PE23014 was upgraded to EA24001 to further investigate the alleged defect in the affected"
+  },
+  {
+   "id": "PE23014",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2023
+    ],
+    "MODEL 3": [
+     2023
+    ]
+   },
+   "component": "Steering",
+   "opened": "2023-07-28",
+   "closed": "2024-02-05",
+   "campaign": "",
+   "subject": "Loss of steering control",
+   "summary": "On July 28, 2023, The Office of Defects Investigation (ODI) opened a Preliminary Evaluation (PE23-014) after receiving 12 Vehicle Owner Questionnaires (VOQs) reporting loss of steering control in model years (MY) 2023 Tesla Model 3 and Y vehicles. During PE23-014, ODI interviewed complainants, sent an Information Request (IR) letter to Tesla, and convened technical meetings with Tesla that included a joint inspection of a crashed vehicle. The investigation identified 2,388 total complaints regarding the alleged defect, including 124 complaints through VOQs and 2,264 complaints through manufacturer data. ODI is associating 1 crash to this investigation (11544655), where a driver was unable to complete a right hand turn in the intersection and hit a vehicle. This vehicle was subject to a joint inspection by ODI and Tesla. The steering rack was recovered by ODI with the consumerâs permiss"
+  },
+  {
+   "id": "DP23002",
+   "type": "DP",
+   "models": {
+    "MODEL Y": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ]
+   },
+   "component": "Vehicle Speed Control",
+   "opened": "2023-06-29",
+   "closed": "2026-12-04",
+   "campaign": "",
+   "subject": "Sudden Unintended Acceleration",
+   "summary": "The Office of Defects Investigation (ODI) opened DP23002 on June 29, 2023, to evaluate the petition and supplemental submissions, which were all received between May 2023 and mid-2025. The petitioner hypothesized that electronics-based flaw caused sudden unintended acceleration in the subject vehicles and requested a reopening of DP20001. ODI evaluated the allegations by reviewing the petition and petitionerâs supplemental submissions, consumer complaints, and information requested from Tesla. ODI identified no basis to correlate the petitionerâs hypothesis with reports of sudden unintended acceleration. ODIâs analysis indicated that driver error (e.g. pedal misapplication) was the likely cause of the reported incidents. Accordingly, the Agency is denying the petition. A Federal Register notice describing the basis for denying the petition is forthcoming. As with all potential moto"
+  },
+  {
+   "id": "DP23001",
+   "type": "DP",
+   "models": {
+    "MODEL Y": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL S": [
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "TESLA": []
+   },
+   "component": "Unknown Or Other",
+   "opened": "2023-04-07",
+   "closed": "2026-03-18",
+   "campaign": "",
+   "subject": "Defect Petition Interlock Request",
+   "summary": "On March 21, 2023, the Office of Defects Investigation (ODI) received a petition requesting a ârecall of all Tesla carsâ produced from 2013 to the date on which the petition was filed due to what Petitioner considers to be the increased likelihood of pedal misapplication. Attached to the Petition is a paper authored by Petitioner. According to Petitioner, the differences in the operator controls between the subject Tesla vehicles and internal combustion engine powered vehicles promote driver pedal misapplication, leading to sudden unintended acceleration (SUA) incidents. To fix this alleged defect, Petitioner argues that the subject vehicles should be equipped with measures that require: (i) occasional removal of the driverâs foot from the pedals; and (ii) application of the brake pedal before fully stopping the vehicle. ODI evaluated the allegations by, among other things, reviewi"
+  },
+  {
+   "id": "PE23006",
+   "type": "PE",
+   "models": {
+    "MODEL S": [
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2021,
+     2022,
+     2023
+    ]
+   },
+   "component": "Seat Belts:Critical Fasteners",
+   "opened": "2023-03-24",
+   "closed": "2024-05-16",
+   "campaign": "23V-488",
+   "subject": "Front seat belt anchor detachment",
+   "summary": "On March 24, 2023, the Office of Defects Investigation (ODI) opened this Preliminary Evaluation (PE) after receiving 2 consumer complaints alleging the front seat belts had suddenly detached from the outboard lap pretensioner anchor while in motion in model year (MY) 2022-2023 Tesla Model X vehicles. In its June 19, 2023 response to ODIâs May 4, 2023 Information Request letter of the PE, Tesla reported that its review of field repair data identified 12 additional warranty claims of the subject condition in the affected vehicles. On July 14, 2023, Tesla filed a safety recall (NHTSA No. 23V-488) of 15,869 MY 2021 - 2023 Tesla Model S and Model X vehicles. The recall remedy is an inspection of the 1st row seat belts for proper connection to the pretensioners. Service personnel will resecure the pretensioners or, if necessary, replace the seat belt retractor assembly. In its recall filing,"
+  },
+  {
+   "id": "PE23003",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2023
+    ]
+   },
+   "component": "Steering:Critical Fasteners",
+   "opened": "2023-03-04",
+   "closed": "2026-04-24",
+   "campaign": "",
+   "subject": "Steering Wheel Detachment",
+   "summary": "On March 4, 2023, the Office of Defects Investigation (ODI) opened PE23003 to investigate two reports of steering loss on model year (MY) 2023 Tesla Model Y vehicles due to the detachment of the steering wheel from the steering column while the vehicle was in motion. ODI confirmed from Tesla that in both cases, the vehicles were delivered to the owners missing the retaining bolt (P/N 1036655-00-A) used to secure the steering wheel to a splined shaft on the steering column. Tesla repaired both vehicles under warranty. ODI further learned that both 2023 MY Model Y vehicles had been manufactured in the first week of January 2023 at Teslaâs Austin, TX and Fremont, CA manufacturing facilities, respectively. Both vehicles had received end of production line repairs (rectification) requiring removal and reinstallation of the steering wheel before release from the factory. End of line rectific"
+  },
+  {
+   "id": "DP22005",
+   "type": "DP",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "ROADSTER": [
+     2008,
+     2009,
+     2010,
+     2011
+    ]
+   },
+   "component": "Electrical System:Propulsion System",
+   "opened": "2023-01-27",
+   "closed": "2023-08-07",
+   "campaign": "22V-063",
+   "subject": "Pedestrian alert sounds",
+   "summary": "NHTSA received a petition on or about July 18, 2022, requesting that Federal Motor Vehicle Safety Standard (FMVSS) 141 be applied to all electric and hybrid vehicles operating in the United States. The petition can be reviewed at NHTSA.gov under ODI Number 11486072. FMVSS 141 establishes performance requirements for pedestrian alert sounds for motor vehicles. The standard applies to hybrid and electric vehicles that have a gross vehicle weight rating of 4,536 KG or less or are defined as low-speed vehicles. The standard became fully applicable to all such vehicles manufactured on or after March 1, 2021.On January 27, 2023, NHTSA opened Defect Petition (DP) 22-005 to evaluate the subject matter described in the petition. On June 24, 2023 and as supplemented on June 25, 2023, the petitioner notified NHTSA he was withdrawing his petition. The petitioner indicated that, based on his review o"
+  },
+  {
+   "id": "EA22002",
+   "type": "EA",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ]
+   },
+   "component": "Electrical System",
+   "opened": "2022-06-08",
+   "closed": "2024-04-25",
+   "campaign": "23V-085",
+   "subject": "Autopilot System Driver Controls",
+   "summary": "The Office of Defects Investigation (ODI) upgraded PE21020 to EA22002 on June 8, 2022, to extend work and deepen the PE21020 crash analysis, to supplement that analysis with additional data, and to perform vehicle evaluations to understand how Teslaâs Autopilot system may exacerbate human factors or behavioral safety risks by undermining the effectiveness of the driverâs supervision. To support this work, ODI collected additional crash information and assessed vehicle control authority, driver engagement technologies, and related human factors considerations associated with partial automation via analysis of peer vehicle data and hands-on vehicle evaluation, assessments from NHTSA human factors subject matter experts, and reviews of related publications dedicated to partial driving automation. Autopilot is the simultaneous use of the features that Tesla calls Traffic-Aware Cruise Con"
+  },
+  {
+   "id": "PE22002",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL 3": [
+     2018,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL S": [
+     2020,
+     2021,
+     2022
+    ]
+   },
+   "component": "Forward Collision Avoidance: Adaptive Cruise Control:Software:Signage/Signal Recognition",
+   "opened": "2022-02-16",
+   "closed": "2026-06-29",
+   "campaign": "",
+   "subject": "Unexpected Brake Activation",
+   "summary": "On February 16, 2022, the Office of Defects Investigation (ODI) opened a Preliminary Evaluation (PE22002) to investigate reports of unexpected deceleration while driving with the adaptive cruise control system engaged in Model Year (MY) 2021 â 2022 Model 3 and Model Y vehicles manufactured by Tesla. The subject systems include Autopilot (all versions), Full Self-Driving (FSD) and Traffic Aware Cruise Control (TACC). These complaints have been colloquially referred to as âphantom brakingâ. ODI opened PE22002 to determine the scope and severity of the potential problem and to assess any resulting safety issues in the subject vehicles. The alleged defect is an unexpected and unrequested vehicle deceleration triggered by the subject system during subject system engagement. The alleged defect does not occur when the subject system is not in use and is separate and distinct from Automate"
+  },
+  {
+   "id": "PE21023",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2018,
+     2019,
+     2020,
+     2021
+    ],
+    "MODEL X": [
+     2018,
+     2019,
+     2020,
+     2021
+    ]
+   },
+   "component": "Equipment:Recreational Vehicle/Trailer:120/240 Vac Electrical System:Receptacle",
+   "opened": "2021-12-21",
+   "closed": "2023-05-26",
+   "campaign": "",
+   "subject": "Tesla Passenger Play",
+   "summary": "The Office of Defects Investigation (ODI) opened Preliminary Evaluation (PE21-023) on December 21, 2021, to evaluate the driver distraction potential and use frequency / circumstances of in-vehicle game-play functionality referred to as ?Passenger Play? in certain model year (MY) 2017-2022 Tesla Model 3, S, X, and Y vehicles. Distracted driving can result in an increased risk of a crash. PE21-023 was prompted by the receipt of Vehicle Owners Questionnaire (VOQ) 11439598 from the owner of a 2021 Model 3 on November 6, 2021. ODI sent an Information Request (IR) letter to Tesla on January 20, 2022 and received Tesla?s response on March 4, 2022.On December 24, 2020, Tesla introduced Passenger Play to vehicles equipped with the Intel Atom processor (receiving an aftersale software update) via its 2020 holiday release. Passenger Play permitted occupants to play specific games selected by Tesla"
+  },
+  {
+   "id": "EA21002",
+   "type": "EA",
+   "models": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018
+    ]
+   },
+   "component": "Air Bags:Frontal:Driver Side:Inflator Module",
+   "opened": "2021-09-17",
+   "closed": "",
+   "campaign": "",
+   "subject": "Desiccated Air Bag Inflator Rupture",
+   "summary": "From 2000 through 2017, Takata produced millions of air bag inflators using two types of phase-stabilized ammonium nitrate (\"PSAN\") propellant -- propellant 2004 and propellant 2004L. After prolonged exposure to high temperature cycles and humidity, inflators using propellant 2004 can degrade, causing the propellant to burn too quickly when ignited. The rapid burning can cause the inflator to rupture during deployment, potentially causing serious or even fatal injury to vehicle occupants. See 2016 Blomquist Report at www.nhtsa.gov/sites/nhtsa.gov/files/documents/expert_report-hrblomquist.pdf.Consequently, all frontal inflators using propellant 2004 that do not contain a \"desiccant\" (a substance that traps and holds moisture) in US vehicles are under recall. These \"non-desiccated\" inflators either have been or are required to be replaced.In some cases, the remedy part for these recalled i"
+  },
+  {
+   "id": "PE21020",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL X": [
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   },
+   "component": "Electrical System:Adas",
+   "opened": "2021-08-13",
+   "closed": "2022-06-08",
+   "campaign": "",
+   "subject": "Autopilot & First Responder Scenes",
+   "summary": "On August 13, 2021, NHTSA?s Office of Defects Investigation (ODI) opened a Preliminary Evaluation (PE21-020) to assess the performance of Tesla?s Autopilot system (a system characterized by Tesla as an SAE Level 2 driving automation system designed to support and assist the driver in performing the driving task) available in Tesla vehicles. The investigation opening was motivated by an accumulation of crashes in which Tesla vehicles, operating with Autopilot engaged, struck stationary in-road or roadside first responder vehicles tending to pre-existing collision scenes. Upon opening the investigation, NHTSA indicated that the PE would also evaluate additional similar circumstance crashes of Tesla vehicles operating with Autopilot engaged, as well as assess the technologies and methods used to monitor, assist, and enforce the driver?s engagement with the dynamic driving task during Autopi"
+  },
+  {
+   "id": "PE20020",
+   "type": "PE",
+   "models": {
+    "MODEL S": [
+     2013,
+     2014,
+     2015,
+     2016,
+     2017
+    ],
+    "MODEL X": [
+     2016,
+     2017
+    ]
+   },
+   "component": "Suspension:Front:Control Arm:Lower Arm",
+   "opened": "2020-11-22",
+   "closed": "2024-08-12",
+   "campaign": "",
+   "subject": "Fore Link Failure",
+   "summary": "The Office of Defects Investigation (ODI) opened this Preliminary Evaluation based on forty-three complaints alleging failure of the left or right front suspension fore links in Tesla model year (MY) 2015 through 2017 Model S and MY 2016 through 2017 Model X vehicles. The investigation has identified 426 instances of failure on part number 1041570-00-A or 1041575-00-A fore links.None of the instances resulted in any loss of vehicle control. One minor crash with no injuries is associated with the 426 instances fore link failures.A majority of the failures occurred between one to fifteen mph while parking in driveways or parking lots.In the eight instances where the vehicle was traveling more than 40 mph and the fore link failed, the vehicle remained controllable with no associated crash or injuries as a result. Tesla issued a consumer satisfaction bulletin (SB-17-31-001) on 10 February 20"
+  },
+  {
+   "id": "EA20003",
+   "type": "EA",
+   "models": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018
+    ],
+    "VEHICLE CHARGER": []
+   },
+   "component": "Back Over Prevention: Sensing System: Camera",
+   "opened": "2020-11-12",
+   "closed": "2024-05-02",
+   "campaign": "21V-035",
+   "subject": "Loss of rearview camera",
+   "summary": "On November 20, 2020, the Office of Defects Investigation (ODI) opened Engineering Analysis (EA) 20-003 to investigate incidents of media control unit (MCU) failures resulting in loss of rearview camera in model year (MY) 2012-18 Tesla Model S and model year (MY) 2016-2018 Tesla Model X vehicles equipped with the NVIDIA Tegra 3 processor with an integrated 8GB eMMC NAND flash memory device. During its investigation, ODI learned that the expected usage life rating for the 8GB eMMC NAND flash memory device is approximately 3,000 âP/Eâ or Program-Erase cycles, after which the eMMC NAND flash memory device would become fully consumed and no longer be operational, leading to a failure of the media control unit (MCU). At a daily cycle usage rate of 1.4 per block, accumulation of 3,000 P/E cycles would take only 5-6 years. Historically, the expected life of a vehicle generally far exceeds 5"
+  },
+  {
+   "id": "PE20010",
+   "type": "PE",
+   "models": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018
+    ]
+   },
+   "component": "Back Over Prevention: Sensing System: Camera",
+   "opened": "2020-06-22",
+   "closed": "2020-11-22",
+   "campaign": "",
+   "subject": "Loss of rearview camera",
+   "summary": "On June 22, 2020, the Office of Defects Investigations (ODI) opened Preliminary Evaluation PE20-010 to investigate incidents of media control unit (MCU) failures resulting in loss of rearview camera in model year (MY) 2012-2015 Tesla Model S vehicles equipped with the NVIDIA Tegra 3 processor with an integrated 8GB eMMC NAND flash memory device. EMMC NAND flash devices have a finite lifespan based upon the number of program/erase (P/E) cycles. The subject MCU allegedly fails prematurely due to memory wear-out of the eMMC NAND flash. Tesla used the same MCU with the Tegra 3 processor in approximately 159 thousand 2012-2018 Model S and 2016-2018 Model X vehicles built by Tesla through early-2018. In response to ODI's Information Request (IR) for PE20-010, Tesla provided ODI with 2,399 complaints and field reports, 7,777 warranty claims, and 4,746 non-warranty claims related to MCU replacem"
+  },
+  {
+   "id": "DP20001",
+   "type": "DP",
+   "models": {
+    "MODEL 3": [
+     2017,
+     2018,
+     2019
+    ],
+    "MODEL S": [
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019
+    ]
+   },
+   "component": "Electrical System:12V/24V/48V Battery:Cables",
+   "opened": "2020-01-13",
+   "closed": "2021-01-08",
+   "campaign": "",
+   "subject": "Sudden Unintended Acceleration",
+   "summary": "On December 19, 2019, NHTSA received a petition from Mr. Brian Sparks requesting that the Agency recall all [Tesla] Model S, Model X, and Model 3 vehicles produced from 2013 to the present due to sudden unintended acceleration (SUA). In his petition and follow-up submissions, the petitioner identified a total of 232 non-duplicative complaints to NHTSA, including 203 reporting crashes. On January 13, 2020, NHTSA's Office of Defects Investigation (ODI) opened Defect Petition DP20-001 to evaluate the petitioner?s request. ODI's evaluation included reviews of all complaints and supporting information referenced by the petitioner, as well as 14 additional complaints to NHTSA related to SUA crash allegations that were either not selected by the petitioner or were submitted after the petitioner's most recent submission. The review also included analyses of available crash data (EDR, Tesla log d"
+  },
+  {
+   "id": "DP19005",
+   "type": "DP",
+   "models": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019
+    ]
+   },
+   "component": "Electrical System:Propulsion System:Traction Battery:Management System/Energy Control Module (Bms/Becm):Software",
+   "opened": "2019-10-01",
+   "closed": "2021-09-28",
+   "campaign": "",
+   "subject": "Battery Management Software Updates",
+   "summary": "In a letter dated September 17, 2019, Mr. Edward Chen petitioned the NHTSA to initiate a defect investigation of certain Tesla Model S and Model X vehicles that received revised battery management software in one or more over-the-air (OTA) updates from Tesla, beginning in May 2019. The petitioner bases his request on vehicle fires that took place worldwide and OTA software updates Tesla made to the Battery Management System (BMS) of certain Tesla vehicles that resulted in loss of available vehicle mileage range and increased charging durations.On October 1, 2019, the Office of Defects Investigation (ODI) opened DP19-005 to evaluate the petitioner?s request. Information provided by Tesla in response to ODI's information request letter for DP19-005 indicated that a firmware update that may limit maximum voltage was installed in certain MY 2012 through 2016 Model S vehicles (subject vehicle"
+  },
+  {
+   "id": "PE16007",
+   "type": "PE",
+   "models": {
+    "MODEL S": [
+     2014,
+     2015,
+     2016
+    ],
+    "MODEL X": [
+     2016
+    ]
+   },
+   "component": "Forward Collision Avoidance: Adaptive Cruise Control",
+   "opened": "2016-06-28",
+   "closed": "2017-01-19",
+   "campaign": "",
+   "subject": "Automatic vehicle control systems",
+   "summary": "On May 7, 2016, a 2015 Tesla Model S collided with a tractor trailer crossing an uncontrolled intersection on a highway west of Williston, Florida, resulting in fatal injuries to the Tesla driver.Data obtained from the Model S indicated that:1) the Tesla was being operated in Autopilot mode at the time of the collision; 2) the Automatic Emergency Braking (AEB) system did not provide any warning or automated braking for the collision event; and 3) the driver took no braking, steering or other actions to avoid the collision.On June 28, 2016, NHTSA opened PE16-007 to ?examine the design and performance of any automated driving systems in use at the time of the crash.?The Office of Defects Investigation (ODI) analyzed the following subjects as part of NHTSA?s examination of the design and performance of Tesla?s Autopilot system:1) Automatic Emergency Braking (AEB) system design and performan"
+  },
+  {
+   "id": "PE13037",
+   "type": "PE",
+   "models": {
+    "MODEL S": [
+     2013
+    ]
+   },
+   "component": "Electrical System:Propulsion System:Traction Battery",
+   "opened": "2013-11-15",
+   "closed": "2014-03-26",
+   "campaign": "",
+   "subject": "Fire - Propulsion Battery - Road Debris",
+   "summary": "The subject vehicles (SV), model years 2012-2013 Tesla Model S, are emerging technology electric vehicles using a high voltage battery (HVB) to provide propulsion energy. The HVB uses lithium-ion cells combined in 60 or 85 kWh capacities, and a control system that monitors the HVB and its liquid cooling system. The HVB is positioned across the width of the vehicle between the front and rear wheels and lies above a flat aluminum pan that forms the bottom of the SV's chassis. About two thirds of the SVs were manufactured with an air-assisted suspension system that actively controls ride height, including automatically lowering the vehicle at higher speeds.Two separate incidents in 2013 resulted in significant fires involving the SVs, one in Washington (Oct. 13) and one in Tennessee (Nov. 13). Both incidents involved active suspension equipped vehicles operating at highway speeds and reduce"
+  }
+ ],
+ "errors": []
+}

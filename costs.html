@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a Tesla really costs to own | YTESLA</title>
+<meta name="description" content="Charging, insurance, maintenance, tires, repairs and resale for Tesla owners, with a calculator for your own miles and electric rate.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="What a Tesla really costs to own | YTESLA">
+<meta property="og:description" content="Charging, insurance, maintenance, tires, repairs and resale for Tesla owners, with a calculator for your own miles and electric rate.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site">
+<div class="wrap">
+<a class="logo" href="index.html"><span>Y</span>TESLA<small>The owner's guide, not the fan page</small></a>
+<nav class="main" aria-label="Main"><ul><li><a href="buy.html">Buy new</a></li><li><a href="used.html">Buy used</a></li><li><a href="costs.html" aria-current="page">Costs</a></li><li><a href="charging.html">Charging</a></li><li><a href="safety.html">Safety record</a></li><li><a href="recalls.html">Recalls</a></li><li><a href="how-to.html">How-to</a></li><li><a href="jobs.html">Jobs</a></li><li><a href="club.html">Club</a></li><li><a href="help.html">Get help</a></li></ul></nav>
+<div class="tools"><button type="button" id="bigtext" aria-pressed="false" hidden>Larger text</button></div>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<p class="crumbs"><a href="index.html">Home</a> › Costs</p>
+<h1>What a Tesla really costs</h1>
+<p class="lede">Fuel and maintenance are where a Tesla saves money. Insurance and depreciation are where it can give some of it back. Here are the numbers, with sources.</p>
+
+<h2 id="calculator">Charging cost calculator</h2>
+<p>Change any number to match your car, your driving and your electric bill. The starting values are national averages.</p>
+<form class="calc" id="costcalc">
+<div><label for="miles">Miles a year</label><input id="miles" name="miles" type="number" inputmode="decimal" min="0" step="500" value="12000"></div>
+<div><label for="eff">kWh per 100 miles <span class="hint">EPA: 24 for a 2026 Model Y Standard</span></label><input id="eff" name="eff" type="number" inputmode="decimal" min="0" step="0.5" value="24"></div>
+<div><label for="home">Home electricity, cents per kWh <span class="hint">US average 18.16 (Aug 2026); see your bill</span></label><input id="home" name="home" type="number" inputmode="decimal" min="0" step="0.01" value="18.16"></div>
+<div><label for="share">Percent of miles on Superchargers <span class="hint">0 if you charge only at home</span></label><input id="share" name="share" type="number" inputmode="decimal" min="0" max="100" step="5" value="10"></div>
+<div><label for="scprice">Supercharger price, $ per kWh <span class="hint">US average for Tesla owners: 0.396</span></label><input id="scprice" name="scprice" type="number" inputmode="decimal" min="0" step="0.01" value="0.396"></div>
+<div><label for="mpg">Your gas car's mpg <span class="hint">to compare</span></label><input id="mpg" name="mpg" type="number" inputmode="decimal" min="0" step="1" value="30"></div>
+<div><label for="gas">Gas price, $ per gallon <span class="hint">US regular, week of Nov 30, 2026: 3.505</span></label><input id="gas" name="gas" type="number" inputmode="decimal" min="0" step="0.01" value="3.505"></div>
+<div class="result" id="costout" aria-live="polite"><noscript>Turn on JavaScript to see the result, or use the worked example below.</noscript></div>
+</form>
+<p>The calculator leaves out home charging losses, which add a little to what your meter records. Sources for the starting values: EPA's efficiency rating, EIA electricity and gasoline averages, and an average of Supercharger prices.<sup class="ref">[<a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-4" aria-label="Source 4">4</a>]</sup></p>
+<h3>Worked example</h3>
+<p>12,000 miles a year at 24 kWh per 100 miles is 2,880 kWh. Charged at home at 18.16 cents, that's about <strong>$523 a year</strong>, or 4.4 cents a mile. The same miles all on Superchargers at $0.396 per kWh would be about $1,140, or 9.5 cents a mile.<sup class="ref">[<a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-4" aria-label="Source 4">4</a>]</sup> A 30 mpg car at $3.505 a gallon would burn about $1,400 of gas.<sup class="ref">[<a href="#src-3" aria-label="Source 3">3</a>]</sup></p>
+
+<h2 id="insurance">Insurance: shop it before you buy</h2>
+<ul>
+<li>In one study of more than 250 million quotes, full coverage on a Tesla averaged $268 a month: Model 3 $318, Model Y $291, Model S $275, Model X $323 and Cybertruck $285.<sup class="ref">[<a href="#src-5" aria-label="Source 5">5</a>]</sup></li>
+<li>EVs from 2024 on cost about 18% more to insure than gas cars, and all five Teslas ranked among the 10 costliest EVs to insure.<sup class="ref">[<a href="#src-6" aria-label="Source 6">6</a>]</sup></li>
+<li>Tesla Insurance is sold in Arizona, California, Colorado, Florida, Illinois, Indiana, Maryland, Minnesota, Nevada, Ohio, Oregon, Tennessee, Texas, Utah and Virginia. Outside California, it prices each month partly on your Safety Score, so smooth drivers can pay less.<sup class="ref">[<a href="#src-7" aria-label="Source 7">7</a>]</sup></li>
+</ul>
+<p><strong>How to save:</strong> get at least three quotes including Tesla Insurance where offered, raise your deductible if you have savings to cover it, and ask about discounts for a home garage and low miles.</p>
+
+<h2 id="maintenance">Maintenance: short list, low cost</h2>
+<p>Consumer Reports' December 2026 brand report card found Tesla had the lowest 10-year maintenance costs of any brand.<sup class="ref">[<a href="#src-8" aria-label="Source 8">8</a>]</sup> Tesla's schedule is short:<sup class="ref">[<a href="#src-9" aria-label="Source 9">9</a>, <a href="#src-10" aria-label="Source 10">10</a>]</sup></p>
+<div class="table-wrap"><table>
+<caption>Tesla maintenance schedule (Model 3 and Model Y)</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">When</th></tr></thead>
+<tbody>
+<tr><th scope="row">Rotate tires</th><td>Every 6,250 miles, or when tread depth differs by 2/32 inch</td></tr>
+<tr><th scope="row">Brake fluid</th><td>Test every 4 years; don't top it up yourself</td></tr>
+<tr><th scope="row">Cabin air filter</th><td>Every 2 years (HEPA filter, where fitted: every 3 years)</td></tr>
+<tr><th scope="row">Wiper blades</th><td>Every year</td></tr>
+<tr><th scope="row">Brakes in salted-road states</th><td>Clean and lubricate yearly or every 12,500 miles (not needed on Model Y built after February 2025)</td></tr>
+<tr><th scope="row">A/C desiccant bag, battery coolant</th><td>No scheduled replacement</td></tr>
+</tbody></table></div>
+
+<h2 id="tires">Tires wear faster</h2>
+<p>EVs are heavy and quick, and studies find faster tire wear: one fleet study saw the first tire replacement at about 14,352 miles on EVs against 18,333 on gas cars, though a French test lab found the gap mostly disappears once weight is counted. We found no Tesla-specific tire-life study.<sup class="ref">[<a href="#src-11" aria-label="Source 11">11</a>]</sup> Rotate on schedule, keep pressures right (see <a href="how-to.html#tires">tires</a>) and go easy on launches.</p>
+
+<h2 id="repairs">Repairs and DIY</h2>
+<ul>
+<li>Average EV collision claims fell 5% in 2025 to $6,395; Model Y and Model 3 made up over half of all repairable EV claims, so body shops know them well.<sup class="ref">[<a href="#src-12" aria-label="Source 12">12</a>]</sup></li>
+<li>Tesla publishes service manuals, a parts catalog and wiring diagrams free in its Service Portal; its diagnostic software, Toolbox 3, costs $75 a day, $150 a month or $700 a year.<sup class="ref">[<a href="#src-13" aria-label="Source 13">13</a>, <a href="#src-14" aria-label="Source 14">14</a>]</sup> That helps independent shops compete on price.</li>
+</ul>
+
+<h2 id="resale">Resale value</h2>
+<p>After five years, a Model 3 keeps about 46.4% of its price, Model Y 44.6%, Cybertruck 43.5%, Model S 39.1% and Model X 39.0%.<sup class="ref">[<a href="#src-15" aria-label="Source 15">15</a>]</sup> Tesla changes new-car prices often, and a price cut lowers used values overnight, so don't buy expecting a car to hold value.</p>
+
+<h2 id="credits">Tax credits</h2>
+<p>The federal new, used and commercial EV credits are gone for vehicles acquired after September 30, 2025.<sup class="ref">[<a href="#src-16" aria-label="Source 16">16</a>]</sup> The home charger credit ended for chargers installed after June 30, 2026.<sup class="ref">[<a href="#src-17" aria-label="Source 17">17</a>]</sup> Check your state and electric utility for local rebates.</p>
+<p class="updated">Facts checked Dec 7, 2026. Prices and programs change often: confirm with the source before you spend money.</p>
+<section class="sources" aria-labelledby="srchead"><h2 id="srchead">Sources for this page</h2><ol><li id="src-1">ENERGY STAR / EPA, <a href="https://www.energystar.gov/products/other/ev_chargers/electric-vehicles-and-hybrids/details/50040">2026 Tesla Model Y Standard RWD (18in Wheels)</a>. Read Dec 7, 2026.</li><li id="src-2">U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/update/print-version.php">Electricity Monthly Update</a>, published Oct 23, 2026. Read Dec 7, 2026.</li><li id="src-3">U.S. Energy Information Administration, <a href="https://www.eia.gov/dnav/pet/pet_pri_gnd_dcus_nus_w.htm">U.S. Gasoline and Diesel Retail Prices (weekly)</a>, published Nov 30, 2026. Read Dec 7, 2026.</li><li id="src-4">Not a Tesla App, <a href="https://notateslaapp.com/news/4885/tesla-supercharger-prices-are-up-15-in-the-last-year">Tesla Supercharger prices are up 15% in the last year</a>, published Oct 23, 2026. Read Dec 7, 2026.</li><li id="src-5">Insurify, <a href="https://insurify.com/car-insurance/vehicle/tesla/">Cost of Tesla Car Insurance (2026)</a>, published Dec 4, 2026. Read Dec 7, 2026.</li><li id="src-6">InsideEVs, <a href="https://insideevs.com/news/797585/ev-ownership-insurance-price-expensive/">EV ownership: insurance is still expensive</a>, published Jun 3, 2026. Read Dec 7, 2026.</li><li id="src-7">Tesla, <a href="https://tesla.com/support/insurance/what-is-tesla-insurance">What is Tesla Insurance</a>. Read Dec 7, 2026.</li><li id="src-8">Automotive Addicts, <a href="https://www.automotiveaddicts.com/127297/subaru-bmw-lead-consumer-reports-2027-brand-rankings-tesla-climbs-honda-reliability-crown">Subaru, BMW lead Consumer Reports 2027 brand rankings; Tesla climbs</a>, published Dec 4, 2026. Read Dec 7, 2026.</li><li id="src-9">Tesla, <a href="https://www.tesla.com/support/vehicle-maintenance">Vehicle Maintenance</a>. Read Dec 7, 2026.</li><li id="src-10">Tesla, <a href="https://www.tesla.com/ownersmanual/modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html">Model Y Owner&#x27;s Manual: Maintenance Schedule</a>. Read Dec 7, 2026.</li><li id="src-11">InsideEVs, <a href="https://insideevs.com/features/815409/do-evs-wear-tires-quicker/">Do EVs wear tires quicker?</a>, published Nov 13, 2026. Read Dec 7, 2026.</li><li id="src-12">Carscoops, <a href="https://www.carscoops.com/2026/02/ev-insurance-repair-claims-report/">EV repair costs are starting to drop</a>, published Feb 19, 2026. Read Dec 7, 2026.</li><li id="src-13">Tesla, <a href="https://tesla.com/support/service-portal">Service Portal</a>. Read Dec 7, 2026.</li><li id="src-14">Drive Tesla Canada, <a href="https://driveteslacanada.ca/news/tesla-reapirs-more-accessible-toolbox-3-price-drop/">Tesla makes repairs more accessible with Toolbox 3 price drop</a>, published Nov 3, 2025. Read Dec 7, 2026.</li><li id="src-15">iSeeCars, <a href="https://www.iseecars.com/resale-value-brands/tesla">Tesla Resale Value for 2026</a>. Read Dec 7, 2026.</li><li id="src-16">IRS, <a href="https://www.irs.gov/clean-vehicle-tax-credits">Clean vehicle tax credits</a>. Read Dec 7, 2026.</li><li id="src-17">IRS, <a href="https://www.irs.gov/credits-deductions/alternative-fuel-vehicle-refueling-property-credit-for-individuals">Alternative Fuel Vehicle Refueling Property Credit for Individuals</a>, published Mar 13, 2026. Read Dec 7, 2026.</li></ol></section>
+</div>
+</main>
+<footer class="site">
+<div class="wrap">
+<div class="cols"><div><h2>Buying</h2><ul><li><a href="buy.html">Buy a new Tesla</a></li><li><a href="used.html">Buy a used Tesla</a></li><li><a href="costs.html">What it really costs</a></li><li><a href="charging.html">Charging and battery</a></li></ul></div><div><h2>The record</h2><ul><li><a href="safety.html">Safety and reliability</a></li><li><a href="autopilot-fsd.html">Autopilot and FSD</a></li><li><a href="recalls.html">Recalls and complaints</a></li><li><a href="sources.html">All sources</a></li></ul></div><div><h2>Living with it</h2><ul><li><a href="how-to.html">Plain-language how-to</a></li><li><a href="older-drivers.html">Older drivers and families</a></li><li><a href="home-energy.html">Backup batteries and quotes</a></li><li><a href="help.html">Get help</a></li></ul></div><div><h2>Work and money</h2><ul><li><a href="jobs.html">Jobs and training</a></li><li><a href="money.html">Make it pay</a></li><li><a href="club.html">Owners&#x27; club</a></li><li><a href="about.html">About YTESLA</a></li></ul></div></div>
+<p>YTESLA is an independent guide written by Tesla owners from public records. It is not affiliated with, endorsed or sponsored by Tesla, Inc. Tesla, Model S, Model 3, Model X, Model Y, Cybertruck and Supercharger are trademarks of Tesla, Inc. Nothing here is legal, tax or financial advice.</p>
+</div>
+</footer>
+<script>window.goatcounter={path:function(){var p=location.pathname;return p.indexOf("/ytesla/")===0?p:"/ytesla"+p},referrer:function(){try{var u=new URL(document.referrer);return u.origin+u.pathname}catch(e){return ""}}};</script>
+<script data-goatcounter="https://vhg-guide.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
