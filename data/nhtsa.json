@@ -1,0 +1,2030 @@
+{
+ "source": "NHTSA Office of Defects Investigation flat files (recalls, complaints, investigations)",
+ "retrieved": "2026-12-07",
+ "models": {
+  "MODEL Y": {
+   "name": "Model Y",
+   "years": {
+    "2020": {
+     "recalls": [],
+     "complaints": 288,
+     "crash": 48,
+     "fire": 0,
+     "injuries": 26,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 110,
+      "Unknown Or Other": 57,
+      "Service Brakes": 37,
+      "Vehicle Speed Control": 37,
+      "Lane Departure": 33,
+      "Suspension": 32,
+      "Electrical System": 28,
+      "Steering": 27
+     }
+    },
+    "2021": {
+     "recalls": [],
+     "complaints": 1112,
+     "crash": 92,
+     "fire": 6,
+     "injuries": 28,
+     "deaths": 4,
+     "components": {
+      "Forward Collision Avoidance": 586,
+      "Service Brakes": 178,
+      "Vehicle Speed Control": 164,
+      "Electrical System": 156,
+      "Unknown Or Other": 144,
+      "Steering": 98,
+      "Suspension": 85,
+      "Lane Departure": 84
+     }
+    },
+    "2022": {
+     "recalls": [],
+     "complaints": 896,
+     "crash": 95,
+     "fire": 8,
+     "injuries": 156,
+     "deaths": 103,
+     "components": {
+      "Forward Collision Avoidance": 497,
+      "Vehicle Speed Control": 141,
+      "Service Brakes": 134,
+      "Unknown Or Other": 125,
+      "Electrical System": 122,
+      "Lane Departure": 74,
+      "Steering": 69,
+      "Suspension": 48
+     }
+    },
+    "2023": {
+     "recalls": [],
+     "complaints": 1219,
+     "crash": 159,
+     "fire": 4,
+     "injuries": 88,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 487,
+      "Steering": 225,
+      "Vehicle Speed Control": 169,
+      "Unknown Or Other": 159,
+      "Service Brakes": 154,
+      "Suspension": 143,
+      "Electrical System": 131,
+      "Lane Departure": 87
+     }
+    },
+    "2024": {
+     "recalls": [],
+     "complaints": 346,
+     "crash": 75,
+     "fire": 4,
+     "injuries": 61,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 128,
+      "Electrical System": 65,
+      "Back Over Prevention": 62,
+      "Unknown Or Other": 59,
+      "Lane Departure": 51,
+      "Vehicle Speed Control": 37,
+      "Service Brakes": 26,
+      "Steering": 25
+     }
+    },
+    "2025": {
+     "recalls": [],
+     "complaints": 123,
+     "crash": 40,
+     "fire": 3,
+     "injuries": 20,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 54,
+      "Unknown Or Other": 31,
+      "Lane Departure": 25,
+      "Electrical System": 22,
+      "Back Over Prevention": 17,
+      "Service Brakes": 16,
+      "Steering": 12,
+      "Vehicle Speed Control": 11
+     }
+    },
+    "2026": {
+     "recalls": [],
+     "complaints": 490,
+     "crash": 111,
+     "fire": 1,
+     "injuries": 47,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 156,
+      "Forward Collision Avoidance": 145,
+      "Electrical System": 72,
+      "Lane Departure": 63,
+      "Steering": 58,
+      "Vehicle Speed Control": 40,
+      "Structure": 37,
+      "Back Over Prevention": 35
+     }
+    },
+    "2027": {
+     "recalls": [],
+     "complaints": 10,
+     "crash": 1,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 5,
+      "Forward Collision Avoidance": 2,
+      "Lane Departure": 2,
+      "Wheels": 2,
+      "Back Over Prevention": 1,
+      "Seats": 1,
+      "Steering": 1,
+      "Vehicle Speed Control": 1
+     }
+    }
+   }
+  },
+  "MODEL 3": {
+   "name": "Model 3",
+   "years": {
+    "2017": {
+     "recalls": [],
+     "complaints": 27,
+     "crash": 1,
+     "fire": 0,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 8,
+      "Air Bags": 7,
+      "Seat Belts": 6,
+      "Seats": 6,
+      "Unknown Or Other": 5,
+      "Lane Departure": 4,
+      "Vehicle Speed Control": 4,
+      "Service Brakes": 3
+     }
+    },
+    "2018": {
+     "recalls": [],
+     "complaints": 1049,
+     "crash": 103,
+     "fire": 4,
+     "injuries": 44,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 205,
+      "Suspension": 198,
+      "Unknown Or Other": 177,
+      "Electrical System": 168,
+      "Air Bags": 147,
+      "Seat Belts": 106,
+      "Vehicle Speed Control": 92,
+      "Service Brakes": 89
+     }
+    },
+    "2019": {
+     "recalls": [],
+     "complaints": 630,
+     "crash": 62,
+     "fire": 5,
+     "injuries": 32,
+     "deaths": 4,
+     "components": {
+      "Forward Collision Avoidance": 172,
+      "Electrical System": 94,
+      "Air Bags": 90,
+      "Suspension": 85,
+      "Unknown Or Other": 79,
+      "Vehicle Speed Control": 72,
+      "Lane Departure": 71,
+      "Service Brakes": 63
+     }
+    },
+    "2020": {
+     "recalls": [],
+     "complaints": 456,
+     "crash": 54,
+     "fire": 2,
+     "injuries": 33,
+     "deaths": 2,
+     "components": {
+      "Forward Collision Avoidance": 157,
+      "Unknown Or Other": 82,
+      "Vehicle Speed Control": 70,
+      "Steering": 48,
+      "Service Brakes": 47,
+      "Suspension": 47,
+      "Electrical System": 42,
+      "Lane Departure": 36
+     }
+    },
+    "2021": {
+     "recalls": [],
+     "complaints": 681,
+     "crash": 46,
+     "fire": 5,
+     "injuries": 19,
+     "deaths": 8,
+     "components": {
+      "Forward Collision Avoidance": 411,
+      "Service Brakes": 126,
+      "Vehicle Speed Control": 123,
+      "Unknown Or Other": 97,
+      "Electrical System": 82,
+      "Lane Departure": 34,
+      "Visibility/Wiper": 34,
+      "Steering": 28
+     }
+    },
+    "2022": {
+     "recalls": [],
+     "complaints": 780,
+     "crash": 58,
+     "fire": 4,
+     "injuries": 49,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 539,
+      "Vehicle Speed Control": 171,
+      "Service Brakes": 169,
+      "Unknown Or Other": 95,
+      "Electrical System": 63,
+      "Lane Departure": 47,
+      "Steering": 40,
+      "Visibility/Wiper": 17
+     }
+    },
+    "2023": {
+     "recalls": [],
+     "complaints": 438,
+     "crash": 75,
+     "fire": 1,
+     "injuries": 52,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 184,
+      "Steering": 93,
+      "Vehicle Speed Control": 71,
+      "Unknown Or Other": 61,
+      "Service Brakes": 55,
+      "Electrical System": 52,
+      "Lane Departure": 28,
+      "Structure": 22
+     }
+    },
+    "2024": {
+     "recalls": [],
+     "complaints": 227,
+     "crash": 29,
+     "fire": 1,
+     "injuries": 20,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 73,
+      "Forward Collision Avoidance": 50,
+      "Electrical System": 47,
+      "Steering": 40,
+      "Exterior Lighting": 27,
+      "Vehicle Speed Control": 21,
+      "Lane Departure": 18,
+      "Air Bags": 8
+     }
+    },
+    "2025": {
+     "recalls": [],
+     "complaints": 129,
+     "crash": 29,
+     "fire": 0,
+     "injuries": 10,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 37,
+      "Forward Collision Avoidance": 31,
+      "Steering": 27,
+      "Electrical System": 26,
+      "Lane Departure": 18,
+      "Vehicle Speed Control": 15,
+      "Service Brakes": 13,
+      "Exterior Lighting": 7
+     }
+    },
+    "2026": {
+     "recalls": [],
+     "complaints": 33,
+     "crash": 10,
+     "fire": 1,
+     "injuries": 3,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 10,
+      "Forward Collision Avoidance": 9,
+      "Steering": 7,
+      "Back Over Prevention": 5,
+      "Electrical System": 4,
+      "Lane Departure": 4,
+      "Air Bags": 2,
+      "Structure": 2
+     }
+    },
+    "2027": {
+     "recalls": [],
+     "complaints": 3,
+     "crash": 1,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Lane Departure": 2,
+      "Back Over Prevention": 1,
+      "Forward Collision Avoidance": 1,
+      "Steering": 1
+     }
+    }
+   }
+  },
+  "CYBERTRUCK": {
+   "name": "Cybertruck",
+   "years": {
+    "2024": {
+     "recalls": [],
+     "complaints": 180,
+     "crash": 23,
+     "fire": 2,
+     "injuries": 19,
+     "deaths": 6,
+     "components": {
+      "Electrical System": 56,
+      "Structure": 38,
+      "Unknown Or Other": 32,
+      "Forward Collision Avoidance": 22,
+      "Visibility/Wiper": 17,
+      "Power Train": 16,
+      "Steering": 16,
+      "Exterior Lighting": 12
+     }
+    },
+    "2025": {
+     "recalls": [],
+     "complaints": 28,
+     "crash": 2,
+     "fire": 0,
+     "injuries": 2,
+     "deaths": 0,
+     "components": {
+      "Electrical System": 7,
+      "Forward Collision Avoidance": 6,
+      "Lane Departure": 6,
+      "Steering": 4,
+      "Structure": 4,
+      "Seats": 3,
+      "Suspension": 3,
+      "Seat Belts": 2
+     }
+    },
+    "2026": {
+     "recalls": [],
+     "complaints": 16,
+     "crash": 3,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Electrical System": 4,
+      "Steering": 4,
+      "Forward Collision Avoidance": 3,
+      "Lane Departure": 3,
+      "Power Train": 2,
+      "Service Brakes": 2,
+      "Unknown Or Other": 2,
+      "Wheels": 2
+     }
+    }
+   }
+  },
+  "MODEL S": {
+   "name": "Model S",
+   "years": {
+    "2012": {
+     "recalls": [],
+     "complaints": 62,
+     "crash": 4,
+     "fire": 1,
+     "injuries": 6,
+     "deaths": 1,
+     "components": {
+      "Electrical System": 37,
+      "Unknown Or Other": 13,
+      "Suspension": 9,
+      "Exterior Lighting": 6,
+      "Power Train": 5,
+      "Visibility/Wiper": 5,
+      "Equipment": 3,
+      "Back Over Prevention": 2
+     }
+    },
+    "2013": {
+     "recalls": [],
+     "complaints": 461,
+     "crash": 41,
+     "fire": 19,
+     "injuries": 24,
+     "deaths": 5,
+     "components": {
+      "Electrical System": 195,
+      "Unknown Or Other": 122,
+      "Suspension": 92,
+      "Power Train": 35,
+      "Steering": 29,
+      "Vehicle Speed Control": 25,
+      "Fuel/Propulsion System": 24,
+      "Service Brakes": 22
+     }
+    },
+    "2014": {
+     "recalls": [],
+     "complaints": 369,
+     "crash": 52,
+     "fire": 9,
+     "injuries": 19,
+     "deaths": 13,
+     "components": {
+      "Electrical System": 134,
+      "Suspension": 90,
+      "Unknown Or Other": 84,
+      "Exterior Lighting": 27,
+      "Power Train": 27,
+      "Steering": 27,
+      "Structure": 27,
+      "Fuel/Propulsion System": 23
+     }
+    },
+    "2015": {
+     "recalls": [],
+     "complaints": 674,
+     "crash": 70,
+     "fire": 12,
+     "injuries": 29,
+     "deaths": 4,
+     "components": {
+      "Electrical System": 270,
+      "Unknown Or Other": 189,
+      "Suspension": 150,
+      "Steering": 51,
+      "Exterior Lighting": 47,
+      "Vehicle Speed Control": 40,
+      "Forward Collision Avoidance": 32,
+      "Fuel/Propulsion System": 32
+     }
+    },
+    "2016": {
+     "recalls": [],
+     "complaints": 654,
+     "crash": 93,
+     "fire": 12,
+     "injuries": 64,
+     "deaths": 8,
+     "components": {
+      "Suspension": 211,
+      "Electrical System": 151,
+      "Unknown Or Other": 150,
+      "Steering": 87,
+      "Vehicle Speed Control": 82,
+      "Service Brakes": 53,
+      "Exterior Lighting": 49,
+      "Forward Collision Avoidance": 39
+     }
+    },
+    "2017": {
+     "recalls": [],
+     "complaints": 433,
+     "crash": 55,
+     "fire": 4,
+     "injuries": 23,
+     "deaths": 0,
+     "components": {
+      "Electrical System": 114,
+      "Suspension": 107,
+      "Unknown Or Other": 96,
+      "Forward Collision Avoidance": 69,
+      "Steering": 49,
+      "Vehicle Speed Control": 36,
+      "Exterior Lighting": 28,
+      "Service Brakes": 25
+     }
+    },
+    "2018": {
+     "recalls": [],
+     "complaints": 170,
+     "crash": 36,
+     "fire": 3,
+     "injuries": 21,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 50,
+      "Unknown Or Other": 36,
+      "Electrical System": 35,
+      "Vehicle Speed Control": 28,
+      "Service Brakes": 25,
+      "Suspension": 20,
+      "Steering": 15,
+      "Lane Departure": 13
+     }
+    },
+    "2019": {
+     "recalls": [],
+     "complaints": 46,
+     "crash": 4,
+     "fire": 0,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 13,
+      "Suspension": 8,
+      "Service Brakes": 7,
+      "Electrical System": 6,
+      "Steering": 4,
+      "Unknown Or Other": 4,
+      "Vehicle Speed Control": 4,
+      "Power Train": 3
+     }
+    },
+    "2020": {
+     "recalls": [],
+     "complaints": 81,
+     "crash": 16,
+     "fire": 0,
+     "injuries": 8,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 23,
+      "Unknown Or Other": 15,
+      "Suspension": 14,
+      "Steering": 10,
+      "Vehicle Speed Control": 8,
+      "Electrical System": 7,
+      "Power Train": 6,
+      "Service Brakes": 6
+     }
+    },
+    "2021": {
+     "recalls": [],
+     "complaints": 180,
+     "crash": 13,
+     "fire": 2,
+     "injuries": 5,
+     "deaths": 1,
+     "components": {
+      "Forward Collision Avoidance": 48,
+      "Unknown Or Other": 45,
+      "Steering": 29,
+      "Electrical System": 26,
+      "Service Brakes": 17,
+      "Suspension": 16,
+      "Vehicle Speed Control": 16,
+      "Lane Departure": 10
+     }
+    },
+    "2022": {
+     "recalls": [],
+     "complaints": 143,
+     "crash": 3,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 35,
+      "Unknown Or Other": 34,
+      "Steering": 22,
+      "Electrical System": 17,
+      "Service Brakes": 11,
+      "Suspension": 11,
+      "Vehicle Speed Control": 9,
+      "Wheels": 9
+     }
+    },
+    "2023": {
+     "recalls": [],
+     "complaints": 115,
+     "crash": 8,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 58,
+      "Steering": 21,
+      "Forward Collision Avoidance": 18,
+      "Electrical System": 9,
+      "Vehicle Speed Control": 7,
+      "Service Brakes": 6,
+      "Visibility/Wiper": 6,
+      "Exterior Lighting": 5
+     }
+    },
+    "2024": {
+     "recalls": [],
+     "complaints": 38,
+     "crash": 2,
+     "fire": 0,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 23,
+      "Lane Departure": 19,
+      "Electrical System": 7,
+      "Steering": 4,
+      "Forward Collision Avoidance": 2,
+      "Latches/Locks/Linkages": 2,
+      "Suspension": 2,
+      "Visibility/Wiper": 2
+     }
+    },
+    "2025": {
+     "recalls": [],
+     "complaints": 7,
+     "crash": 1,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Power Train": 2,
+      "Suspension": 2,
+      "Wheels": 2,
+      "Back Over Prevention": 1,
+      "Steering": 1,
+      "Unknown Or Other": 1,
+      "Visibility/Wiper": 1
+     }
+    },
+    "2026": {
+     "recalls": [],
+     "complaints": 8,
+     "crash": 1,
+     "fire": 1,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 2,
+      "Unknown Or Other": 2,
+      "Vehicle Speed Control": 2,
+      "Lane Departure": 1,
+      "Power Train": 1,
+      "Service Brakes": 1,
+      "Suspension": 1,
+      "Visibility/Wiper": 1
+     }
+    }
+   }
+  },
+  "MODEL X": {
+   "name": "Model X",
+   "years": {
+    "2016": {
+     "recalls": [],
+     "complaints": 455,
+     "crash": 62,
+     "fire": 4,
+     "injuries": 36,
+     "deaths": 1,
+     "components": {
+      "Suspension": 151,
+      "Electrical System": 95,
+      "Unknown Or Other": 90,
+      "Steering": 60,
+      "Structure": 57,
+      "Vehicle Speed Control": 35,
+      "Forward Collision Avoidance": 25,
+      "Visibility/Wiper": 25
+     }
+    },
+    "2017": {
+     "recalls": [],
+     "complaints": 269,
+     "crash": 24,
+     "fire": 1,
+     "injuries": 58,
+     "deaths": 52,
+     "components": {
+      "Electrical System": 72,
+      "Suspension": 59,
+      "Steering": 51,
+      "Unknown Or Other": 50,
+      "Forward Collision Avoidance": 32,
+      "Service Brakes": 17,
+      "Vehicle Speed Control": 16,
+      "Lane Departure": 15
+     }
+    },
+    "2018": {
+     "recalls": [],
+     "complaints": 195,
+     "crash": 36,
+     "fire": 2,
+     "injuries": 16,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 41,
+      "Electrical System": 37,
+      "Suspension": 37,
+      "Forward Collision Avoidance": 32,
+      "Structure": 22,
+      "Steering": 19,
+      "Vehicle Speed Control": 19,
+      "Service Brakes": 14
+     }
+    },
+    "2019": {
+     "recalls": [],
+     "complaints": 104,
+     "crash": 13,
+     "fire": 3,
+     "injuries": 6,
+     "deaths": 0,
+     "components": {
+      "Suspension": 27,
+      "Electrical System": 20,
+      "Unknown Or Other": 19,
+      "Forward Collision Avoidance": 18,
+      "Structure": 14,
+      "Steering": 11,
+      "Vehicle Speed Control": 11,
+      "Service Brakes": 9
+     }
+    },
+    "2020": {
+     "recalls": [],
+     "complaints": 130,
+     "crash": 18,
+     "fire": 0,
+     "injuries": 6,
+     "deaths": 0,
+     "components": {
+      "Suspension": 37,
+      "Electrical System": 29,
+      "Forward Collision Avoidance": 26,
+      "Unknown Or Other": 23,
+      "Steering": 18,
+      "Vehicle Speed Control": 18,
+      "Structure": 12,
+      "Lane Departure": 11
+     }
+    },
+    "2021": {
+     "recalls": [],
+     "complaints": 41,
+     "crash": 3,
+     "fire": 0,
+     "injuries": 2,
+     "deaths": 0,
+     "components": {
+      "Steering": 13,
+      "Unknown Or Other": 9,
+      "Electrical System": 7,
+      "Forward Collision Avoidance": 6,
+      "Suspension": 6,
+      "Lane Departure": 5,
+      "Vehicle Speed Control": 4,
+      "Power Train": 3
+     }
+    },
+    "2022": {
+     "recalls": [],
+     "complaints": 131,
+     "crash": 12,
+     "fire": 2,
+     "injuries": 2,
+     "deaths": 0,
+     "components": {
+      "Steering": 45,
+      "Unknown Or Other": 27,
+      "Forward Collision Avoidance": 21,
+      "Electrical System": 17,
+      "Vehicle Speed Control": 13,
+      "Air Bags": 10,
+      "Service Brakes": 10,
+      "Suspension": 10
+     }
+    },
+    "2023": {
+     "recalls": [],
+     "complaints": 201,
+     "crash": 22,
+     "fire": 2,
+     "injuries": 12,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 93,
+      "Steering": 46,
+      "Forward Collision Avoidance": 23,
+      "Electrical System": 22,
+      "Structure": 12,
+      "Service Brakes": 11,
+      "Air Bags": 9,
+      "Lane Departure": 9
+     }
+    },
+    "2024": {
+     "recalls": [],
+     "complaints": 28,
+     "crash": 2,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 9,
+      "Unknown Or Other": 9,
+      "Electrical System": 4,
+      "Suspension": 4,
+      "Steering": 3,
+      "Structure": 3,
+      "Air Bags": 2,
+      "Exterior Lighting": 2
+     }
+    },
+    "2025": {
+     "recalls": [],
+     "complaints": 16,
+     "crash": 2,
+     "fire": 0,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Unknown Or Other": 6,
+      "Forward Collision Avoidance": 4,
+      "Electrical System": 3,
+      "Seat Belts": 2,
+      "Service Brakes": 2,
+      "Steering": 2,
+      "Air Bags": 1,
+      "Exterior Lighting": 1
+     }
+    },
+    "2026": {
+     "recalls": [],
+     "complaints": 8,
+     "crash": 2,
+     "fire": 0,
+     "injuries": 1,
+     "deaths": 0,
+     "components": {
+      "Forward Collision Avoidance": 5,
+      "Unknown Or Other": 2,
+      "Air Bags": 1,
+      "Back Over Prevention": 1,
+      "Electrical System": 1,
+      "Seats": 1,
+      "Service Brakes": 1,
+      "Steering": 1
+     }
+    }
+   }
+  },
+  "ROADSTER": {
+   "name": "Roadster",
+   "years": {
+    "2008": {
+     "recalls": [],
+     "complaints": 1,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Traction Control System": 1,
+      "Vehicle Speed Control": 1
+     }
+    },
+    "2011": {
+     "recalls": [],
+     "complaints": 1,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Suspension": 1
+     }
+    }
+   }
+  },
+  "SEMI": {
+   "name": "Semi",
+   "years": {
+    "2024": {
+     "recalls": [],
+     "complaints": 3,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Structure": 2,
+      "Electrical System": 1,
+      "Latches/Locks/Linkages": 1,
+      "Steering": 1,
+      "Vehicle Speed Control": 1
+     }
+    }
+   }
+  },
+  "ROADSTER2": {
+   "name": "Roadster2",
+   "years": {
+    "2010": {
+     "recalls": [],
+     "complaints": 1,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Electrical System": 1,
+      "Power Train": 1
+     }
+    }
+   }
+  },
+  "ROBOTAXI (CYBERCAB)": {
+   "name": "Robotaxi (Cybercab)",
+   "years": {
+    "2026": {
+     "recalls": [],
+     "complaints": 3,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Electrical System": 2,
+      "Back Over Prevention": 1,
+      "Lane Departure": 1,
+      "Unknown Or Other": 1
+     }
+    }
+   }
+  },
+  "ROBOTAXI (MODEL Y)": {
+   "name": "Robotaxi (Model Y)",
+   "years": {
+    "2026": {
+     "recalls": [],
+     "complaints": 1,
+     "crash": 0,
+     "fire": 0,
+     "injuries": 0,
+     "deaths": 0,
+     "components": {
+      "Vehicle Speed Control": 1
+     }
+    }
+   }
+  }
+ },
+ "recalls": [],
+ "investigations": [
+  {
+   "id": "DP26010",
+   "type": "DP",
+   "models": {
+    "ROBOTAXI (CYBERCAB)": [
+     2026
+    ],
+    "ROBOTAXI (MODEL Y)": [
+     2026
+    ]
+   },
+   "component": "Electrical System:Adas:Autonomous/Self Driving:Software",
+   "opened": "2026-10-09",
+   "closed": "",
+   "campaign": "",
+   "subject": "Exceeds posted speed limits in active school zones",
+   "summary": "The Office of Defects Investigation (ODI) received a DP on September 23, 2026, requesting an investigation into model year (MY) 2026 Tesla Robotaxis (Model Y and Cybercab) with the Automated Driving System (ADS) engaged. The Petitioner alleges that the ADS exceeds posted speed limits in active school zones. Along with the request, the Petitioner provided 3 links to video footage as supporting evidence. A DP has been opened to evaluate the allegations and determine whether to grant or deny the petition. The petition itself can be reviewed at NHTSA.gov under ODI Number: 11766676."
+  },
+  {
+   "id": "AQ26002",
+   "type": "AQ",
+   "models": {
+    "ROBOTAXI (CYBERCAB)": [
+     2026
+    ]
+   },
+   "component": "",
+   "opened": "2026-09-03",
+   "closed": "",
+   "campaign": "",
+   "subject": "Tesla Cybercab FMVSS Certification",
+   "summary": "On September 3, 2026, Tesla began commercial deployment with a small number of its Cybercab vehicles in Austin, Texas. Tesla notified the Agency that it certified those Cybercab vehicles as compliant with all applicable Federal Motor Vehicle Safety Standards (FMVSS). Tesla also notified the Agency that it plans to gradually expand commercial deployment of the Cybercab to include additional vehicles and locations. The vehicles lack permanently attached, conventional manual controls, such as a brake pedal, gas pedal, steering wheel, and mirrors. NHTSA is opening this AQ to examine the process and technical data on which Tesla relied when certifying the Cybercab and related issues. Among other things, NHTSA will consider the extent to which Teslaâs certification depended on determinations that certain FMVSS are inapplicable to the Cybercab."
+  },
+  {
+   "id": "PE26006",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2018,
+     2019,
+     2020,
+     2023
+    ]
+   },
+   "component": "Suspension:Front:Control Arm:Lower Arm",
+   "opened": "2026-07-29",
+   "closed": "",
+   "campaign": "",
+   "subject": "Lower Lateral Link detachment",
+   "summary": "The Office of Defects Investigation (ODI) has received 156 complaints alleging a suspension failure in model year (MY) 2018-2020 Model 3 and MY 2021-2023 Model Y vehicles. The suspension failure involves the detachment of the front lower lateral link, which potentially causes a loss of vehicle directional control. In most cases, there was no advance warning or indication that the suspension failure would occur. Â Some cases cite noises occurring prior to failure, but note that the vehicle provides no visual warnings. Once the failure occurs, the vehicle may not be drivable, thus requiring a tow. Tesla has previously recalled vehicles for lateral link detachments through two recalls. Recall 21V-835 addressed 2,791 MY2019-2021 Tesla Model 3 vehicles due to a production issue. Recall 23V-235 addressed 422 2018-2019 Tesla Model 3 vehicles that had experienced similar failures to those recall"
+  },
+  {
+   "id": "EA26002",
+   "type": "EA",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "CYBERTRUCK": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   "component": "Electrical System:Adas",
+   "opened": "2026-03-18",
+   "closed": "",
+   "campaign": "",
+   "subject": "FSD Collisions in Reduced Roadway Visibility Conditions",
+   "summary": "The Office of Defects Investigation (ODI) is opening this Engineering Analysis to evaluate Teslaâs Full Self Driving Beta and Full Self Driving (Supervised) (collectively, FSD) degradation detection system. The focus of this investigation will be to assess the systemâs ability, when encountering reduced roadway visibility conditions, to detect degradation and alert the driver with sufficient time to respond. ODI will evaluate the performance of FSD in degraded roadway conditions and the updates or modifications by Tesla to the degradation detection system, including the timing, purpose, and capabilities of the updates, and Teslaâs assessment of their safety impact. Teslaâs FSD is an advanced driver assistance system (ADAS) that relies exclusively on vision-based cameras and the related FSD software to detect and respond to the roadway ahead, projecting a path forward based on tra"
+  },
+  {
+   "id": "DP25002",
+   "type": "DP",
+   "models": {
+    "MODEL 3": [
+     2022
+    ]
+   },
+   "component": "Structure:Body:Door:Handle:Interior",
+   "opened": "2025-12-23",
+   "closed": "2026-07-22",
+   "campaign": "",
+   "subject": "Emergency egress controls are not readily accessible and clearly identifiable.",
+   "summary": "The Office of Defects Investigation (ODI) has completed its review of a defect petition received on November 24, 2025, requesting an investigation into the emergency mechanical door release in 2022 Model Year (MY) Tesla Model 3.Â  The petition alleges that the controls for the emergency mechanical door release are not accessible and clearly identifiable and thus fail to comply with Federal Motor Vehicle Safety Standard (FMVSS) 206. A vehicle equipped with electric door handles without an accessible mechanical door release creates a risk to safety when the electric door handle becomes inoperative due to loss of power and occupants are unable to easily locate the mechanical door release to exit the vehicle in case of an emergency. A concealed or hard to locate emergency door release could prevent an operator or occupant from exiting the vehicle in the event of an emergency, such as a crash"
+  },
+  {
+   "id": "PE25012",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "CYBERTRUCK": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ]
+   },
+   "component": "Electrical System:Adas",
+   "opened": "2025-10-07",
+   "closed": "",
+   "campaign": "",
+   "subject": "Traffic safety violations while Full Self Driving (\"FSD\") is engaged",
+   "summary": "The Office of Defects Investigation (âODIâ) is opening this Preliminary Evaluation (PE) to assess the scope, frequency, and potential safety consequences of FSD executing driving maneuvers that constitute traï¬c safety violations. This investigation concerns versions of FSD that Tesla has labeled as \"FSD (Supervised)\" and \"FSD (Beta).\" Tesla characterizes FSD as an SAE Level 2 partial automation system requiring a fully attentive driver who is engaged in the driving task at all times. Level 2 partial automation systems are designed to support and assist the driver in performing certain aspects of the driving task, requiring a driver to supervise and intervene as necessary.Â  The driver remains fully responsible at all times for driving the vehicle, including complying with applicable traï¬c laws. ODIâs investigation will therefore focus, in particular, on whether certain driving "
+  },
+  {
+   "id": "PE25010",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2021
+    ]
+   },
+   "component": "Electrical System:12V/24V/48V Battery",
+   "opened": "2025-09-15",
+   "closed": "",
+   "campaign": "",
+   "subject": "Electronic door handles become inoperative",
+   "summary": "The Office of Defects Investigation (ODI) has received nine Vehicle Owners Questionnaires (VOQs) reporting an inability to open doors on Model Year (MY) 2021 Tesla Model Y vehicles. The most commonly reported scenarios involved parents exiting the vehicle after a drive cycle in order to remove a child from the back seat or placing a child in the back seat before starting a drive cycle. InÂ those events, the parents were unable to reopen a door to regain access to the vehicle. Four of these VOQs reported resorting to breaking a window to regain entry into the vehicle. Although Tesla vehicles have manual door releases inside of the cabin, in these situations, a child may not be able to access or operate the releases even if the vehicleâs driver is aware of them. As a result, in these instances, an occupant who remains inside a vehicle in this condition may be unable to be rapidly retriev"
+  },
+  {
+   "id": "AQ25002",
+   "type": "AQ",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ]
+   },
+   "component": "Electrical System:Adas",
+   "opened": "2025-08-20",
+   "closed": "",
+   "campaign": "",
+   "subject": "Compliance with Standing General Order 2021-01 Reporting Requirements",
+   "summary": "The Office of Defects Investigation (âODIâ) has identified numerous incident reports submitted by Tesla, Inc. (âTeslaâ) in response to Standing General Order 2021-01 (the âSGOâ), in which the reported crashes occurred several months or more before the dates of the reports. The majority of these reports involved crashes in which the Standing General Order in place at the time required a report to be submitted within one or five days of Tesla receiving notice of the crash. When the reports were submitted, Tesla submitted them in one of two ways. Many of the reports were submitted as part of a single batch, while others were submitted on a rolling basis. Preliminary engagement between ODI and Tesla on the issue indicates that the timing of the reports was due to an issue with Teslaâs data collection, which, according to Tesla, has now been fixed. NHTSA is opening this Audit Qu"
+  },
+  {
+   "id": "PE24033",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2023,
+     2024,
+     2025
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2019,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ]
+   },
+   "component": "Electrical System:Adas:Autonomous/Self Driving",
+   "opened": "2025-01-06",
+   "closed": "2026-04-03",
+   "campaign": "",
+   "subject": "Actually Smart Summon sessions resulting in low-speed impacts.",
+   "summary": "On January 6, 2025, the Office of Defects Investigations (ODI) opened Preliminary Evaluation 24003 (PE24033) to investigate Actually Smart Summon (Summon) sessions resulting in crashes during active sessions. According to Tesla, Summon is a short-distance SAE Level 2 system, controlled by the user from a cell phone within a certain distance and intended for use in parking lots and on private property. ODI analyzed complaint data provided by Tesla as well as complaints submitted to ODI from consumers to identify Summon incidents resulting in crashes. ODI's analysis indicates that almost all Summon reported crashes involved minor property damage claims with no reported incidents involving a vulnerable road user, injury, fatality, or major property damage as indicated by an air bag deployment or vehicle tow away. Out of millions of Summon sessions, a fraction of 1% resulted in an incident. "
+  },
+  {
+   "id": "PE24031",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "CYBERTRUCK": [
+     2023,
+     2024
+    ],
+    "MODEL S": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "component": "Electrical System:Adas",
+   "opened": "2024-10-17",
+   "closed": "2026-03-18",
+   "campaign": "",
+   "subject": "FSD Collisions in Reduced Roadway Visibility Conditions",
+   "summary": "On October 17, 2024, NHTSAâs Office of Defects Investigation (ODI) opened a Preliminary Evaluation (PE24031) of Teslaâs Full Self Driving Beta and Full Self Driving (Supervised) (collectively, FSD) to assess: the ability of the FSD system to detect and respond appropriately to reduced roadway visibility conditions; whether any other FSD crashes had occurred under degraded roadway visibility conditions that are similar in nature to the four SGO-reported crashes identified in the opening document, and if so, the contributing circumstances for each of those crashes; and any updates or modifications by Tesla to the FSD system that may affect the performance of FSD in degraded roadway visibility conditions, including the timing, purpose, and capabilities of any such updates, and Teslaâs assessment of their safety impact. Teslaâs FSD is an advanced driver assistance system (ADAS) that "
+  },
+  {
+   "id": "RQ24009",
+   "type": "RQ",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "CYBERTRUCK": [
+     2024
+    ],
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "component": "Electrical System:Adas:Driver Monitoring:Software",
+   "opened": "2024-04-25",
+   "closed": "",
+   "campaign": "",
+   "subject": "Recall 23V838 Remedy Effectiveness",
+   "summary": "The Office of Defects Investigation (ODI) is opening a Recall Query to assess the remedy adequacy of Recall 23V838. On December 12, 2023, Tesla filed a Defect Information Report (Recall 23V838) applicable to all Tesla models produced and equipped with any version of its Autopilot system, which Tesla described as an SAE Level 2 (L2) Advanced Driver Assistance System (ADAS). Autopilot is the simultaneous engagement of Teslaâs Traffic-Aware Cruise Control (TACC) and Autosteer. In describing the safety defect, Teslaâs Defect Information Report (DIR) explained that âthe prominence and scope of the systemâs controls may be insufficient to prevent driver misuse,â and Tesla committed to the deployment of a multipart remedy aimed at improving system and engagement controls and reducing mode confusion. EA22002 (upgraded from PE21020) was opened to investigate whether Teslaâs Autopilot "
+  },
+  {
+   "id": "EA24001",
+   "type": "EA",
+   "models": {
+    "MODEL Y": [
+     2023
+    ],
+    "MODEL 3": [
+     2023
+    ]
+   },
+   "component": "Steering",
+   "opened": "2024-02-01",
+   "closed": "2026-06-25",
+   "campaign": "25V092",
+   "subject": "Loss of steering control",
+   "summary": "On July 28, 2023, the Office of Defects Investigation (ODI) opened a Preliminary Evaluation (PE23014) to investigate instances of loss of electronic power-assisted steering in MY 2023 Tesla Model 3 and MY 2023 Tesla Model Y vehicles manufactured by Tesla, Inc. The complaints allege a sudden and unexpected inability to turn the steering wheel or an increase in effort required to turn the steering wheel. These conditions were alleged to occur both during the drive cycle, at various speeds, and at vehicle start up. Consumers reported receiving the warning message âSteering assist reducedâ either before, during, or after the loss of steering control, and some consumers described their steering begin to feel ânotchyâ or âclickyâ either prior to or just after the incident. On February 1, 2024, PE23014 was upgraded to EA24001 to further investigate the alleged defect in the affected"
+  },
+  {
+   "id": "PE23014",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2023
+    ],
+    "MODEL 3": [
+     2023
+    ]
+   },
+   "component": "Steering",
+   "opened": "2023-07-28",
+   "closed": "2024-02-05",
+   "campaign": "",
+   "subject": "Loss of steering control",
+   "summary": "On July 28, 2023, The Office of Defects Investigation (ODI) opened a Preliminary Evaluation (PE23-014) after receiving 12 Vehicle Owner Questionnaires (VOQs) reporting loss of steering control in model years (MY) 2023 Tesla Model 3 and Y vehicles. During PE23-014, ODI interviewed complainants, sent an Information Request (IR) letter to Tesla, and convened technical meetings with Tesla that included a joint inspection of a crashed vehicle. The investigation identified 2,388 total complaints regarding the alleged defect, including 124 complaints through VOQs and 2,264 complaints through manufacturer data. ODI is associating 1 crash to this investigation (11544655), where a driver was unable to complete a right hand turn in the intersection and hit a vehicle. This vehicle was subject to a joint inspection by ODI and Tesla. The steering rack was recovered by ODI with the consumerâs permiss"
+  },
+  {
+   "id": "DP23002",
+   "type": "DP",
+   "models": {
+    "MODEL Y": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ]
+   },
+   "component": "Vehicle Speed Control",
+   "opened": "2023-06-29",
+   "closed": "2026-12-04",
+   "campaign": "",
+   "subject": "Sudden Unintended Acceleration",
+   "summary": "The Office of Defects Investigation (ODI) opened DP23002 on June 29, 2023, to evaluate the petition and supplemental submissions, which were all received between May 2023 and mid-2025. The petitioner hypothesized that electronics-based flaw caused sudden unintended acceleration in the subject vehicles and requested a reopening of DP20001. ODI evaluated the allegations by reviewing the petition and petitionerâs supplemental submissions, consumer complaints, and information requested from Tesla. ODI identified no basis to correlate the petitionerâs hypothesis with reports of sudden unintended acceleration. ODIâs analysis indicated that driver error (e.g. pedal misapplication) was the likely cause of the reported incidents. Accordingly, the Agency is denying the petition. A Federal Register notice describing the basis for denying the petition is forthcoming. As with all potential moto"
+  },
+  {
+   "id": "DP23001",
+   "type": "DP",
+   "models": {
+    "MODEL Y": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL S": [
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "TESLA": []
+   },
+   "component": "Unknown Or Other",
+   "opened": "2023-04-07",
+   "closed": "2026-03-18",
+   "campaign": "",
+   "subject": "Defect Petition Interlock Request",
+   "summary": "On March 21, 2023, the Office of Defects Investigation (ODI) received a petition requesting a ârecall of all Tesla carsâ produced from 2013 to the date on which the petition was filed due to what Petitioner considers to be the increased likelihood of pedal misapplication. Attached to the Petition is a paper authored by Petitioner. According to Petitioner, the differences in the operator controls between the subject Tesla vehicles and internal combustion engine powered vehicles promote driver pedal misapplication, leading to sudden unintended acceleration (SUA) incidents. To fix this alleged defect, Petitioner argues that the subject vehicles should be equipped with measures that require: (i) occasional removal of the driverâs foot from the pedals; and (ii) application of the brake pedal before fully stopping the vehicle. ODI evaluated the allegations by, among other things, reviewi"
+  },
+  {
+   "id": "PE23006",
+   "type": "PE",
+   "models": {
+    "MODEL S": [
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2021,
+     2022,
+     2023
+    ]
+   },
+   "component": "Seat Belts:Critical Fasteners",
+   "opened": "2023-03-24",
+   "closed": "2024-05-16",
+   "campaign": "23V488",
+   "subject": "Front seat belt anchor detachment",
+   "summary": "On March 24, 2023, the Office of Defects Investigation (ODI) opened this Preliminary Evaluation (PE) after receiving 2 consumer complaints alleging the front seat belts had suddenly detached from the outboard lap pretensioner anchor while in motion in model year (MY) 2022-2023 Tesla Model X vehicles. In its June 19, 2023 response to ODIâs May 4, 2023 Information Request letter of the PE, Tesla reported that its review of field repair data identified 12 additional warranty claims of the subject condition in the affected vehicles. On July 14, 2023, Tesla filed a safety recall (NHTSA No. 23V-488) of 15,869 MY 2021 - 2023 Tesla Model S and Model X vehicles. The recall remedy is an inspection of the 1st row seat belts for proper connection to the pretensioners. Service personnel will resecure the pretensioners or, if necessary, replace the seat belt retractor assembly. In its recall filing,"
+  },
+  {
+   "id": "PE23003",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2023
+    ]
+   },
+   "component": "Steering:Critical Fasteners",
+   "opened": "2023-03-04",
+   "closed": "2026-04-24",
+   "campaign": "",
+   "subject": "Steering Wheel Detachment",
+   "summary": "On March 4, 2023, the Office of Defects Investigation (ODI) opened PE23003 to investigate two reports of steering loss on model year (MY) 2023 Tesla Model Y vehicles due to the detachment of the steering wheel from the steering column while the vehicle was in motion. ODI confirmed from Tesla that in both cases, the vehicles were delivered to the owners missing the retaining bolt (P/N 1036655-00-A) used to secure the steering wheel to a splined shaft on the steering column. Tesla repaired both vehicles under warranty. ODI further learned that both 2023 MY Model Y vehicles had been manufactured in the first week of January 2023 at Teslaâs Austin, TX and Fremont, CA manufacturing facilities, respectively. Both vehicles had received end of production line repairs (rectification) requiring removal and reinstallation of the steering wheel before release from the factory. End of line rectific"
+  },
+  {
+   "id": "DP22005",
+   "type": "DP",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "ROADSTER": [
+     2008,
+     2009,
+     2010,
+     2011
+    ]
+   },
+   "component": "Electrical System:Propulsion System",
+   "opened": "2023-01-27",
+   "closed": "2023-08-07",
+   "campaign": "22V063000",
+   "subject": "Pedestrian alert sounds",
+   "summary": "NHTSA received a petition on or about July 18, 2022, requesting that Federal Motor Vehicle Safety Standard (FMVSS) 141 be applied to all electric and hybrid vehicles operating in the United States. The petition can be reviewed at NHTSA.gov under ODI Number 11486072. FMVSS 141 establishes performance requirements for pedestrian alert sounds for motor vehicles. The standard applies to hybrid and electric vehicles that have a gross vehicle weight rating of 4,536 KG or less or are defined as low-speed vehicles. The standard became fully applicable to all such vehicles manufactured on or after March 1, 2021.On January 27, 2023, NHTSA opened Defect Petition (DP) 22-005 to evaluate the subject matter described in the petition. On June 24, 2023 and as supplemented on June 25, 2023, the petitioner notified NHTSA he was withdrawing his petition. The petitioner indicated that, based on his review o"
+  },
+  {
+   "id": "EA22002",
+   "type": "EA",
+   "models": {
+    "MODEL Y": [
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ]
+   },
+   "component": "Electrical System",
+   "opened": "2022-06-08",
+   "closed": "2024-04-25",
+   "campaign": "23V085",
+   "subject": "Autopilot System Driver Controls",
+   "summary": "The Office of Defects Investigation (ODI) upgraded PE21020 to EA22002 on June 8, 2022, to extend work and deepen the PE21020 crash analysis, to supplement that analysis with additional data, and to perform vehicle evaluations to understand how Teslaâs Autopilot system may exacerbate human factors or behavioral safety risks by undermining the effectiveness of the driverâs supervision. To support this work, ODI collected additional crash information and assessed vehicle control authority, driver engagement technologies, and related human factors considerations associated with partial automation via analysis of peer vehicle data and hands-on vehicle evaluation, assessments from NHTSA human factors subject matter experts, and reviews of related publications dedicated to partial driving automation. Autopilot is the simultaneous use of the features that Tesla calls Traffic-Aware Cruise Con"
+  },
+  {
+   "id": "PE22002",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL 3": [
+     2018,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "MODEL S": [
+     2020,
+     2021,
+     2022
+    ]
+   },
+   "component": "Forward Collision Avoidance: Adaptive Cruise Control:Software:Signage/Signal Recognition",
+   "opened": "2022-02-16",
+   "closed": "2026-06-29",
+   "campaign": "",
+   "subject": "Unexpected Brake Activation",
+   "summary": "On February 16, 2022, the Office of Defects Investigation (ODI) opened a Preliminary Evaluation (PE22002) to investigate reports of unexpected deceleration while driving with the adaptive cruise control system engaged in Model Year (MY) 2021 â 2022 Model 3 and Model Y vehicles manufactured by Tesla. The subject systems include Autopilot (all versions), Full Self-Driving (FSD) and Traffic Aware Cruise Control (TACC). These complaints have been colloquially referred to as âphantom brakingâ. ODI opened PE22002 to determine the scope and severity of the potential problem and to assess any resulting safety issues in the subject vehicles. The alleged defect is an unexpected and unrequested vehicle deceleration triggered by the subject system during subject system engagement. The alleged defect does not occur when the subject system is not in use and is separate and distinct from Automate"
+  },
+  {
+   "id": "PE21023",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2018,
+     2019,
+     2020,
+     2021
+    ],
+    "MODEL X": [
+     2018,
+     2019,
+     2020,
+     2021
+    ]
+   },
+   "component": "Equipment:Recreational Vehicle/Trailer:120/240 Vac Electrical System:Receptacle",
+   "opened": "2021-12-21",
+   "closed": "2023-05-26",
+   "campaign": "",
+   "subject": "Tesla Passenger Play",
+   "summary": "The Office of Defects Investigation (ODI) opened Preliminary Evaluation (PE21-023) on December 21, 2021, to evaluate the driver distraction potential and use frequency / circumstances of in-vehicle game-play functionality referred to as ?Passenger Play? in certain model year (MY) 2017-2022 Tesla Model 3, S, X, and Y vehicles. Distracted driving can result in an increased risk of a crash. PE21-023 was prompted by the receipt of Vehicle Owners Questionnaire (VOQ) 11439598 from the owner of a 2021 Model 3 on November 6, 2021. ODI sent an Information Request (IR) letter to Tesla on January 20, 2022 and received Tesla?s response on March 4, 2022.On December 24, 2020, Tesla introduced Passenger Play to vehicles equipped with the Intel Atom processor (receiving an aftersale software update) via its 2020 holiday release. Passenger Play permitted occupants to play specific games selected by Tesla"
+  },
+  {
+   "id": "EA21002",
+   "type": "EA",
+   "models": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018
+    ]
+   },
+   "component": "Air Bags:Frontal:Driver Side:Inflator Module",
+   "opened": "2021-09-17",
+   "closed": "",
+   "campaign": "",
+   "subject": "Desiccated Air Bag Inflator Rupture",
+   "summary": "From 2000 through 2017, Takata produced millions of air bag inflators using two types of phase-stabilized ammonium nitrate (\"PSAN\") propellant -- propellant 2004 and propellant 2004L. After prolonged exposure to high temperature cycles and humidity, inflators using propellant 2004 can degrade, causing the propellant to burn too quickly when ignited. The rapid burning can cause the inflator to rupture during deployment, potentially causing serious or even fatal injury to vehicle occupants. See 2016 Blomquist Report at www.nhtsa.gov/sites/nhtsa.gov/files/documents/expert_report-hrblomquist.pdf.Consequently, all frontal inflators using propellant 2004 that do not contain a \"desiccant\" (a substance that traps and holds moisture) in US vehicles are under recall. These \"non-desiccated\" inflators either have been or are required to be replaced.In some cases, the remedy part for these recalled i"
+  },
+  {
+   "id": "PE21020",
+   "type": "PE",
+   "models": {
+    "MODEL Y": [
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL 3": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL S": [
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "MODEL X": [
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   },
+   "component": "Electrical System:Adas",
+   "opened": "2021-08-13",
+   "closed": "2022-06-08",
+   "campaign": "",
+   "subject": "Autopilot & First Responder Scenes",
+   "summary": "On August 13, 2021, NHTSA?s Office of Defects Investigation (ODI) opened a Preliminary Evaluation (PE21-020) to assess the performance of Tesla?s Autopilot system (a system characterized by Tesla as an SAE Level 2 driving automation system designed to support and assist the driver in performing the driving task) available in Tesla vehicles. The investigation opening was motivated by an accumulation of crashes in which Tesla vehicles, operating with Autopilot engaged, struck stationary in-road or roadside first responder vehicles tending to pre-existing collision scenes. Upon opening the investigation, NHTSA indicated that the PE would also evaluate additional similar circumstance crashes of Tesla vehicles operating with Autopilot engaged, as well as assess the technologies and methods used to monitor, assist, and enforce the driver?s engagement with the dynamic driving task during Autopi"
+  },
+  {
+   "id": "PE20020",
+   "type": "PE",
+   "models": {
+    "MODEL S": [
+     2013,
+     2014,
+     2015,
+     2016,
+     2017
+    ],
+    "MODEL X": [
+     2016,
+     2017
+    ]
+   },
+   "component": "Suspension:Front:Control Arm:Lower Arm",
+   "opened": "2020-11-22",
+   "closed": "2024-08-12",
+   "campaign": "",
+   "subject": "Fore Link Failure",
+   "summary": "The Office of Defects Investigation (ODI) opened this Preliminary Evaluation based on forty-three complaints alleging failure of the left or right front suspension fore links in Tesla model year (MY) 2015 through 2017 Model S and MY 2016 through 2017 Model X vehicles. The investigation has identified 426 instances of failure on part number 1041570-00-A or 1041575-00-A fore links.None of the instances resulted in any loss of vehicle control. One minor crash with no injuries is associated with the 426 instances fore link failures.A majority of the failures occurred between one to fifteen mph while parking in driveways or parking lots.In the eight instances where the vehicle was traveling more than 40 mph and the fore link failed, the vehicle remained controllable with no associated crash or injuries as a result. Tesla issued a consumer satisfaction bulletin (SB-17-31-001) on 10 February 20"
+  },
+  {
+   "id": "EA20003",
+   "type": "EA",
+   "models": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018
+    ],
+    "VEHICLE CHARGER": []
+   },
+   "component": "Back Over Prevention: Sensing System: Camera",
+   "opened": "2020-11-12",
+   "closed": "2024-05-02",
+   "campaign": "21V035",
+   "subject": "Loss of rearview camera",
+   "summary": "On November 20, 2020, the Office of Defects Investigation (ODI) opened Engineering Analysis (EA) 20-003 to investigate incidents of media control unit (MCU) failures resulting in loss of rearview camera in model year (MY) 2012-18 Tesla Model S and model year (MY) 2016-2018 Tesla Model X vehicles equipped with the NVIDIA Tegra 3 processor with an integrated 8GB eMMC NAND flash memory device. During its investigation, ODI learned that the expected usage life rating for the 8GB eMMC NAND flash memory device is approximately 3,000 âP/Eâ or Program-Erase cycles, after which the eMMC NAND flash memory device would become fully consumed and no longer be operational, leading to a failure of the media control unit (MCU). At a daily cycle usage rate of 1.4 per block, accumulation of 3,000 P/E cycles would take only 5-6 years. Historically, the expected life of a vehicle generally far exceeds 5"
+  },
+  {
+   "id": "PE20010",
+   "type": "PE",
+   "models": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018
+    ]
+   },
+   "component": "Back Over Prevention: Sensing System: Camera",
+   "opened": "2020-06-22",
+   "closed": "2020-11-22",
+   "campaign": "",
+   "subject": "Loss of rearview camera",
+   "summary": "On June 22, 2020, the Office of Defects Investigations (ODI) opened Preliminary Evaluation PE20-010 to investigate incidents of media control unit (MCU) failures resulting in loss of rearview camera in model year (MY) 2012-2015 Tesla Model S vehicles equipped with the NVIDIA Tegra 3 processor with an integrated 8GB eMMC NAND flash memory device. EMMC NAND flash devices have a finite lifespan based upon the number of program/erase (P/E) cycles. The subject MCU allegedly fails prematurely due to memory wear-out of the eMMC NAND flash. Tesla used the same MCU with the Tegra 3 processor in approximately 159 thousand 2012-2018 Model S and 2016-2018 Model X vehicles built by Tesla through early-2018. In response to ODI's Information Request (IR) for PE20-010, Tesla provided ODI with 2,399 complaints and field reports, 7,777 warranty claims, and 4,746 non-warranty claims related to MCU replacem"
+  },
+  {
+   "id": "DP20001",
+   "type": "DP",
+   "models": {
+    "MODEL 3": [
+     2017,
+     2018,
+     2019
+    ],
+    "MODEL S": [
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019
+    ]
+   },
+   "component": "Electrical System:12V/24V/48V Battery:Cables",
+   "opened": "2020-01-13",
+   "closed": "2021-01-08",
+   "campaign": "",
+   "subject": "Sudden Unintended Acceleration",
+   "summary": "On December 19, 2019, NHTSA received a petition from Mr. Brian Sparks requesting that the Agency recall all [Tesla] Model S, Model X, and Model 3 vehicles produced from 2013 to the present due to sudden unintended acceleration (SUA). In his petition and follow-up submissions, the petitioner identified a total of 232 non-duplicative complaints to NHTSA, including 203 reporting crashes. On January 13, 2020, NHTSA's Office of Defects Investigation (ODI) opened Defect Petition DP20-001 to evaluate the petitioner?s request. ODI's evaluation included reviews of all complaints and supporting information referenced by the petitioner, as well as 14 additional complaints to NHTSA related to SUA crash allegations that were either not selected by the petitioner or were submitted after the petitioner's most recent submission. The review also included analyses of available crash data (EDR, Tesla log d"
+  },
+  {
+   "id": "DP19005",
+   "type": "DP",
+   "models": {
+    "MODEL S": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019
+    ],
+    "MODEL X": [
+     2016,
+     2017,
+     2018,
+     2019
+    ]
+   },
+   "component": "Electrical System:Propulsion System:Traction Battery:Management System/Energy Control Module (Bms/Becm):Software",
+   "opened": "2019-10-01",
+   "closed": "2021-09-28",
+   "campaign": "",
+   "subject": "Battery Management Software Updates",
+   "summary": "In a letter dated September 17, 2019, Mr. Edward Chen petitioned the NHTSA to initiate a defect investigation of certain Tesla Model S and Model X vehicles that received revised battery management software in one or more over-the-air (OTA) updates from Tesla, beginning in May 2019. The petitioner bases his request on vehicle fires that took place worldwide and OTA software updates Tesla made to the Battery Management System (BMS) of certain Tesla vehicles that resulted in loss of available vehicle mileage range and increased charging durations.On October 1, 2019, the Office of Defects Investigation (ODI) opened DP19-005 to evaluate the petitioner?s request. Information provided by Tesla in response to ODI's information request letter for DP19-005 indicated that a firmware update that may limit maximum voltage was installed in certain MY 2012 through 2016 Model S vehicles (subject vehicle"
+  },
+  {
+   "id": "PE16007",
+   "type": "PE",
+   "models": {
+    "MODEL S": [
+     2014,
+     2015,
+     2016
+    ],
+    "MODEL X": [
+     2016
+    ]
+   },
+   "component": "Forward Collision Avoidance: Adaptive Cruise Control",
+   "opened": "2016-06-28",
+   "closed": "2017-01-19",
+   "campaign": "",
+   "subject": "Automatic vehicle control systems",
+   "summary": "On May 7, 2016, a 2015 Tesla Model S collided with a tractor trailer crossing an uncontrolled intersection on a highway west of Williston, Florida, resulting in fatal injuries to the Tesla driver.Data obtained from the Model S indicated that:1) the Tesla was being operated in Autopilot mode at the time of the collision; 2) the Automatic Emergency Braking (AEB) system did not provide any warning or automated braking for the collision event; and 3) the driver took no braking, steering or other actions to avoid the collision.On June 28, 2016, NHTSA opened PE16-007 to ?examine the design and performance of any automated driving systems in use at the time of the crash.?The Office of Defects Investigation (ODI) analyzed the following subjects as part of NHTSA?s examination of the design and performance of Tesla?s Autopilot system:1) Automatic Emergency Braking (AEB) system design and performan"
+  },
+  {
+   "id": "PE13037",
+   "type": "PE",
+   "models": {
+    "MODEL S": [
+     2013
+    ]
+   },
+   "component": "Electrical System:Propulsion System:Traction Battery",
+   "opened": "2013-11-15",
+   "closed": "2014-03-26",
+   "campaign": "",
+   "subject": "Fire - Propulsion Battery - Road Debris",
+   "summary": "The subject vehicles (SV), model years 2012-2013 Tesla Model S, are emerging technology electric vehicles using a high voltage battery (HVB) to provide propulsion energy. The HVB uses lithium-ion cells combined in 60 or 85 kWh capacities, and a control system that monitors the HVB and its liquid cooling system. The HVB is positioned across the width of the vehicle between the front and rear wheels and lies above a flat aluminum pan that forms the bottom of the SV's chassis. About two thirds of the SVs were manufactured with an air-assisted suspension system that actively controls ride height, including automatically lowering the vehicle at higher speeds.Two separate incidents in 2013 resulted in significant fires involving the SVs, one in Washington (Oct. 13) and one in Tennessee (Nov. 13). Both incidents involved active suspension equipped vehicles operating at highway speeds and reduce"
+  }
+ ],
+ "errors": [
+  "recalls: unexpected layout"
+ ]
+}
