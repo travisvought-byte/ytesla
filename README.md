@@ -4,8 +4,8 @@ An independent, sourced owner's guide to Tesla vehicles: buying new and used, re
 the safety and recall record, plain-language how-tos, older drivers, home batteries, jobs and side income.
 Not affiliated with Tesla, Inc.
 
-Static site on GitHub Pages. Every page is plain HTML at the repo root with relative links, so it works at
-`https://travisvought-byte.github.io/ytesla/` and later on its own domain.
+Static site on GitHub Pages. Every page is plain HTML at the repo root with relative links, served
+on its own domain, https://whytesla.org/.
 
 ## How it's built
 
@@ -14,7 +14,7 @@ Static site on GitHub Pages. Every page is plain HTML at the repo root with rela
   for the date the sources were read.
 - `data/nhtsa.json`: Tesla recalls, complaint counts and investigations, written by `scripts/refresh_nhtsa.py`
   from NHTSA's public flat files.
-- `data/site.json`: `{"preview": true, "domain": ""}`. While `preview` is true every page is `noindex`.
+- `data/site.json`: `{"preview": false, "domain": "whytesla.org"}`. With `preview` true every page is `noindex`.
 - `scripts/build.py` writes the `*.html` files at the root, `robots.txt`, and (after launch) `CNAME` and
   `sitemap.xml`. `scripts/check.py` checks headings, links and anchors, labels, contrast, GoatCounter and that no
   ad code slipped in.
@@ -52,6 +52,15 @@ It can also be run by hand from the Actions tab.
 
 ## Launch on a domain
 
-1. Set `data/site.json` to `{"preview": false, "domain": "example.org"}` and rebuild. This writes `CNAME`,
-   canonical links and `sitemap.xml`, and removes `noindex`.
-2. Point the domain's DNS at GitHub Pages and add the domain under Settings › Pages.
+The site is set for **whytesla.org** (`data/site.json`: `{"preview": false, "domain": "whytesla.org"}`). The
+build writes `CNAME`, canonical links, `sitemap.xml` and an open `robots.txt`. To change the domain, edit that
+file and rebuild.
+
+Going live, in GitHub's recommended order (docs.github.com, "Managing a custom domain for your GitHub Pages site"):
+
+1. Buy the domain.
+2. Repo Settings › Pages: Deploy from a branch, `main`, `/ (root)`. Under Custom domain, confirm `whytesla.org`
+   (type it and Save if blank).
+3. At the domain's DNS: four `A` records for `@` to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`,
+   `185.199.111.153`, and a `CNAME` for `www` to `travisvought-byte.github.io`.
+4. Back in Settings › Pages, tick Enforce HTTPS once it's offered (can take up to 24 hours).
