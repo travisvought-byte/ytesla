@@ -19,6 +19,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import zipfile
@@ -29,7 +30,8 @@ API = "https://api.nhtsa.gov"
 INV_ZIP = "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip"
 MAKE = "TESLA"
 FIRST_YEAR = 2008
-UA = {"User-Agent": "ytesla-public-record-refresh/1.0"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; ytesla-data/1.0; +https://github.com/travisvought-byte/ytesla)",
+      "Accept": "application/json, */*"}
 
 # Order models are shown on the site. Anything else NHTSA lists is added after.
 MODEL_ORDER = ["MODEL Y", "MODEL 3", "CYBERTRUCK", "MODEL S", "MODEL X", "ROADSTER", "SEMI"]
@@ -43,8 +45,13 @@ def get(url, tries=4, raw=False):
             with urllib.request.urlopen(req, timeout=90) as r:
                 data = r.read()
             return data if raw else json.loads(data.decode("utf-8", "replace"))
-        except Exception as e:  # network blips, 5xx, bad json
-            last = e
+        except urllib.error.HTTPError as e:
+            last = f"HTTP {e.code}"
+            if e.code in (400, 401, 403, 404):  # won't fix itself on a retry
+                break
+            time.sleep(2 * (i + 1))
+        except Exception as e:  # network blips, timeouts, bad json
+            last = repr(e)
             time.sleep(2 * (i + 1))
     raise RuntimeError(f"{url}: {last}")
 
@@ -63,11 +70,19 @@ def parse_date(s):
     return ""
 
 
+MODEL_LIST_ERRORS = []
+MODEL_CALLS = []
+
+
 def models_for_year(year, issue):
     q = urllib.parse.urlencode({"modelYear": year, "make": MAKE, "issueType": issue})
     try:
-        d = get(f"{API}/products/vehicle/models?{q}")
-    except RuntimeError:
+        d = get(f"{API}/products/vehicle/models?{q}", tries=2)
+    except RuntimeError as e:
+        MODEL_LIST_ERRORS.append(str(e))
+        print(f"model list failed: {e}", file=sys.stderr, flush=True)
+        if len(MODEL_LIST_ERRORS) >= 4 and len(MODEL_LIST_ERRORS) == len(MODEL_CALLS):
+            raise SystemExit("NHTSA's API is not answering this runner; stopping early.")
         return []
     return [r.get("model", "").upper() for r in d.get("results", []) if r.get("model")]
 
@@ -155,8 +170,9 @@ def main():
     errors = []
     this_year = dt.date.today().year
     pairs = {}
-    for year in range(FIRST_YEAR, this_year + 2):
+    for year in range(this_year + 1, FIRST_YEAR - 1, -1):
         for issue in ("r", "c"):
+            MODEL_CALLS.append((year, issue))
             for m in models_for_year(year, issue):
                 pairs.setdefault(m, set()).add(year)
         time.sleep(0.2)
