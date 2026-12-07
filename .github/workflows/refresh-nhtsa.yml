@@ -1,0 +1,50 @@
+name: Refresh NHTSA record
+
+# Monthly refresh of Tesla recalls, complaint counts and investigations from
+# NHTSA's public data, then a rebuild of the site. Also runs when the refresh
+# script changes on the working branch, so new code gets real data right away.
+on:
+  schedule:
+    - cron: "17 10 3 * *"
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-07p81o]
+    paths:
+      - scripts/refresh_nhtsa.py
+      - .github/workflows/refresh-nhtsa.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nhtsa-refresh-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pull NHTSA data
+        run: python3 scripts/refresh_nhtsa.py
+      - name: Rebuild pages
+        run: |
+          if [ -f scripts/build.py ]; then python3 scripts/build.py; fi
+      - name: Check pages
+        run: |
+          if [ -f scripts/check.py ]; then python3 scripts/check.py; fi
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Refresh NHTSA record ($(date -u +%Y-%m-%d))"
+            git push
+          fi
