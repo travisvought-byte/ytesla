@@ -1,0 +1,57 @@
+<!--meta {"title": "What a Tesla really costs to own", "description": "Charging, insurance, maintenance, tires, repairs and resale for Tesla owners, with a calculator for your own miles and electric rate."}-->
+<p class="crumbs"><a href="index.html">Home</a> › Costs</p>
+<h1>What a Tesla really costs</h1>
+<p class="lede">Fuel and maintenance are where a Tesla saves money. Insurance and depreciation are where it can give some of it back. Here are the numbers, with sources.</p>
+
+<h2 id="calculator">Charging cost calculator</h2>
+<p>Change any number to match your car, your driving and your electric bill. The starting values are national averages.</p>
+<form class="calc" id="costcalc">
+<div><label for="miles">Miles a year</label><input id="miles" name="miles" type="number" inputmode="decimal" min="0" step="500" value="12000"></div>
+<div><label for="eff">kWh per 100 miles <span class="hint">EPA: 24 for a 2026 Model Y Standard</span></label><input id="eff" name="eff" type="number" inputmode="decimal" min="0" step="0.5" value="24"></div>
+<div><label for="home">Home electricity, cents per kWh <span class="hint">US average 18.16 (Aug 2026); see your bill</span></label><input id="home" name="home" type="number" inputmode="decimal" min="0" step="0.01" value="18.16"></div>
+<div><label for="share">Percent of miles on Superchargers <span class="hint">0 if you charge only at home</span></label><input id="share" name="share" type="number" inputmode="decimal" min="0" max="100" step="5" value="10"></div>
+<div><label for="scprice">Supercharger price, $ per kWh <span class="hint">US average for Tesla owners: 0.396</span></label><input id="scprice" name="scprice" type="number" inputmode="decimal" min="0" step="0.01" value="0.396"></div>
+<div><label for="mpg">Your gas car's mpg <span class="hint">to compare</span></label><input id="mpg" name="mpg" type="number" inputmode="decimal" min="0" step="1" value="30"></div>
+<div><label for="gas">Gas price, $ per gallon <span class="hint">US regular, week of Nov 30, 2026: 3.505</span></label><input id="gas" name="gas" type="number" inputmode="decimal" min="0" step="0.01" value="3.505"></div>
+<div class="result" id="costout" aria-live="polite"><noscript>Turn on JavaScript to see the result, or use the worked example below.</noscript></div>
+</form>
+<p>The calculator leaves out home charging losses, which add a little to what your meter records. Sources for the starting values: EPA's efficiency rating, EIA electricity and gasoline averages, and an average of Supercharger prices.[[src:estar-my,eia-power,eia-gas,nat-sc-prices]]</p>
+<h3>Worked example</h3>
+<p>12,000 miles a year at 24 kWh per 100 miles is 2,880 kWh. Charged at home at 18.16 cents, that's about <strong>$523 a year</strong>, or 4.4 cents a mile. The same miles all on Superchargers at $0.396 per kWh would be about $1,140, or 9.5 cents a mile.[[src:estar-my,eia-power,nat-sc-prices]] A 30 mpg car at $3.505 a gallon would burn about $1,400 of gas.[[src:eia-gas]]</p>
+
+<h2 id="insurance">Insurance: shop it before you buy</h2>
+<ul>
+<li>In one study of more than 250 million quotes, full coverage on a Tesla averaged $268 a month: Model 3 $318, Model Y $291, Model S $275, Model X $323 and Cybertruck $285.[[src:insurify]]</li>
+<li>EVs from 2024 on cost about 18% more to insure than gas cars, and all five Teslas ranked among the 10 costliest EVs to insure.[[src:iev-insurance]]</li>
+<li>Tesla Insurance is sold in Arizona, California, Colorado, Florida, Illinois, Indiana, Maryland, Minnesota, Nevada, Ohio, Oregon, Tennessee, Texas, Utah and Virginia. Outside California, it prices each month partly on your Safety Score, so smooth drivers can pay less.[[src:tesla-insurance]]</li>
+</ul>
+<p><strong>How to save:</strong> get at least three quotes including Tesla Insurance where offered, raise your deductible if you have savings to cover it, and ask about discounts for a home garage and low miles.</p>
+
+<h2 id="maintenance">Maintenance: short list, low cost</h2>
+<p>Consumer Reports' December 2026 brand report card found Tesla had the lowest 10-year maintenance costs of any brand.[[src:aa-cr-2027]] Tesla's schedule is short:[[src:tesla-maintenance,tesla-my-maintenance]]</p>
+<div class="table-wrap"><table>
+<caption>Tesla maintenance schedule (Model 3 and Model Y)</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">When</th></tr></thead>
+<tbody>
+<tr><th scope="row">Rotate tires</th><td>Every 6,250 miles, or when tread depth differs by 2/32 inch</td></tr>
+<tr><th scope="row">Brake fluid</th><td>Test every 4 years; don't top it up yourself</td></tr>
+<tr><th scope="row">Cabin air filter</th><td>Every 2 years (HEPA filter, where fitted: every 3 years)</td></tr>
+<tr><th scope="row">Wiper blades</th><td>Every year</td></tr>
+<tr><th scope="row">Brakes in salted-road states</th><td>Clean and lubricate yearly or every 12,500 miles (not needed on Model Y built after February 2025)</td></tr>
+<tr><th scope="row">A/C desiccant bag, battery coolant</th><td>No scheduled replacement</td></tr>
+</tbody></table></div>
+
+<h2 id="tires">Tires wear faster</h2>
+<p>EVs are heavy and quick, and studies find faster tire wear: one fleet study saw the first tire replacement at about 14,352 miles on EVs against 18,333 on gas cars, though a French test lab found the gap mostly disappears once weight is counted. We found no Tesla-specific tire-life study.[[src:iev-tires]] Rotate on schedule, keep pressures right (see <a href="how-to.html#tires">tires</a>) and go easy on launches.</p>
+
+<h2 id="repairs">Repairs and DIY</h2>
+<ul>
+<li>Average EV collision claims fell 5% in 2025 to $6,395; Model Y and Model 3 made up over half of all repairable EV claims, so body shops know them well.[[src:carscoops-repair]]</li>
+<li>Tesla publishes service manuals, a parts catalog and wiring diagrams free in its Service Portal; its diagnostic software, Toolbox 3, costs $75 a day, $150 a month or $700 a year.[[src:tesla-service-portal,dtc-toolbox]] That helps independent shops compete on price.</li>
+</ul>
+
+<h2 id="resale">Resale value</h2>
+<p>After five years, a Model 3 keeps about 46.4% of its price, Model Y 44.6%, Cybertruck 43.5%, Model S 39.1% and Model X 39.0%.[[src:iseecars]] Tesla changes new-car prices often, and a price cut lowers used values overnight, so don't buy expecting a car to hold value.</p>
+
+<h2 id="credits">Tax credits</h2>
+<p>The federal new, used and commercial EV credits are gone for vehicles acquired after September 30, 2025.[[src:irs-clean-vehicle]] The home charger credit ended for chargers installed after June 30, 2026.[[src:irs-30c]] Check your state and electric utility for local rebates.</p>
