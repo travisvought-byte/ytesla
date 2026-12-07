@@ -33,7 +33,15 @@ INV_FILE = f"{BASE}/inv/FLAT_INV.zip"
 MAKE = "TESLA"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ytesla-data/1.0; +https://github.com/travisvought-byte/ytesla)"}
 MODEL_ORDER = ["MODEL Y", "MODEL 3", "CYBERTRUCK", "MODEL S", "MODEL X", "ROADSTER", "SEMI"]
-CAMP_RE = re.compile(r"^\d{2}[VEITC]\d{3}$")
+CAMP_RE = re.compile(r"^(\d{2}[VEITC]\d{3})(\d{3})?$")
+
+
+def camp_id(raw):
+    """NHTSA writes campaign numbers as 23V838000 in its files and 23V-838 on its pages."""
+    m = CAMP_RE.match(raw.strip().upper())
+    if not m:
+        return ""
+    return m.group(1)[:3] + "-" + m.group(1)[3:]
 
 
 def log(msg):
@@ -122,8 +130,8 @@ def read_recalls(errors):
             for f in rows(path):
                 if len(f) < 22 or f[2].strip().upper() != MAKE:
                     continue
-                camp = f[1].strip()
-                if not CAMP_RE.match(camp):
+                camp = camp_id(f[1])
+                if not camp:
                     log(f"recall row does not match the expected layout, first fields: {f[:6]}")
                     errors.append("recalls: unexpected layout")
                     return None
@@ -220,7 +228,7 @@ def read_investigations(errors):
                 "component": f[4].strip().title(),
                 "opened": ymd(f[6]),
                 "closed": ymd(f[7]),
-                "campaign": f[8].strip(),
+                "campaign": camp_id(f[8]),
                 "subject": f[9].strip(),
                 "summary": (f[10].strip() if len(f) > 10 else "")[:900],
             })
