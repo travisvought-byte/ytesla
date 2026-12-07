@@ -1440,7 +1440,7 @@
    "component": "Steering",
    "opened": "2024-02-01",
    "closed": "2026-06-25",
-   "campaign": "25V092",
+   "campaign": "25V-092",
    "subject": "Loss of steering control",
    "summary": "On July 28, 2023, the Office of Defects Investigation (ODI) opened a Preliminary Evaluation (PE23014) to investigate instances of loss of electronic power-assisted steering in MY 2023 Tesla Model 3 and MY 2023 Tesla Model Y vehicles manufactured by Tesla, Inc. The complaints allege a sudden and unexpected inability to turn the steering wheel or an increase in effort required to turn the steering wheel. These conditions were alleged to occur both during the drive cycle, at various speeds, and at vehicle start up. Consumers reported receiving the warning message âSteering assist reducedâ either before, during, or after the loss of steering control, and some consumers described their steering begin to feel ânotchyâ or âclickyâ either prior to or just after the incident. On February 1, 2024, PE23014 was upgraded to EA24001 to further investigate the alleged defect in the affected"
   },
@@ -1586,7 +1586,7 @@
    "component": "Seat Belts:Critical Fasteners",
    "opened": "2023-03-24",
    "closed": "2024-05-16",
-   "campaign": "23V488",
+   "campaign": "23V-488",
    "subject": "Front seat belt anchor detachment",
    "summary": "On March 24, 2023, the Office of Defects Investigation (ODI) opened this Preliminary Evaluation (PE) after receiving 2 consumer complaints alleging the front seat belts had suddenly detached from the outboard lap pretensioner anchor while in motion in model year (MY) 2022-2023 Tesla Model X vehicles. In its June 19, 2023 response to ODIâs May 4, 2023 Information Request letter of the PE, Tesla reported that its review of field repair data identified 12 additional warranty claims of the subject condition in the affected vehicles. On July 14, 2023, Tesla filed a safety recall (NHTSA No. 23V-488) of 15,869 MY 2021 - 2023 Tesla Model S and Model X vehicles. The recall remedy is an inspection of the 1st row seat belts for proper connection to the pretensioners. Service personnel will resecure the pretensioners or, if necessary, replace the seat belt retractor assembly. In its recall filing,"
   },
@@ -1654,7 +1654,7 @@
    "component": "Electrical System:Propulsion System",
    "opened": "2023-01-27",
    "closed": "2023-08-07",
-   "campaign": "22V063000",
+   "campaign": "22V-063",
    "subject": "Pedestrian alert sounds",
    "summary": "NHTSA received a petition on or about July 18, 2022, requesting that Federal Motor Vehicle Safety Standard (FMVSS) 141 be applied to all electric and hybrid vehicles operating in the United States. The petition can be reviewed at NHTSA.gov under ODI Number 11486072. FMVSS 141 establishes performance requirements for pedestrian alert sounds for motor vehicles. The standard applies to hybrid and electric vehicles that have a gross vehicle weight rating of 4,536 KG or less or are defined as low-speed vehicles. The standard became fully applicable to all such vehicles manufactured on or after March 1, 2021.On January 27, 2023, NHTSA opened Defect Petition (DP) 22-005 to evaluate the subject matter described in the petition. On June 24, 2023 and as supplemented on June 25, 2023, the petitioner notified NHTSA he was withdrawing his petition. The petitioner indicated that, based on his review o"
   },
@@ -1705,7 +1705,7 @@
    "component": "Electrical System",
    "opened": "2022-06-08",
    "closed": "2024-04-25",
-   "campaign": "23V085",
+   "campaign": "23V-085",
    "subject": "Autopilot System Driver Controls",
    "summary": "The Office of Defects Investigation (ODI) upgraded PE21020 to EA22002 on June 8, 2022, to extend work and deepen the PE21020 crash analysis, to supplement that analysis with additional data, and to perform vehicle evaluations to understand how Teslaâs Autopilot system may exacerbate human factors or behavioral safety risks by undermining the effectiveness of the driverâs supervision. To support this work, ODI collected additional crash information and assessed vehicle control authority, driver engagement technologies, and related human factors considerations associated with partial automation via analysis of peer vehicle data and hands-on vehicle evaluation, assessments from NHTSA human factors subject matter experts, and reviews of related publications dedicated to partial driving automation. Autopilot is the simultaneous use of the features that Tesla calls Traffic-Aware Cruise Con"
   },
@@ -1898,7 +1898,7 @@
    "component": "Back Over Prevention: Sensing System: Camera",
    "opened": "2020-11-12",
    "closed": "2024-05-02",
-   "campaign": "21V035",
+   "campaign": "21V-035",
    "subject": "Loss of rearview camera",
    "summary": "On November 20, 2020, the Office of Defects Investigation (ODI) opened Engineering Analysis (EA) 20-003 to investigate incidents of media control unit (MCU) failures resulting in loss of rearview camera in model year (MY) 2012-18 Tesla Model S and model year (MY) 2016-2018 Tesla Model X vehicles equipped with the NVIDIA Tegra 3 processor with an integrated 8GB eMMC NAND flash memory device. During its investigation, ODI learned that the expected usage life rating for the 8GB eMMC NAND flash memory device is approximately 3,000 âP/Eâ or Program-Erase cycles, after which the eMMC NAND flash memory device would become fully consumed and no longer be operational, leading to a failure of the media control unit (MCU). At a daily cycle usage rate of 1.4 per block, accumulation of 3,000 P/E cycles would take only 5-6 years. Historically, the expected life of a vehicle generally far exceeds 5"
   },
