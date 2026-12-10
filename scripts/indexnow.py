@@ -23,6 +23,9 @@ import urllib.request
 from pathlib import Path
 
 ENDPOINT = 'https://api.indexnow.org/IndexNow'
+# Bing checks the key with its own crawler. The shared endpoint can refuse a
+# new key (403) that Bing accepts, and Bing shares submissions with the others.
+FALLBACK = 'https://www.bing.com/indexnow'
 LIMIT = 10000
 UA = 'Mozilla/5.0 (compatible; indexnow-sender/1.0)'
 
@@ -76,10 +79,10 @@ def wait_for_key(host: str, key: str, minutes: int = 15):
         time.sleep(20)
 
 
-def submit(host: str, key: str, urls):
+def submit(host: str, key: str, urls, endpoint: str = ENDPOINT):
     body = json.dumps({'host': host, 'key': key, 'keyLocation': f'https://{host}/{key}.txt',
                        'urlList': urls}).encode('utf-8')
-    req = urllib.request.Request(ENDPOINT, data=body, method='POST',
+    req = urllib.request.Request(endpoint, data=body, method='POST',
                                  headers={'Content-Type': 'application/json; charset=utf-8'})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
@@ -125,6 +128,9 @@ def main():
     if args.wait and not wait_for_key(args.host, args.key):
         return 0
     status = submit(args.host, args.key, urls)
+    if status == 403:
+        print(f'IndexNow answered 403 at {ENDPOINT}; trying {FALLBACK}')
+        status = submit(args.host, args.key, urls, FALLBACK)
     meaning = {200: 'accepted', 202: 'received, key check pending', 400: 'bad request',
                403: 'key not valid for this site', 422: 'addresses do not match the site',
                429: 'too many requests'}.get(status, 'unexpected answer')
