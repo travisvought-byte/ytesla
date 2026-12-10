@@ -1,0 +1,52 @@
+name: Tell search engines about changed pages
+
+# IndexNow sends Bing (and Yandex, Seznam, Naver) the address of each page that
+# changed, so they pick it up within days instead of whenever they next crawl.
+# No account is needed: the key file bf74b128b69954c457a39669cb6e5e04.txt at the site root proves
+# the site is ours (scripts/build.py writes it from INDEXNOW_KEY).
+# Only pages listed in sitemap.xml are sent.
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml']
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Send every page in the sitemap, not only the changed ones
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Give GitHub Pages time to publish this push
+        if: github.event_name == 'push'
+        run: sleep 120
+      - name: Send the changed pages
+        env:
+          BEFORE: ${{ github.event.before }}
+          ALL: ${{ inputs.all }}
+        run: |
+          if [ "$ALL" = "true" ]; then
+            python3 scripts/indexnow.py --host whytesla.org --key bf74b128b69954c457a39669cb6e5e04 --all --wait
+            exit
+          fi
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            base="$BEFORE"
+          else
+            base="HEAD~1"
+          fi
+          mapfile -t files < <(git diff --name-only --diff-filter=AMR "$base" HEAD -- '*.html')
+          python3 scripts/indexnow.py --host whytesla.org --key bf74b128b69954c457a39669cb6e5e04 --wait --changed "${files[@]}"

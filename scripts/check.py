@@ -113,9 +113,43 @@ def check_colors():
             fail(f"colors: {fg} on {bg} ({where}) is {r:.2f}:1, needs {need}:1")
 
 
+def check_search(site, pages):
+    """Every page is in the sitemap with a unique title, a canonical and valid JSON-LD (404 aside)."""
+    base = f"https://{site['domain']}/"
+    sm = ROOT / "sitemap.xml"
+    listed = set(re.findall(r"<loc>([^<]+)</loc>", sm.read_text(encoding="utf-8"))) if sm.exists() else set()
+    titles = {}
+    for p in pages:
+        if p.name == "404.html":
+            continue
+        text = p.read_text(encoding="utf-8")
+        url = base + ("" if p.name == "index.html" else p.name)
+        if url not in listed:
+            fail(f"{p.name}: not in sitemap.xml")
+        if f'<link rel="canonical" href="{url}">' not in text:
+            fail(f"{p.name}: canonical missing or wrong")
+        t = re.search(r"<title>(.*?)</title>", text, re.S)
+        if t:
+            titles.setdefault(t.group(1).strip(), []).append(p.name)
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)
+        if not blocks:
+            fail(f"{p.name}: no JSON-LD")
+        for b in blocks:
+            try:
+                json.loads(b)
+            except ValueError as e:
+                fail(f"{p.name}: JSON-LD does not parse ({e})")
+    for t, names in titles.items():
+        if len(names) > 1:
+            fail(f"title {t!r} used on {', '.join(names)}")
+    for u in listed - {base + ("" if p.name == "index.html" else p.name) for p in pages}:
+        fail(f"sitemap lists {u}, no such page")
+
+
 def main():
     site = json.loads((ROOT / "data" / "site.json").read_text(encoding="utf-8"))
-    pages = sorted(ROOT.glob("*.html"))
+    # google*.html is the Search Console verification file, not a page.
+    pages = sorted(p for p in ROOT.glob("*.html") if not p.name.startswith("google"))
     if not pages:
         fail("no pages built")
     parsed = {p.name: parse(p) for p in pages}
@@ -162,6 +196,8 @@ def main():
                         fail(f"{name}: icon {frag} is not in {target}")
                 elif path.name in parsed and frag not in parsed[path.name].ids:
                     fail(f"{name}: link to {target}#{frag}, no such id")
+    if not site.get("preview"):
+        check_search(site, pages)
     robots = (ROOT / "robots.txt")
     if not robots.exists():
         fail("robots.txt missing")

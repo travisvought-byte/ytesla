@@ -24,6 +24,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src" / "pages"
 DATA = ROOT / "data"
+GOOGLE_VERIFY = "googleae90b5079bda9bbc.html"
+INDEXNOW_KEY = "bf74b128b69954c457a39669cb6e5e04"
 
 NAV = [
     ("buy", "Buy new"), ("used", "Buy used"), ("costs", "Costs"), ("charging", "Charging"),
@@ -291,6 +293,24 @@ def render(slug, body, meta, sources, read, site):
     if site.get("domain") and not site.get("preview", True):
         path = "" if slug == "index" else f"{slug}.html"
         canon = f'<link rel="canonical" href="https://{esc(site["domain"])}/{path}">\n'
+    ld = ""
+    if site.get("domain") and not site.get("preview", True) and slug != "404":
+        base = f"https://{site['domain']}/"
+        url = base + ("" if slug == "index" else f"{slug}.html")
+        desc = meta.get("description", "")
+        if slug == "index":
+            graph = [{"@type": "WebSite", "@id": base + "#site", "name": "YTESLA", "url": base,
+                      "description": desc, "inLanguage": "en"}]
+        else:
+            graph = [{"@type": "WebPage", "@id": url + "#page", "name": full_title, "url": url, "description": desc,
+                      "inLanguage": "en", "isPartOf": {"@type": "WebSite", "@id": base + "#site", "name": "YTESLA",
+                                                       "url": base},
+                      "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+                          {"@type": "ListItem", "position": 1, "name": "YTESLA", "item": base},
+                          {"@type": "ListItem", "position": 2, "name": title, "item": url}]}}]
+        ld = ('<script type="application/ld+json">'
+              + json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
+              + "</script>\n")
     stamp = "" if meta.get("no_stamp") else (
         f'<p class="updated">Facts checked {esc(nice_date(checked))}. '
         'Prices and programs change often: confirm with the source before you spend money.</p>')
@@ -306,7 +326,7 @@ def render(slug, body, meta, sources, read, site):
 <link rel="stylesheet" href="assets/site.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <script src="assets/site.js" defer></script>
-</head>
+{ld}</head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site">
@@ -366,6 +386,10 @@ def build():
         pages["sitemap.xml"] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/'
                                 f'schemas/sitemap/0.9">{urls}</urlset>\n')
         pages["robots.txt"] = f"User-agent: *\nAllow: /\nSitemap: https://{site['domain']}/sitemap.xml\n"
+        # Search Console verification (same Google account as travisvought.com) and the IndexNow key file;
+        # .github/workflows/indexnow.yml uses the same key. Neither is a page, so neither is in the sitemap.
+        pages[GOOGLE_VERIFY] = "google-site-verification: " + GOOGLE_VERIFY
+        pages[INDEXNOW_KEY + ".txt"] = INDEXNOW_KEY
     else:
         pages["robots.txt"] = "User-agent: *\nAllow: /\n"
     return pages
